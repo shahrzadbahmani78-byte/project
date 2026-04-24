@@ -1,0 +1,1120 @@
+pair,trial,round,trial_nr,trial_id,task,target,director,participant,speech,onset,onset_msec,offset,offset_msec,speech_clean
+75076,1.1_ref,1,1,1,ref,9,B,B,oh oké,00:01:01.734,61734,00:01:02.287,62287,oh oké
+75076,1.1_ref,1,1,1,ref,9,B,B,ik heb het rode vierkant dus um,00:01:02.622,62622,00:01:04.855,64855,ik heb het rode vierkant dus um
+75076,1.1_ref,1,1,1,ref,9,B,A,ja,00:01:04.487,64487,00:01:05.027,65027,ja
+75076,1.1_ref,1,1,1,ref,9,B,B,deze heeft een soort van uitsteeksel naar links oh hij staat zo op een uh *breath* soort standaard een brede standaard volgens mij is dat er maar één toch?,00:01:05.446,65446,00:01:14.786,74786,deze heeft een soort van uitsteeksel naar links oh hij staat zo op een uh soort standaard een brede standaard volgens mij is dat er maar één toch
+75076,1.1_ref,1,1,1,ref,9,B,A,ja even kijken hoor,00:01:14.767,74767,00:01:16.379,76379,ja even kijken hoor
+75076,1.1_ref,1,1,1,ref,9,B,B,en hij heeft een uh cirkel aan de achterkant,00:01:16.529,76529,00:01:18.902,78902,en hij heeft een uh cirkel aan de achterkant
+75076,1.1_ref,1,1,1,ref,9,B,A,even kijken ja en aan de rechterkant zo'n kegeltje laat maar zeggen bovenop,00:01:19.515,79515,00:01:23.516,83516,even kijken ja en aan de rechterkant zon kegeltje laat maar zeggen bovenop
+75076,1.1_ref,1,1,1,ref,9,B,B,ja dat is hem,00:01:23.401,83401,00:01:24.400,84400,ja dat is hem
+75076,1.1_ref,1,1,1,ref,9,B,A,en aan de linkerkant steekt ook nog iets uit,00:01:23.846,83846,00:01:25.648,85648,en aan de linkerkant steekt ook nog iets uit
+75076,1.1_ref,1,1,1,ref,9,B,B,ja,00:01:25.585,85585,00:01:26.002,86002,ja
+75076,1.1_ref,1,1,1,ref,9,B,A,oké,00:01:26.329,86329,00:01:26.939,86939,oké
+75076,1.1_ref,1,1,1,ref,9,B,B,en nou moet jij hem zeggen geloof ik,00:01:27.418,87418,00:01:29.396,89396,en nou moet jij hem zeggen geloof ik
+75076,1.1_ref,1,1,1,ref,9,B,A,oh ja,00:01:28.995,88995,00:01:29.372,89372,oh ja
+75076,1.1_ref,1,1,1,ref,9,B,A,uh nummer #dertien#,00:01:29.446,89446,00:01:31.005,91005,uh nummer
+75076,1.1_ref,1,1,1,ref,9,B,B,oké geel,00:01:31.393,91393,00:01:32.480,92480,oké geel
+75076,1.1_loc,1,1,2,loc,9,B,B,uh oké,00:01:34.722,94722,00:01:36.100,96100,uh oké
+75076,1.1_loc,1,1,2,loc,9,B,B,als we het een beetje *breath* hij staat niet helemaal onderaan maar wel aan de onderkant van het sch] onderste helft en dan eigenlijk exact in het midden,00:01:37.106,97106,00:01:44.436,104436,als we het een beetje hij staat niet helemaal onderaan maar wel aan de onderkant van het onderste helft en dan eigenlijk exact in het midden
+75076,1.1_loc,1,1,2,loc,9,B,A,ja,00:01:41.265,101265,00:01:41.837,101837,ja
+75076,1.1_loc,1,1,2,loc,9,B,A,ja,00:01:44.651,104651,00:01:45.243,105243,ja
+75076,1.1_loc,1,1,2,loc,9,B,B,um,00:01:45.402,105402,00:01:46.239,106239,um
+75076,1.1_loc,1,1,2,loc,9,B,A,dus is een beetje op uh even kijken hoeveel is dat?,00:01:46.116,106116,00:01:48.788,108788,dus is een beetje op uh even kijken hoeveel is dat
+75076,1.1_loc,1,1,2,loc,9,B,B,o] ja als je in rijen zou verdelen tweede hoogte?,00:01:47.917,107917,00:01:50.481,110481,ja als je in rijen zou verdelen tweede hoogte
+75076,1.1_loc,1,1,2,loc,9,B,A,ik denk het van onder?,00:01:50.886,110886,00:01:52.322,112322,ik denk het van onder
+75076,1.1_loc,1,1,2,loc,9,B,B,ja van onder,00:01:52.510,112510,00:01:53.198,113198,ja van onder
+75076,1.1_loc,1,1,2,loc,9,B,A,ja bij mij ook helemaal in het midden en dan één twee,00:01:53.041,113041,00:01:56.085,116085,ja bij mij ook helemaal in het midden en dan één twee
+75076,1.1_loc,1,1,2,loc,9,B,B,ja,00:01:56.127,116127,00:01:56.467,116467,ja
+75076,1.1_loc,1,1,2,loc,9,B,A,ja bij mij ook,00:01:56.489,116489,00:01:57.600,117600,ja bij mij ook
+75076,1.1_loc,1,1,2,loc,9,B,B,oké dan zal die wel op dezelfde plek staan denk ik,00:01:57.143,117143,00:01:59.484,119484,oké dan zal die wel op dezelfde plek staan denk ik
+75076,1.1_loc,1,1,2,loc,9,B,A,ja?,00:01:58.484,118484,00:01:58.822,118822,ja
+75076,1.1_loc,1,1,2,loc,9,B,A,en dan de gele knop,00:01:58.974,118974,00:01:59.898,119898,en dan de gele knop
+75076,1.1_loc,1,1,2,loc,9,B,B,ja,00:01:59.792,119792,00:02:00.160,120160,ja
+75076,1.1_loc,1,1,2,loc,9,B,A,oké,00:02:00.234,120234,00:02:00.691,120691,oké
+75076,1.2_ref,1,2,3,ref,6,A,A,oké nu heb ik het rode vierkant,00:02:02.576,122576,00:02:04.053,124053,oké nu heb ik het rode vierkant
+75076,1.2_ref,1,2,3,ref,6,A,B,ja,00:02:03.909,123909,00:02:04.237,124237,ja
+75076,1.2_ref,1,2,3,ref,6,A,A,um ik heb *breath* even kijken bovenaan is het vrijwel leeg er staat alleen aan de rechterkan] aan de linkerkant staat een soort van *breath*,00:02:04.095,124095,00:02:11.521,131521,um ik heb even kijken bovenaan is het vrijwel leeg er staat alleen aan de aan de linkerkant staat een soort van
+75076,1.2_ref,1,2,3,ref,6,A,A,uh klein cirkeltje bovenop een soort van uitstekel uitsteeksel en aan de rechterkant *breath*,00:02:11.521,131521,00:02:16.831,136831,uh klein cirkeltje bovenop een soort van uitstekel uitsteeksel en aan de rechterkant
+75076,1.2_ref,1,2,3,ref,6,A,A,um ja beetje lastig uit te leggen maar een cirkel met een soort staaf erdoorheen en daar aan het einde ook weer *breath* een rondje,00:02:16.831,136831,00:02:23.723,143723,um ja beetje lastig uit te leggen maar een cirkel met een soort staaf erdoorheen en daar aan het einde ook weer een rondje
+75076,1.2_ref,1,2,3,ref,6,A,B,oh ja uh het is een soort ei waar dan zo'n ding doorheen steekt,00:02:22.371,142371,00:02:26.269,146269,oh ja uh het is een soort ei waar dan zon ding doorheen steekt
+75076,1.2_ref,1,2,3,ref,6,A,A,ja,00:02:25.757,145757,00:02:26.076,146076,ja
+75076,1.2_ref,1,2,3,ref,6,A,A,klopt,00:02:26.498,146498,00:02:27.199,147199,klopt
+75076,1.2_ref,1,2,3,ref,6,A,B,ja,00:02:26.510,146510,00:02:26.787,146787,ja
+75076,1.2_ref,1,2,3,ref,6,A,B,oké uh dat is uh #F#,00:02:27.355,147355,00:02:29.296,149296,oké uh dat is uh
+75076,1.2_loc,1,2,4,loc,6,A,A,oké,00:02:31.618,151618,00:02:32.327,152327,oké
+75076,1.2_loc,1,2,4,loc,6,A,A,uh als je het beeld een beetje in even kijken door het midden indeelt laat maar zeggen,00:02:32.627,152627,00:02:37.016,157016,uh als je het beeld een beetje in even kijken door het midden indeelt laat maar zeggen
+75076,1.2_loc,1,2,4,loc,6,A,B,hmhm,00:02:36.381,156381,00:02:37.090,157090,hmhm
+75076,1.2_loc,1,2,4,loc,6,A,A,en dan aan de rechterkant als je die dan nog een keer doormidden deelt,00:02:37.293,157293,00:02:39.717,159717,en dan aan de rechterkant als je die dan nog een keer doormidden deelt
+75076,1.2_loc,1,2,4,loc,6,A,B,ja,00:02:39.702,159702,00:02:40.024,160024,ja
+75076,1.2_loc,1,2,4,loc,6,A,A,dan staat die er precies in die lijn laat maar zeggen,00:02:39.893,159893,00:02:42.881,162881,dan staat die er precies in die lijn laat maar zeggen
+75076,1.2_loc,1,2,4,loc,6,A,A,en dan helemaal in het midden,00:02:43.156,163156,00:02:44.433,164433,en dan helemaal in het midden
+75076,1.2_loc,1,2,4,loc,6,A,A,dus als je het beeld hebt daar de helft van en daar precies in het midden staat die en dan de helft horizontaal,00:02:44.577,164577,00:02:50.163,170163,dus als je het beeld hebt daar de helft van en daar precies in het midden staat die en dan de helft horizontaal
+75076,1.2_loc,1,2,4,loc,6,A,B,ja hij staat bij mij ook precies in het midden als je zo kijkt zeg maar,00:02:50.207,170207,00:02:53.644,173644,ja hij staat bij mij ook precies in het midden als je zo kijkt zeg maar
+75076,1.2_loc,1,2,4,loc,6,A,A,ja,00:02:53.520,173520,00:02:54.017,174017,ja
+75076,1.2_loc,1,2,4,loc,6,A,B,uh en dan ja ik weet niet of ik hem precies in het midden van het recht van de rechterhelft zou plaatsen misschien n] meer iets naar rechts,00:02:54.278,174278,00:03:01.599,181599,uh en dan ja ik weet niet of ik hem precies in het midden van het recht van de rechterhelft zou plaatsen misschien meer iets naar rechts
+75076,1.2_loc,1,2,4,loc,6,A,B,ik weet niet ik heb ongeveer dezelfde ruimte rechts van het scherm nog over als dat die groot is,00:03:02.350,182350,00:03:06.679,186679,ik weet niet ik heb ongeveer dezelfde ruimte rechts van het scherm nog over als dat die groot is
+75076,1.2_loc,1,2,4,loc,6,A,B,als je snapt wat ik bedoel,00:03:07.131,187131,00:03:08.236,188236,als je snapt wat ik bedoel
+75076,1.2_loc,1,2,4,loc,6,A,A,even kijken,00:03:07.277,187277,00:03:08.048,188048,even kijken
+75076,1.2_loc,1,2,4,loc,6,A,A,dat heb ik niet,00:03:08.474,188474,00:03:09.384,189384,dat heb ik niet
+75076,1.2_loc,1,2,4,loc,6,A,A,bij mij kan er n] kunnen er twee langs,00:03:09.606,189606,00:03:12.008,192008,bij mij kan er kunnen er twee langs
+75076,1.2_loc,1,2,4,loc,6,A,B,oké,00:03:09.672,189672,00:03:10.207,190207,oké
+75076,1.2_loc,1,2,4,loc,6,A,B,oké nee dan staat die denk ik niet op dezelfde plek,00:03:11.165,191165,00:03:13.931,193931,oké nee dan staat die denk ik niet op dezelfde plek
+75076,1.2_loc,1,2,4,loc,6,A,A,nee denk het ook niet,00:03:13.361,193361,00:03:14.550,194550,nee denk het ook niet
+75076,1.2_loc,1,2,4,loc,6,A,B,oké,00:03:14.660,194660,00:03:15.122,195122,oké
+75076,1.3_ref,1,3,5,ref,15,B,B,oké,00:03:17.718,197718,00:03:18.706,198706,oké
+75076,1.3_ref,1,3,5,ref,15,B,B,oh deze heeft uh een soort van een plaat eromheen zitten,00:03:18.791,198791,00:03:23.290,203290,oh deze heeft uh een soort van een plaat eromheen zitten
+75076,1.3_ref,1,3,5,ref,15,B,B,als je snapt wat ik bedoel,00:03:23.437,203437,00:03:24.653,204653,als je snapt wat ik bedoel
+75076,1.3_ref,1,3,5,ref,15,B,A,even kijken,00:03:24.698,204698,00:03:25.733,205733,even kijken
+75076,1.3_ref,1,3,5,ref,15,B,B,uh dat zijn er,00:03:26.697,206697,00:03:27.421,207421,uh dat zijn er
+75076,1.3_ref,1,3,5,ref,15,B,A,ik denk dat aan de bovenkant of aan de onderkant?,00:03:26.700,206700,00:03:28.837,208837,ik denk dat aan de bovenkant of aan de onderkant
+75076,1.3_ref,1,3,5,ref,15,B,B,ja een beetje aan de onderkant hij heeft zo'n armpjeachtig iets aan de linkerkant,00:03:28.558,208558,00:03:32.591,212591,ja een beetje aan de onderkant hij heeft zon armpjeachtig iets aan de linkerkant
+75076,1.3_ref,1,3,5,ref,15,B,A,zo'n soort van L?,00:03:32.352,212352,00:03:33.418,213418,zon soort van l
+75076,1.3_ref,1,3,5,ref,15,B,B,ja,00:03:33.589,213589,00:03:34.187,214187,ja
+75076,1.3_ref,1,3,5,ref,15,B,A,ja oké dan weet ik welke je bedoelt ik denk dat het nummer #zes# is,00:03:34.174,214174,00:03:37.510,217510,ja oké dan weet ik welke je bedoelt ik denk dat het nummer is
+75076,1.3_loc,1,3,6,loc,15,B,A,ja,00:03:39.771,219771,00:03:40.360,220360,ja
+75076,1.3_loc,1,3,6,loc,15,B,B,uh hij staat bovenin,00:03:40.651,220651,00:03:42.464,222464,uh hij staat bovenin
+75076,1.3_loc,1,3,6,loc,15,B,A,ja,00:03:42.299,222299,00:03:42.870,222870,ja
+75076,1.3_loc,1,3,6,loc,15,B,B,en uh aan de rechterkant van het scherm,00:03:42.927,222927,00:03:45.242,225242,en uh aan de rechterkant van het scherm
+75076,1.3_loc,1,3,6,loc,15,B,B,maar meer uh richting de middellijn zeg maar,00:03:45.670,225670,00:03:48.832,228832,maar meer uh richting de middellijn zeg maar
+75076,1.3_loc,1,3,6,loc,15,B,A,ja,00:03:48.776,228776,00:03:49.186,229186,ja
+75076,1.3_loc,1,3,6,loc,15,B,B,um ja,00:03:49.798,229798,00:03:51.597,231597,um ja
+75076,1.3_loc,1,3,6,loc,15,B,A,zou er nog eentje boven passen of niet meer?,00:03:51.028,231028,00:03:53.079,233079,zou er nog eentje boven passen of niet meer
+75076,1.3_loc,1,3,6,loc,15,B,B,net niet,00:03:52.606,232606,00:03:54.064,234064,net niet
+75076,1.3_loc,1,3,6,loc,15,B,A,ja oké dan denk ik dat die op dezelfde plek staat inderdaad,00:03:53.816,233816,00:03:56.192,236192,ja oké dan denk ik dat die op dezelfde plek staat inderdaad
+75076,1.3_loc,1,3,6,loc,15,B,B,ja,00:03:55.490,235490,00:03:55.981,235981,ja
+75076,1.4_ref,1,4,7,ref,14,A,A,ja,00:03:58.474,238474,00:03:58.939,238939,ja
+75076,1.4_ref,1,4,7,ref,14,A,A,um even kijken ik heb uh het figuur met um *smack one's lips* *breath* met de verticale balk laat maar zeggen,00:03:59.801,239801,00:04:05.252,245252,um even kijken ik heb uh het figuur met um met de verticale balk laat maar zeggen
+75076,1.4_ref,1,4,7,ref,14,A,B,de verticale balk,00:04:05.823,245823,00:04:07.787,247787,de verticale balk
+75076,1.4_ref,1,4,7,ref,14,A,A,die zo rechtop staat en een bal bovenop,00:04:07.004,247004,00:04:09.294,249294,die zo rechtop staat en een bal bovenop
+75076,1.4_ref,1,4,7,ref,14,A,B,oh die en twee armpjes,00:04:09.247,249247,00:04:11.092,251092,oh die en twee armpjes
+75076,1.4_ref,1,4,7,ref,14,A,A,ja,00:04:10.842,250842,00:04:11.238,251238,ja
+75076,1.4_ref,1,4,7,ref,14,A,B,oké dat is #D#,00:04:11.344,251344,00:04:12.378,252378,oké dat is
+75076,1.4_ref,1,4,7,ref,14,A,A,ja,00:04:12.254,252254,00:04:13.036,253036,ja
+75076,1.4_loc,1,4,8,loc,14,A,A,en bij mij staat die helemaal onderaan het scherm,00:04:14.605,254605,00:04:16.849,256849,en bij mij staat die helemaal onderaan het scherm
+75076,1.4_loc,1,4,8,loc,14,A,A,ik denk nee er passen er geen meer onder volgens mij is dit het meest onder wat die kan en dan *breath* net iets links van de middellijn denk ik,00:04:17.031,257031,00:04:23.225,263225,ik denk nee er passen er geen meer onder volgens mij is dit het meest onder wat die kan en dan net iets links van de middellijn denk ik
+75076,1.4_loc,1,4,8,loc,14,A,B,ja,00:04:17.303,257303,00:04:17.759,257759,ja
+75076,1.4_loc,1,4,8,loc,14,A,B,ja heb ik ook,00:04:23.118,263118,00:04:24.281,264281,ja heb ik ook
+75076,1.4_loc,1,4,8,loc,14,A,A,mooi,00:04:24.024,264024,00:04:24.484,264484,mooi
+75076,1.5_ref,1,5,9,ref,13,B,B,oh dit is die ene met heel veel dingen hij staat op een soo] uh op een oppervlakte en hij heeft twee van die uitsteeksels uh rechts en links,00:04:26.988,266988,00:04:33.640,273640,oh dit is die ene met heel veel dingen hij staat op een uh op een oppervlakte en hij heeft twee van die uitsteeksels uh rechts en links
+75076,1.5_ref,1,5,9,ref,13,B,A,ja,00:04:32.818,272818,00:04:33.192,273192,ja
+75076,1.5_ref,1,5,9,ref,13,B,A,bij mij is het nummer #vijf#,00:04:33.464,273464,00:04:34.795,274795,bij mij is het nummer
+75076,1.5_loc,1,5,10,loc,13,B,B,uh hij staat um *breath* aan de linkerkant van het scherm,00:04:36.906,276906,00:04:41.744,281744,uh hij staat um aan de linkerkant van het scherm
+75076,1.5_loc,1,5,10,loc,13,B,A,hmhm,00:04:41.603,281603,00:04:42.129,282129,hmhm
+75076,1.5_loc,1,5,10,loc,13,B,B,een beetje eigenlijk aan in het midden van de linkerkant,00:04:41.914,281914,00:04:44.178,284178,een beetje eigenlijk aan in het midden van de linkerkant
+75076,1.5_loc,1,5,10,loc,13,B,A,ja,00:04:44.006,284006,00:04:44.553,284553,ja
+75076,1.5_loc,1,5,10,loc,13,B,B,en dan um uh net onder de deze middellijn zeg maar,00:04:44.743,284743,00:04:50.056,290056,en dan um uh net onder de deze middellijn zeg maar
+75076,1.5_loc,1,5,10,loc,13,B,B,dus,00:04:50.152,290152,00:04:50.568,290568,dus
+75076,1.5_loc,1,5,10,loc,13,B,A,net eronder?,00:04:50.272,290272,00:04:51.096,291096,net eronder
+75076,1.5_loc,1,5,10,loc,13,B,B,ja,00:04:51.788,291788,00:04:52.560,292560,ja
+75076,1.5_loc,1,5,10,loc,13,B,A,oké bij mij staat die er volgens mij net iets boven,00:04:52.379,292379,00:04:54.663,294663,oké bij mij staat die er volgens mij net iets boven
+75076,1.5_loc,1,5,10,loc,13,B,A,w] of in ieder geval net iets boven het midden van het scherm laat maar zeggen,00:04:54.768,294768,00:04:57.590,297590,of in ieder geval net iets boven het midden van het scherm laat maar zeggen
+75076,1.5_loc,1,5,10,loc,13,B,A,dus dan denk ik niet dat ze op dezelfde plek staan,00:04:57.694,297694,00:04:59.372,299372,dus dan denk ik niet dat ze op dezelfde plek staan
+75076,1.5_loc,1,5,10,loc,13,B,B,ja bij mij is die net eronder,00:04:57.710,297710,00:04:59.216,299216,ja bij mij is die net eronder
+75076,1.6_ref,1,6,11,ref,16,A,A,oké,00:05:00.843,300843,00:05:01.407,301407,oké
+75076,1.6_ref,1,6,11,ref,16,A,A,um ik heb er eentje met vier uitst] uitsteeksels twee dezelfde en dat is er eentje een soort van kegel bovenop,00:05:02.091,302091,00:05:07.751,307751,um ik heb er eentje met vier uitsteeksels twee dezelfde en dat is er eentje een soort van kegel bovenop
+75076,1.6_ref,1,6,11,ref,16,A,A,en linksonder een beetje,00:05:08.160,308160,00:05:10.535,310535,en linksonder een beetje
+75076,1.6_ref,1,6,11,ref,16,A,A,een soort van bowlingbalkegels lijkt het een beetje op,00:05:10.904,310904,00:05:13.575,313575,een soort van bowlingbalkegels lijkt het een beetje op
+75076,1.6_ref,1,6,11,ref,16,A,B,even kijken f] oh die ene en die ene opgu] omgekeerde stapel?,00:05:12.983,312983,00:05:17.024,317024,even kijken oh die ene en die ene omgekeerde stapel
+75076,1.6_ref,1,6,11,ref,16,A,A,uh ja aan de rechterkant,00:05:17.088,317088,00:05:19.113,319113,uh ja aan de rechterkant
+75076,1.6_ref,1,6,11,ref,16,A,B,ja,00:05:18.931,318931,00:05:19.357,319357,ja
+75076,1.6_ref,1,6,11,ref,16,A,A,ja,00:05:19.371,319371,00:05:19.775,319775,ja
+75076,1.6_ref,1,6,11,ref,16,A,B,oké dat is uh #E#,00:05:19.484,319484,00:05:21.040,321040,oké dat is uh
+75076,1.6_ref,1,6,11,ref,16,A,A,hmhm,00:05:21.127,321127,00:05:21.563,321563,hmhm
+75076,1.6_loc,1,6,12,loc,16,A,A,en bij mij staat die uh even kijken (hij) helemaal aan de rechterkant,00:05:22.675,322675,00:05:26.680,326680,en bij mij staat die uh even kijken helemaal aan de rechterkant
+75076,1.6_loc,1,6,12,loc,16,A,A,en een beetje in het midden net iets boven de middellijn,00:05:26.811,326811,00:05:29.290,329290,en een beetje in het midden net iets boven de middellijn
+75076,1.6_loc,1,6,12,loc,16,A,A,en er zou er nog eentje naast kunnen aan de rechterkant,00:05:29.406,329406,00:05:31.625,331625,en er zou er nog eentje naast kunnen aan de rechterkant
+75076,1.6_loc,1,6,12,loc,16,A,B,oh bij mij staat die echt wel verder van de rechterkant af ik denk dat er twee of drie naast passen dus,00:05:31.821,331821,00:05:36.070,336070,oh bij mij staat die echt wel verder van de rechterkant af ik denk dat er twee of drie naast passen dus
+75076,1.6_loc,1,6,12,loc,16,A,A,nee oké,00:05:33.680,333680,00:05:34.626,334626,nee oké
+75076,1.6_loc,1,6,12,loc,16,A,A,oh nee dan staan die niet op dezelfde plek,00:05:35.731,335731,00:05:37.444,337444,oh nee dan staan die niet op dezelfde plek
+75076,1.6_loc,1,6,12,loc,16,A,B,oké,00:05:37.552,337552,00:05:38.051,338051,oké
+75076,1.7_ref,1,7,13,ref,11,B,B,um ja dit is uh *breath* *laugh* oh deze heeft ook zo'n eivorm aan de voorkant,00:05:40.747,340747,00:05:46.313,346313,um ja dit is uh oh deze heeft ook zon eivorm aan de voorkant
+75076,1.7_ref,1,7,13,ref,11,B,A,ja,00:05:46.350,346350,00:05:47.121,347121,ja
+75076,1.7_ref,1,7,13,ref,11,B,B,maar dan niet met zo'n staaf erdoorheen,00:05:46.431,346431,00:05:47.943,347943,maar dan niet met zon staaf erdoorheen
+75076,1.7_ref,1,7,13,ref,11,B,A,ja,00:05:48.293,348293,00:05:48.711,348711,ja
+75076,1.7_ref,1,7,13,ref,11,B,A,met zo'n uh rechthoek bovenop?,00:05:48.737,348737,00:05:50.332,350332,met zon uh rechthoek bovenop
+75076,1.7_ref,1,7,13,ref,11,B,B,ja en dan nog uh een penseelachtig ding,00:05:50.550,350550,00:05:52.802,352802,ja en dan nog uh een penseelachtig ding
+75076,1.7_ref,1,7,13,ref,11,B,A,ja zo'n ding *laugh*,00:05:52.008,352008,00:05:53.138,353138,ja zon ding
+75076,1.7_ref,1,7,13,ref,11,B,A,um *cough* bij mij is dat #veertien#,00:05:53.221,353221,00:05:55.455,355455,um bij mij is dat
+75076,1.7_loc,1,7,14,loc,11,B,B,en hij staat aan de rechterkant van het scherm,00:05:57.456,357456,00:05:59.748,359748,en hij staat aan de rechterkant van het scherm
+75076,1.7_loc,1,7,14,loc,11,B,A,ja,00:05:59.678,359678,00:06:00.371,360371,ja
+75076,1.7_loc,1,7,14,loc,11,B,B,een klein beetje rechts van de middellijn,00:05:59.808,359808,00:06:02.338,362338,een klein beetje rechts van de middellijn
+75076,1.7_loc,1,7,14,loc,11,B,A,hmhm,00:06:02.418,362418,00:06:03.074,363074,hmhm
+75076,1.7_loc,1,7,14,loc,11,B,B,en uh dan aan de onderkant ik denk dat er ja zo ongeveer één of twee onder passen,00:06:02.910,362910,00:06:07.964,367964,en uh dan aan de onderkant ik denk dat er ja zo ongeveer één of twee onder passen
+75076,1.7_loc,1,7,14,loc,11,B,A,ja bij mij passen er nog wel echt dik twee onder,00:06:08.219,368219,00:06:10.338,370338,ja bij mij passen er nog wel echt dik twee onder
+75076,1.7_loc,1,7,14,loc,11,B,A,zou dat bij jou ook kunnen?,00:06:11.190,371190,00:06:12.296,372296,zou dat bij jou ook kunnen
+75076,1.7_loc,1,7,14,loc,11,B,B,ja wel onder de middellijn zeg maar?,00:06:11.211,371211,00:06:13.725,373725,ja wel onder de middellijn zeg maar
+75076,1.7_loc,1,7,14,loc,11,B,A,ja,00:06:13.863,373863,00:06:14.339,374339,ja
+75076,1.7_loc,1,7,14,loc,11,B,A,oh nee ja ik ik denk dat ik snap wat je bedoelt want als je helemaal naar de onderste kijkt het figuur wat het verst naar onder staat dan zou er wel nog maar één onder passen laat maar zo ze],00:06:14.547,374547,00:06:21.019,381019,oh nee ja ik ik denk dat ik snap wat je bedoelt want als je helemaal naar de onderste kijkt het figuur wat het verst naar onder staat dan zou er wel nog maar één onder passen laat maar zo
+75076,1.7_loc,1,7,14,loc,11,B,B,ja inderdaad,00:06:20.568,380568,00:06:21.529,381529,ja inderdaad
+75076,1.7_loc,1,7,14,loc,11,B,A,oké da],00:06:21.477,381477,00:06:21.758,381758,oké
+75076,1.7_loc,1,7,14,loc,11,B,B,ja dit is twee je kunt hem inderdaad twee keer herhalen denk ik net,00:06:21.571,381571,00:06:24.780,384780,ja dit is twee je kunt hem inderdaad twee keer herhalen denk ik net
+75076,1.7_loc,1,7,14,loc,11,B,A,ja oké,00:06:24.457,384457,00:06:25.270,385270,ja oké
+75076,1.7_loc,1,7,14,loc,11,B,A,dan denk ik op dezelfde plek,00:06:25.344,385344,00:06:26.456,386456,dan denk ik op dezelfde plek
+75076,1.8_ref,1,8,15,ref,8,A,A,oké,00:06:28.493,388493,00:06:29.078,389078,oké
+75076,1.8_ref,1,8,15,ref,8,A,A,um deze is een beetje lastig uit te leggen het lijkt een beetje alsof er een schuin boek op de bovenkant staat,00:06:29.839,389839,00:06:34.535,394535,um deze is een beetje lastig uit te leggen het lijkt een beetje alsof er een schuin boek op de bovenkant staat
+75076,1.8_ref,1,8,15,ref,8,A,A,met een soort van *breath* uh horizontaal figuur erdoorheen,00:06:34.829,394829,00:06:39.517,399517,met een soort van uh horizontaal figuur erdoorheen
+75076,1.8_ref,1,8,15,ref,8,A,A,helemaal boven op dat blauwe ding laat maar zeggen s] het lijkt op een soort van boek,00:06:39.630,399630,00:06:42.882,402882,helemaal boven op dat blauwe ding laat maar zeggen het lijkt op een soort van boek
+75076,1.8_ref,1,8,15,ref,8,A,B,oh dat di],00:06:42.365,402365,00:06:43.243,403243,oh dat
+75076,1.8_ref,1,8,15,ref,8,A,A,ja met een soort van uh,00:06:43.476,403476,00:06:44.938,404938,ja met een soort van uh
+75076,1.8_ref,1,8,15,ref,8,A,B,met twee van die dingen aan de zijkant aan de rechterkant?,00:06:43.556,403556,00:06:46.640,406640,met twee van die dingen aan de zijkant aan de rechterkant
+75076,1.8_ref,1,8,15,ref,8,A,A,ja en dan nog zo'n L onderaan,00:06:46.069,406069,00:06:48.398,408398,ja en dan nog zon l onderaan
+75076,1.8_ref,1,8,15,ref,8,A,B,oh ik vind dat deze echt op een kip lijkt,00:06:48.204,408204,00:06:49.994,409994,oh ik vind dat deze echt op een kip lijkt
+75076,1.8_ref,1,8,15,ref,8,A,B,er zit er zit een snavel,00:06:51.174,411174,00:06:53.018,413018,er zit er zit een snavel
+75076,1.8_ref,1,8,15,ref,8,A,A,ik snap wat je ik snap wat je bedoelt,00:06:51.376,411376,00:06:53.652,413652,ik snap wat je ik snap wat je bedoelt
+75076,1.8_ref,1,8,15,ref,8,A,B,oké dan uh is dat uh #I#,00:06:53.579,413579,00:06:55.504,415504,oké dan uh is dat uh
+75076,1.8_ref,1,8,15,ref,8,A,A,hmhm,00:06:55.883,415883,00:06:56.445,416445,hmhm
+75076,1.8_ref,1,8,15,ref,8,A,B,uh oh,00:06:56.875,416875,00:06:57.550,417550,uh oh
+75076,1.8_loc,1,8,16,loc,8,A,A,en bij mij staat die uh aan de linkerkant van het scherm,00:06:58.861,418861,00:07:01.880,421880,en bij mij staat die uh aan de linkerkant van het scherm
+75076,1.8_loc,1,8,16,loc,8,A,B,hmhm,00:07:01.677,421677,00:07:02.286,422286,hmhm
+75076,1.8_loc,1,8,16,loc,8,A,A,en dan één ik denk net onder de middellijn en wel redelijk,00:07:02.259,422259,00:07:06.457,426457,en dan één ik denk net onder de middellijn en wel redelijk
+75076,1.8_loc,1,8,16,loc,8,A,B,oh bij mij staat die boven de m] middellijn,00:07:05.478,425478,00:07:07.723,427723,oh bij mij staat die boven de middellijn
+75076,1.8_loc,1,8,16,loc,8,A,A,ja oké dan staat die niet op dezelfde plek,00:07:07.617,427617,00:07:09.145,429145,ja oké dan staat die niet op dezelfde plek
+75076,1.8_loc,1,8,16,loc,8,A,B,dus dan is die ergens anders,00:07:07.941,427941,00:07:09.087,429087,dus dan is die ergens anders
+75076,1.9_ref,1,9,17,ref,3,B,B,oh ik heb het uh wijnglas,00:07:10.982,430982,00:07:12.680,432680,oh ik heb het uh wijnglas
+75076,1.9_ref,1,9,17,ref,3,B,A,het wijnglas,00:07:12.999,432999,00:07:14.518,434518,het wijnglas
+75076,1.9_ref,1,9,17,ref,3,B,B,het staat op zo'n uh soort van standaard met een gedraaide,00:07:13.859,433859,00:07:17.590,437590,het staat op zon uh soort van standaard met een gedraaide
+75076,1.9_ref,1,9,17,ref,3,B,A,met een driehoek onderaan?,00:07:16.436,436436,00:07:17.835,437835,met een driehoek onderaan
+75076,1.9_ref,1,9,17,ref,3,B,B,ja,00:07:17.968,437968,00:07:18.372,438372,ja
+75076,1.9_ref,1,9,17,ref,3,B,A,ja da] bij mij is dat nummer #vier#,00:07:18.426,438426,00:07:20.138,440138,ja bij mij is dat nummer
+75076,1.9_loc,1,9,18,loc,3,B,B,en hij staat uh aan de rechterkant van het scherm,00:07:23.184,443184,00:07:25.446,445446,en hij staat uh aan de rechterkant van het scherm
+75076,1.9_loc,1,9,18,loc,3,B,A,hmhm,00:07:25.326,445326,00:07:25.789,445789,hmhm
+75076,1.9_loc,1,9,18,loc,3,B,B,uh boven,00:07:25.593,445593,00:07:26.659,446659,uh boven
+75076,1.9_loc,1,9,18,loc,3,B,B,er past er rechts nog eentje naast maar er past er geen meer boven,00:07:27.119,447119,00:07:31.027,451027,er past er rechts nog eentje naast maar er past er geen meer boven
+75076,1.9_loc,1,9,18,loc,3,B,A,dan staat die bij mij niet op dezelfde plek,00:07:31.898,451898,00:07:33.536,453536,dan staat die bij mij niet op dezelfde plek
+75076,1.9_loc,1,9,18,loc,3,B,B,oké,00:07:33.252,453252,00:07:33.937,453937,oké
+75076,1.10_ref,1,10,19,ref,10,A,A,um ik heb er één met um een soort van het lijken alsof er twee paddenstoelen aan de zijkanten laat maar zeggen zitten,00:07:36.074,456074,00:07:43.904,463904,um ik heb er één met um een soort van het lijken alsof er twee paddenstoelen aan de zijkanten laat maar zeggen zitten
+75076,1.10_ref,1,10,19,ref,10,A,B,oh de zoutvaatjes,00:07:43.445,463445,00:07:44.595,464595,oh de zoutvaatjes
+75076,1.10_ref,1,10,19,ref,10,A,A,ja klopt precies die,00:07:44.784,464784,00:07:46.475,466475,ja klopt precies die
+75076,1.10_ref,1,10,19,ref,10,A,B,(zo zag ik hem),00:07:45.914,465914,00:07:46.617,466617,
+75076,1.10_ref,1,10,19,ref,10,A,B,en dan zo'n schuin ding een beetje achter,00:07:46.904,466904,00:07:48.383,468383,en dan zon schuin ding een beetje achter
+75076,1.10_ref,1,10,19,ref,10,A,A,ja,00:07:47.818,467818,00:07:48.217,468217,ja
+75076,1.10_ref,1,10,19,ref,10,A,B,dat is uh #K#,00:07:48.446,468446,00:07:49.867,469867,dat is uh
+75076,1.10_ref,1,10,19,ref,10,A,A,hmhm,00:07:49.371,469371,00:07:49.978,469978,hmhm
+75076,1.10_loc,1,10,20,loc,10,A,A,en bij mij staat die uh links uh boven in de hoek,00:07:50.961,470961,00:07:54.776,474776,en bij mij staat die uh links uh boven in de hoek
+75076,1.10_loc,1,10,20,loc,10,A,A,en er zou er nog eentje boven passen eentje links naast en er kan er nog eentje laat maar zeggen in de hoek van het scherm,00:07:55.083,475083,00:08:00.459,480459,en er zou er nog eentje boven passen eentje links naast en er kan er nog eentje laat maar zeggen in de hoek van het scherm
+75076,1.10_loc,1,10,20,loc,10,A,B,ja,00:07:55.133,475133,00:07:55.617,475617,ja
+75076,1.10_loc,1,10,20,loc,10,A,B,ja ik heb uh dezelfde plek staan,00:08:00.259,480259,00:08:02.066,482066,ja ik heb uh dezelfde plek staan
+75076,1.10_loc,1,10,20,loc,10,A,A,oké,00:08:01.975,481975,00:08:02.321,482321,oké
+75076,1.11_ref,1,11,21,ref,5,B,B,oh deze dit uh is ef] heeft echt de korte uitsteeksels er staa] ligt zo'n balk boven op het uh op dat ding,00:08:04.373,484373,00:08:11.182,491182,oh deze dit uh is heeft echt de korte uitsteeksels er ligt zon balk boven op het uh op dat ding
+75076,1.11_ref,1,11,21,ref,5,B,A,g] g] even kijken hoor,00:08:10.812,490812,00:08:12.178,492178,even kijken hoor
+75076,1.11_ref,1,11,21,ref,5,B,B,en aan de voorkant steekt er een dingetje uit met dan een rond ding daar weer op,00:08:11.957,491957,00:08:17.802,497802,en aan de voorkant steekt er een dingetje uit met dan een rond ding daar weer op
+75076,1.11_ref,1,11,21,ref,5,B,B,ik vind deze echt vaag,00:08:17.958,497958,00:08:18.901,498901,ik vind deze echt vaag
+75076,1.11_ref,1,11,21,ref,5,B,A,even kijken de kortste laat maar zeggen de meest compact,00:08:18.579,498579,00:08:21.657,501657,even kijken de kortste laat maar zeggen de meest compact
+75076,1.11_ref,1,11,21,ref,5,B,B,ja hij is heel compact inderdaad,00:08:20.953,500953,00:08:22.595,502595,ja hij is heel compact inderdaad
+75076,1.11_ref,1,11,21,ref,5,B,A,ja met die h] um horizontale balk bovenop,00:08:22.392,502392,00:08:25.026,505026,ja met die um horizontale balk bovenop
+75076,1.11_ref,1,11,21,ref,5,B,B,ja,00:08:25.109,505109,00:08:25.478,505478,ja
+75076,1.11_ref,1,11,21,ref,5,B,A,ja dat is bij mij nummer #acht#,00:08:25.453,505453,00:08:27.011,507011,ja dat is bij mij nummer
+75076,1.11_loc,1,11,22,loc,5,B,B,en hij staat um *breath* ja eigenlijk f] bijna helemaal in het midden,00:08:29.456,509456,00:08:34.776,514776,en hij staat um ja eigenlijk bijna helemaal in het midden
+75076,1.11_loc,1,11,22,loc,5,B,A,ja,00:08:34.758,514758,00:08:35.241,515241,ja
+75076,1.11_loc,1,11,22,loc,5,B,B,maar net iets links van de middellijn zou ik zeggen en net iets boven,00:08:35.030,515030,00:08:39.754,519754,maar net iets links van de middellijn zou ik zeggen en net iets boven
+75076,1.11_loc,1,11,22,loc,5,B,A,ja ik heb precies dezelfde plek,00:08:39.275,519275,00:08:40.838,520838,ja ik heb precies dezelfde plek
+75076,1.11_loc,1,11,22,loc,5,B,B,oké,00:08:40.193,520193,00:08:40.617,520617,oké
+75076,1.12_ref,1,12,23,ref,4,A,A,oké ik vind deze uh ja het heeft het is een soort van isteken aan de rechterkant,00:08:43.053,523053,00:08:48.234,528234,oké ik vind deze uh ja het heeft het is een soort van isteken aan de rechterkant
+75076,1.12_ref,1,12,23,ref,4,A,B,een isteken aan de rechterkant,00:08:48.767,528767,00:08:50.440,530440,een isteken aan de rechterkant
+75076,1.12_ref,1,12,23,ref,4,A,A,van is gelijk aan,00:08:50.119,530119,00:08:51.179,531179,van is gelijk aan
+75076,1.12_ref,1,12,23,ref,4,A,B,dat lijkt heel erg op de kip,00:08:51.279,531279,00:08:52.608,532608,dat lijkt heel erg op de kip
+75076,1.12_ref,1,12,23,ref,4,A,A,ja,00:08:52.941,532941,00:08:53.438,533438,ja
+75076,1.12_ref,1,12,23,ref,4,A,B,maar,00:08:55.023,535023,00:08:55.565,535565,maar
+75076,1.12_ref,1,12,23,ref,4,A,A,even kijken,00:08:55.114,535114,00:08:55.685,535685,even kijken
+75076,1.12_ref,1,12,23,ref,4,A,A,met een soort van ja uh een trapezium laat maar zeggen bovenop,00:08:55.799,535799,00:08:58.731,538731,met een soort van ja uh een trapezium laat maar zeggen bovenop
+75076,1.12_ref,1,12,23,ref,4,A,A,een soort van uh vierkant waarvan de onderkant,00:08:58.837,538837,00:09:00.969,540969,een soort van uh vierkant waarvan de onderkant
+75076,1.12_ref,1,12,23,ref,4,A,B,oh shoot dan hebben we net de verkeerde gedaan denk ik,00:09:00.127,540127,00:09:02.615,542615,oh shoot dan hebben we net de verkeerde gedaan denk ik
+75076,1.12_ref,1,12,23,ref,4,A,A,oh,00:09:02.206,542206,00:09:02.648,542648,oh
+75076,1.12_ref,1,12,23,ref,4,A,A,dan denk ik ook,00:09:02.888,542888,00:09:03.900,543900,dan denk ik ook
+75076,1.12_ref,1,12,23,ref,4,A,B,want dat is uh wat ik de kip noemde,00:09:03.817,543817,00:09:05.717,545717,want dat is uh wat ik de kip noemde
+75076,1.12_ref,1,12,23,ref,4,A,A,ja nee die vond ik daar inderdaad ook op lijken maar ik sna] oh nee ik,00:09:05.531,545531,00:09:09.063,549063,ja nee die vond ik daar inderdaad ook op lijken maar ik oh nee ik
+75076,1.12_ref,1,12,23,ref,4,A,B,oh nou dan is het uh *stutter* nu ja dan heeft die ja links een staartje en links nog een recht dingetje,00:09:08.308,548308,00:09:14.339,554339,oh nou dan is het uh nu ja dan heeft die ja links een staartje en links nog een recht dingetje
+75076,1.12_ref,1,12,23,ref,4,A,A,even kijken,00:09:14.893,554893,00:09:15.719,555719,even kijken
+75076,1.12_ref,1,12,23,ref,4,A,B,um,00:09:15.006,555006,00:09:15.407,555407,um
+75076,1.12_ref,1,12,23,ref,4,A,A,uh ja ja ja klopt,00:09:15.782,555782,00:09:17.286,557286,uh ja ja ja klopt
+75076,1.12_ref,1,12,23,ref,4,A,B,ja oké nee dat is uh #I# dan deze keer,00:09:16.725,556725,00:09:19.397,559397,ja oké nee dat is uh dan deze keer
+75076,1.12_ref,1,12,23,ref,4,A,A,oké,00:09:19.174,559174,00:09:19.921,559921,oké
+75076,1.12_loc,1,12,24,loc,4,A,A,en bij mij staat die uh net eentje links van de middellijn,00:09:21.422,561422,00:09:25.584,565584,en bij mij staat die uh net eentje links van de middellijn
+75076,1.12_loc,1,12,24,loc,4,A,B,ja,00:09:26.210,566210,00:09:26.723,566723,ja
+75076,1.12_loc,1,12,24,loc,4,A,A,uh beetje bovenaan het scherm er zou er nog eentje boven passen,00:09:26.260,566260,00:09:29.724,569724,uh beetje bovenaan het scherm er zou er nog eentje boven passen
+75076,1.12_loc,1,12,24,loc,4,A,B,ja dat uh heb ik hetzelfde,00:09:30.626,570626,00:09:32.537,572537,ja dat uh heb ik hetzelfde
+75076,1.12_loc,1,12,24,loc,4,A,A,oké,00:09:32.495,572495,00:09:32.990,572990,oké
+75076,1.13_ref,1,13,25,ref,7,B,B,oh uh ja deze heeft ook zo'n ding eromheen,00:09:35.456,575456,00:09:37.911,577911,oh uh ja deze heeft ook zon ding eromheen
+75076,1.13_ref,1,13,25,ref,7,B,A,hmhm,00:09:38.357,578357,00:09:38.831,578831,hmhm
+75076,1.13_ref,1,13,25,ref,7,B,B,aan de bovenkant met twee pootjes,00:09:38.409,578409,00:09:40.665,580665,aan de bovenkant met twee pootjes
+75076,1.13_ref,1,13,25,ref,7,B,A,ja,00:09:41.013,581013,00:09:41.402,581402,ja
+75076,1.13_ref,1,13,25,ref,7,B,B,en uh,00:09:41.161,581161,00:09:41.807,581807,en uh
+75076,1.13_ref,1,13,25,ref,7,B,A,en zo'n blok erbovenop,00:09:41.428,581428,00:09:42.774,582774,en zon blok erbovenop
+75076,1.13_ref,1,13,25,ref,7,B,B,ja,00:09:42.117,582117,00:09:42.526,582526,ja
+75076,1.13_ref,1,13,25,ref,7,B,A,ja dat is bij mij nummer #zestien#,00:09:43.024,583024,00:09:44.352,584352,ja dat is bij mij nummer
+75076,1.13_loc,1,13,26,loc,7,B,B,hij zit aan de rechterkant uh in het midden k] van het rechterdeel en dan iets onder de middellijn,00:09:46.012,586012,00:09:52.025,592025,hij zit aan de rechterkant uh in het midden van het rechterdeel en dan iets onder de middellijn
+75076,1.13_loc,1,13,26,loc,7,B,A,nee staat die bij mij niet,00:09:52.035,592035,00:09:53.372,593372,nee staat die bij mij niet
+75076,1.13_loc,1,13,26,loc,7,B,B,oké,00:09:53.279,593279,00:09:53.759,593759,oké
+75076,1.14_ref,1,14,27,ref,2,A,A,um dit is het figuur waar een soort van piramide of een driehoek bovenop staat,00:09:55.862,595862,00:09:59.980,599980,um dit is het figuur waar een soort van piramide of een driehoek bovenop staat
+75076,1.14_ref,1,14,27,ref,2,A,B,oh die,00:09:59.792,599792,00:10:00.498,600498,oh die
+75076,1.14_ref,1,14,27,ref,2,A,B,dat is en dan heeft die een ding voor en een raar ding links,00:10:00.638,600638,00:10:03.782,603782,dat is en dan heeft die een ding voor en een raar ding links
+75076,1.14_ref,1,14,27,ref,2,A,A,ja precies en een soort van cirkel onderaan,00:10:03.311,603311,00:10:05.520,605520,ja precies en een soort van cirkel onderaan
+75076,1.14_ref,1,14,27,ref,2,A,B,ja dat is uh,00:10:03.910,603910,00:10:05.093,605093,ja dat is uh
+75076,1.14_ref,1,14,27,ref,2,A,B,ja,00:10:05.463,605463,00:10:05.826,605826,ja
+75076,1.14_ref,1,14,27,ref,2,A,B,#J#,00:10:05.936,605936,00:10:06.349,606349,
+75076,1.14_loc,1,14,28,loc,2,A,A,hmhm en bij mij staat die f] f] um even kijken van de middellijn staat die uh rechts,00:10:08.113,608113,00:10:13.732,613732,hmhm en bij mij staat die um even kijken van de middellijn staat die uh rechts
+75076,1.14_loc,1,14,28,loc,2,A,B,hmhm,00:10:13.595,613595,00:10:14.142,614142,hmhm
+75076,1.14_loc,1,14,28,loc,2,A,A,redelijk in het midden van de rechterkant van het scherm,00:10:13.849,613849,00:10:16.189,616189,redelijk in het midden van de rechterkant van het scherm
+75076,1.14_loc,1,14,28,loc,2,A,A,wel helemaal onderaan er zou niks meer onder passen,00:10:16.306,616306,00:10:18.435,618435,wel helemaal onderaan er zou niks meer onder passen
+75076,1.14_loc,1,14,28,loc,2,A,B,ja heb ik ook,00:10:18.502,618502,00:10:19.695,619695,ja heb ik ook
+75076,1.15_ref,1,15,29,ref,1,B,B,oh deze heeft uh twee van die uh blokkenstapeltjes links en dan een vierkant ervoor,00:10:22.292,622292,00:10:28.848,628848,oh deze heeft uh twee van die uh blokkenstapeltjes links en dan een vierkant ervoor
+75076,1.15_ref,1,15,29,ref,1,B,A,ja en een soort van paddenstoel bovenop,00:10:30.335,630335,00:10:32.146,632146,ja en een soort van paddenstoel bovenop
+75076,1.15_ref,1,15,29,ref,1,B,B,een beetje aan de rech],00:10:30.358,630358,00:10:31.429,631429,een beetje aan de
+75076,1.15_ref,1,15,29,ref,1,B,B,yes,00:10:32.139,632139,00:10:32.872,632872,yes
+75076,1.15_ref,1,15,29,ref,1,B,A,ja dat is bij mij nummer #twee#,00:10:32.568,632568,00:10:33.818,633818,ja dat is bij mij nummer
+75076,1.15_loc,1,15,30,loc,1,B,B,en hij staat aan de linkerkant aan de midden in het midden van het linkerveld en dan um vrij onderaan,00:10:36.292,636292,00:10:42.655,642655,en hij staat aan de linkerkant aan de midden in het midden van het linkerveld en dan um vrij onderaan
+75076,1.15_loc,1,15,30,loc,1,B,B,er past niks meer onder,00:10:43.179,643179,00:10:44.188,644188,er past niks meer onder
+75076,1.15_loc,1,15,30,loc,1,B,A,past niks meer onder,00:10:44.335,644335,00:10:45.265,645265,past niks meer onder
+75076,1.15_loc,1,15,30,loc,1,B,B,nee,00:10:45.267,645267,00:10:45.705,645705,nee
+75076,1.15_loc,1,15,30,loc,1,B,A,dan is het bij mij niet,00:10:45.272,645272,00:10:46.134,646134,dan is het bij mij niet
+75076,1.16_ref,1,16,31,ref,12,A,A,um oké deze is een beetje lastig uit te leggen aan de rechterkant is een soort van *breath* een soort van het lijkt een beetje op een dienblad een platte cirkel laat maar zeggen,00:10:48.088,648088,00:10:56.129,656129,um oké deze is een beetje lastig uit te leggen aan de rechterkant is een soort van een soort van het lijkt een beetje op een dienblad een platte cirkel laat maar zeggen
+75076,1.16_ref,1,16,31,ref,12,A,A,die aan de rechterkant uitsteekt,00:10:57.663,657663,00:10:59.116,659116,die aan de rechterkant uitsteekt
+75076,1.16_ref,1,16,31,ref,12,A,B,oh ja zo'n plateautjeachtig iets,00:10:59.162,659162,00:11:01.747,661747,oh ja zon plateautjeachtig iets
+75076,1.16_ref,1,16,31,ref,12,A,A,en aan de linkerkant steekt er ook iets uit met daar een soort van piek bovenop,00:11:00.535,660535,00:11:04.744,664744,en aan de linkerkant steekt er ook iets uit met daar een soort van piek bovenop
+75076,1.16_ref,1,16,31,ref,12,A,B,ja,00:11:04.249,664249,00:11:04.680,664680,ja
+75076,1.16_ref,1,16,31,ref,12,A,B,dat is uh #L#,00:11:04.808,664808,00:11:06.030,666030,dat is uh
+75076,1.16_ref,1,16,31,ref,12,A,A,ja,00:11:06.038,666038,00:11:06.554,666554,ja
+75076,1.16_loc,1,16,32,loc,12,A,A,en bij mij staat die aan de linkerkant van het scherm,00:11:08.166,668166,00:11:10.717,670717,en bij mij staat die aan de linkerkant van het scherm
+75076,1.16_loc,1,16,32,loc,12,A,B,hmhm,00:11:10.611,670611,00:11:11.260,671260,hmhm
+75076,1.16_loc,1,16,32,loc,12,A,A,uh r] redelijk in het midden laat maar zeggen van de linkerkant en dan helemaal onderaan,00:11:10.890,670890,00:11:15.543,675543,uh redelijk in het midden laat maar zeggen van de linkerkant en dan helemaal onderaan
+75076,1.16_loc,1,16,32,loc,12,A,B,dus er zou er nog eentje links van oh nee dan staat die sowieso op een andere plek *laugh*,00:11:15.706,675706,00:11:19.268,679268,dus er zou er nog eentje links van oh nee dan staat die sowieso op een andere plek
+75076,1.16_loc,1,16,32,loc,12,A,A,oh,00:11:19.088,679088,00:11:19.264,679264,oh
+75076,2.1_ref,2,1,33,ref,14,B,B,uh deze is met het balkje aan de voorkant en een ei bovenop,00:11:21.374,681374,00:11:25.939,685939,uh deze is met het balkje aan de voorkant en een ei bovenop
+75076,2.1_ref,2,1,33,ref,14,B,A,mmm,00:11:26.182,686182,00:11:27.190,687190,mmm
+75076,2.1_ref,2,1,33,ref,14,B,B,hebben we deze al gehad?,00:11:26.441,686441,00:11:27.433,687433,hebben we deze al gehad
+75076,2.1_ref,2,1,33,ref,14,B,B,mij wel,00:11:28.019,688019,00:11:28.611,688611,mij wel
+75076,2.1_ref,2,1,33,ref,14,B,A,even kijken,00:11:28.308,688308,00:11:29.427,689427,even kijken
+75076,2.1_ref,2,1,33,ref,14,B,A,sorry een balkje aan de?,00:11:31.270,691270,00:11:32.676,692676,sorry een balkje aan de
+75076,2.1_ref,2,1,33,ref,14,B,B,hij l] er ligt een ei bovenop dat zijn er niet veel,00:11:32.467,692467,00:11:34.728,694728,hij er ligt een ei bovenop dat zijn er niet veel
+75076,2.1_ref,2,1,33,ref,14,B,A,even kijken hoor,00:11:35.262,695262,00:11:36.213,696213,even kijken hoor
+75076,2.1_ref,2,1,33,ref,14,B,A,oh daar ja met die verticale balk weer,00:11:36.523,696523,00:11:38.604,698604,oh daar ja met die verticale balk weer
+75076,2.1_ref,2,1,33,ref,14,B,B,ja,00:11:38.524,698524,00:11:38.975,698975,ja
+75076,2.1_ref,2,1,33,ref,14,B,A,ja dat is bij mij nummer #vijftien#,00:11:38.937,698937,00:11:40.500,700500,ja dat is bij mij nummer
+75076,2.1_loc,2,1,34,loc,14,B,B,en hij uh staat helemaal rechts onderaan,00:11:41.084,701084,00:11:43.643,703643,en hij uh staat helemaal rechts onderaan
+75076,2.1_loc,2,1,34,loc,14,B,A,helemaal rechts?,00:11:44.512,704512,00:11:45.717,705717,helemaal rechts
+75076,2.1_loc,2,1,34,loc,14,B,B,in de rechteronderhoek,00:11:45.331,705331,00:11:46.662,706662,in de rechteronderhoek
+75076,2.1_loc,2,1,34,loc,14,B,A,oh nee staat die bij mij niet,00:11:46.622,706622,00:11:47.929,707929,oh nee staat die bij mij niet
+75076,2.2_ref,2,2,35,ref,9,A,A,um ik heb die ene *breath* uh met een soort van harf] halve cirkel bovenop,00:11:49.904,709904,00:11:55.063,715063,um ik heb die ene uh met een soort van halve cirkel bovenop
+75076,2.2_ref,2,2,35,ref,9,A,A,en weer zo'n uitsteeksel rechts bovenop,00:11:55.298,715298,00:11:57.461,717461,en weer zon uitsteeksel rechts bovenop
+75076,2.2_ref,2,2,35,ref,9,A,B,oh ja en een uitsteeksel links en een ding eronder,00:11:58.050,718050,00:12:00.556,720556,oh ja en een uitsteeksel links en een ding eronder
+75076,2.2_ref,2,2,35,ref,9,A,A,ja,00:12:00.248,720248,00:12:00.674,720674,ja
+75076,2.2_ref,2,2,35,ref,9,A,B,dat is #O#,00:12:00.686,720686,00:12:01.663,721663,dat is
+75076,2.2_loc,2,2,36,loc,9,A,A,en hij staat bij mij um *stutter* net iets rechts van de middellijn,00:12:03.386,723386,00:12:08.120,728120,en hij staat bij mij um net iets rechts van de middellijn
+75076,2.2_loc,2,2,36,loc,9,A,A,en ook iets boven de middellijn,00:12:08.152,728152,00:12:09.614,729614,en ook iets boven de middellijn
+75076,2.2_loc,2,2,36,loc,9,A,B,hmhm,00:12:08.215,728215,00:12:08.737,728737,hmhm
+75076,2.2_loc,2,2,36,loc,9,A,B,oh boven de middellijn?,00:12:09.752,729752,00:12:10.971,730971,oh boven de middellijn
+75076,2.2_loc,2,2,36,loc,9,A,A,ja en er passen er nog twee boven denk ik,00:12:10.701,730701,00:12:12.704,732704,ja en er passen er nog twee boven denk ik
+75076,2.2_loc,2,2,36,loc,9,A,B,nee,00:12:11.105,731105,00:12:11.485,731485,nee
+75076,2.2_loc,2,2,36,loc,9,A,B,nee nee nee maar daar staat die bij mij niet,00:12:12.757,732757,00:12:14.451,734451,nee nee nee maar daar staat die bij mij niet
+75076,2.2_loc,2,2,36,loc,9,A,A,oké,00:12:14.031,734031,00:12:14.449,734449,oké
+75076,2.2_loc,2,2,36,loc,9,A,B,mij staat die eronder,00:12:14.581,734581,00:12:15.516,735516,mij staat die eronder
+75076,2.3_ref,2,3,37,ref,16,B,B,uh oké dit is um *sniff* uh eentje met twee van die kegels eentje boven en eentje links,00:12:16.269,736269,00:12:22.743,742743,uh oké dit is um uh eentje met twee van die kegels eentje boven en eentje links
+75076,2.3_ref,2,3,37,ref,16,B,A,ja en rechts weer die trap,00:12:22.891,742891,00:12:24.250,744250,ja en rechts weer die trap
+75076,2.3_ref,2,3,37,ref,16,B,B,e] en,00:12:23.116,743116,00:12:23.641,743641,en
+75076,2.3_ref,2,3,37,ref,16,B,B,ja,00:12:24.607,744607,00:12:25.038,745038,ja
+75076,2.3_ref,2,3,37,ref,16,B,A,oké dat is bij mij nummer #elf#,00:12:25.030,745030,00:12:26.522,746522,oké dat is bij mij nummer
+75076,2.3_loc,2,3,38,loc,16,B,B,en hij staat um net iets links van de middellijn en net iets boven de middellijn,00:12:28.566,748566,00:12:33.443,753443,en hij staat um net iets links van de middellijn en net iets boven de middellijn
+75076,2.3_loc,2,3,38,loc,16,B,A,ja staat die bij mij ook,00:12:33.016,753016,00:12:34.379,754379,ja staat die bij mij ook
+75076,2.4_ref,2,4,39,ref,3,A,A,uh ik heb weer dat wijnglas wat je daarstraks zei,00:12:36.055,756055,00:12:38.413,758413,uh ik heb weer dat wijnglas wat je daarstraks zei
+75076,2.4_ref,2,4,39,ref,3,A,B,oh ja,00:12:38.243,758243,00:12:38.798,758798,oh ja
+75076,2.4_ref,2,4,39,ref,3,A,B,uh waarom zie ik hem nou gewoon niet? oh daar is die,00:12:38.872,758872,00:12:41.610,761610,uh waarom zie ik hem nou gewoon niet oh daar is die
+75076,2.4_ref,2,4,39,ref,3,A,B,dat is #A#,00:12:41.865,761865,00:12:42.504,762504,dat is
+75076,2.4_ref,2,4,39,ref,3,A,A,hmhm,00:12:42.461,762461,00:12:43.060,763060,hmhm
+75076,2.4_loc,2,4,40,loc,3,A,A,en bij mij staat die uh een beetje in het midden van de linkerkant,00:12:44.040,764040,00:12:47.351,767351,en bij mij staat die uh een beetje in het midden van de linkerkant
+75076,2.4_loc,2,4,40,loc,3,A,A,en ik denk dat die wel op de middellijn staat,00:12:47.918,767918,00:12:51.495,771495,en ik denk dat die wel op de middellijn staat
+75076,2.4_loc,2,4,40,loc,3,A,B,um,00:12:50.264,770264,00:12:50.784,770784,um
+75076,2.4_loc,2,4,40,loc,3,A,B,dus in het midden van het de linkerhelft,00:12:52.125,772125,00:12:54.479,774479,dus in het midden van het de linkerhelft
+75076,2.4_loc,2,4,40,loc,3,A,A,ja,00:12:54.292,774292,00:12:54.798,774798,ja
+75076,2.4_loc,2,4,40,loc,3,A,B,oké nee daar staat die bij mij niet bij mij staat die echt links,00:12:54.806,774806,00:12:57.174,777174,oké nee daar staat die bij mij niet bij mij staat die echt links
+75076,2.5_ref,2,5,41,ref,10,B,B,uh ik heb dat ding met de zoutvaatjes of paddenstoelen aan de zijkanten,00:12:59.285,779285,00:13:03.339,783339,uh ik heb dat ding met de zoutvaatjes of paddenstoelen aan de zijkanten
+75076,2.5_ref,2,5,41,ref,10,B,A,ja ik moet even zoeken,00:13:03.195,783195,00:13:05.430,785430,ja ik moet even zoeken
+75076,2.5_ref,2,5,41,ref,10,B,A,uh ja,00:13:06.952,786952,00:13:08.005,788005,uh ja
+75076,2.5_ref,2,5,41,ref,10,B,A,ja is bij mij nummer #negen#,00:13:08.521,788521,00:13:09.837,789837,ja is bij mij nummer
+75076,2.5_ref,2,5,41,ref,10,B,B,oké,00:13:10.006,790006,00:13:10.434,790434,oké
+75076,2.5_loc,2,5,42,loc,10,B,B,uh en hij staat in de rechterhelft,00:13:13.127,793127,00:13:15.785,795785,uh en hij staat in de rechterhelft
+75076,2.5_loc,2,5,42,loc,10,B,A,hmhm,00:13:15.573,795573,00:13:16.094,796094,hmhm
+75076,2.5_loc,2,5,42,loc,10,B,B,en boven de middellijn,00:13:16.269,796269,00:13:18.063,798063,en boven de middellijn
+75076,2.5_loc,2,5,42,loc,10,B,B,en er past er nog eentje rechts naast,00:13:18.371,798371,00:13:21.732,801732,en er past er nog eentje rechts naast
+75076,2.5_loc,2,5,42,loc,10,B,A,ja,00:13:21.571,801571,00:13:22.100,802100,ja
+75076,2.5_loc,2,5,42,loc,10,B,B,en hij staat ja,00:13:22.232,802232,00:13:23.511,803511,en hij staat ja
+75076,2.5_loc,2,5,42,loc,10,B,A,hoeveel passen nog boven?,00:13:24.480,804480,00:13:25.880,805880,hoeveel passen nog boven
+75076,2.5_loc,2,5,42,loc,10,B,B,ja anderhalf,00:13:26.235,806235,00:13:27.521,807521,ja anderhalf
+75076,2.5_loc,2,5,42,loc,10,B,A,ja bij mij ook,00:13:28.013,808013,00:13:29.035,809035,ja bij mij ook
+75076,2.5_loc,2,5,42,loc,10,B,B,oké,00:13:29.009,809009,00:13:29.488,809488,oké
+75076,2.5_loc,2,5,42,loc,10,B,A,ik denk dat die wel als je laat maar zeggen het vierkant links] rechtsboven hebt dat die dan een beetje in het midden staat,00:13:29.144,809144,00:13:34.614,814614,ik denk dat die wel als je laat maar zeggen het vierkant rechtsboven hebt dat die dan een beetje in het midden staat
+75076,2.5_loc,2,5,42,loc,10,B,A,ongeveer,00:13:35.103,815103,00:13:35.999,815999,ongeveer
+75076,2.5_loc,2,5,42,loc,10,B,B,het vierkant rechtsboo],00:13:35.956,815956,00:13:37.267,817267,het vierkant
+75076,2.5_loc,2,5,42,loc,10,B,A,stel dat je laat maar zeggen het beeld indeelt in vier uh stukken als je dan een rechthoek als je dan het vierkant rechtsboven neemt dat die dan ja ongeveer een beetje in het midden staat alleen dan net iets,00:13:37.299,817299,00:13:46.309,826309,stel dat je laat maar zeggen het beeld indeelt in vier uh stukken als je dan een rechthoek als je dan het vierkant rechtsboven neemt dat die dan ja ongeveer een beetje in het midden staat alleen dan net iets
+75076,2.5_loc,2,5,42,loc,10,B,B,ja,00:13:40.691,820691,00:13:41.104,821104,ja
+75076,2.5_loc,2,5,42,loc,10,B,A,*breath* eronder en net iets naar links,00:13:46.309,826309,00:13:48.917,828917,eronder en net iets naar links
+75076,2.5_loc,2,5,42,loc,10,B,B,ja hij staat net een beetje daaronder,00:13:46.323,826323,00:13:47.944,827944,ja hij staat net een beetje daaronder
+75076,2.5_loc,2,5,42,loc,10,B,B,ja,00:13:48.195,828195,00:13:48.805,828805,ja
+75076,2.5_loc,2,5,42,loc,10,B,A,oké,00:13:48.960,828960,00:13:49.269,829269,oké
+75076,2.5_loc,2,5,42,loc,10,B,B,um naar links van het hoekje?,00:13:49.649,829649,00:13:52.363,832363,um naar links van het hoekje
+75076,2.5_loc,2,5,42,loc,10,B,A,de],00:13:52.530,832530,00:13:53.173,833173,
+75076,2.5_loc,2,5,42,loc,10,B,B,past er bij jou meer dan één rechts van?,00:13:52.531,832531,00:13:54.670,834670,past er bij jou meer dan één rechts van
+75076,2.5_loc,2,5,42,loc,10,B,A,nee wel naar rechts,00:13:53.964,833964,00:13:55.035,835035,nee wel naar rechts
+75076,2.5_loc,2,5,42,loc,10,B,B,ja oké *laugh* mooi,00:13:54.986,834986,00:13:56.268,836268,ja oké mooi
+75076,2.5_loc,2,5,42,loc,10,B,A,ja je hebt gelijk,00:13:55.056,835056,00:13:55.810,835810,ja je hebt gelijk
+75076,2.6_ref,2,6,43,ref,11,A,A,um ik heb die ene met dat ei aan de rechterkant,00:13:57.532,837532,00:14:00.260,840260,um ik heb die ene met dat ei aan de rechterkant
+75076,2.6_ref,2,6,43,ref,11,A,B,oh ja en de twee dingen bovenop,00:14:00.180,840180,00:14:02.085,842085,oh ja en de twee dingen bovenop
+75076,2.6_ref,2,6,43,ref,11,A,A,ja,00:14:01.531,841531,00:14:02.025,842025,ja
+75076,2.6_ref,2,6,43,ref,11,A,B,dat is uh #N#,00:14:02.202,842202,00:14:03.225,843225,dat is uh
+75076,2.6_loc,2,6,44,loc,11,A,A,en bij mij staat die helemaal aan de rechter] linkerkant sorry van het scherm,00:14:04.770,844770,00:14:08.654,848654,en bij mij staat die helemaal aan de linkerkant sorry van het scherm
+75076,2.6_loc,2,6,44,loc,11,A,A,en dan,00:14:08.868,848868,00:14:09.431,849431,en dan
+75076,2.6_loc,2,6,44,loc,11,A,B,helemaal links,00:14:08.968,848968,00:14:10.023,850023,helemaal links
+75076,2.6_loc,2,6,44,loc,11,A,A,helemaal links,00:14:10.027,850027,00:14:11.140,851140,helemaal links
+75076,2.6_loc,2,6,44,loc,11,A,B,aan de linker],00:14:10.144,850144,00:14:10.735,850735,aan de
+75076,2.6_loc,2,6,44,loc,11,A,B,oké nee bij mij f] f] zit er nog ruimte tussen,00:14:10.920,850920,00:14:13.056,853056,oké nee bij mij zit er nog ruimte tussen
+75076,2.6_loc,2,6,44,loc,11,A,A,ja oké ja *stutter* er zou er geen figuur tussen meer of,00:14:13.166,853166,00:14:16.617,856617,ja oké ja er zou er geen figuur tussen meer of
+75076,2.6_loc,2,6,44,loc,11,A,B,bij mij passen er twee tussen dus,00:14:15.960,855960,00:14:17.937,857937,bij mij passen er twee tussen dus
+75076,2.6_loc,2,6,44,loc,11,A,A,oké laat maar *laugh*,00:14:17.112,857112,00:14:18.141,858141,oké laat maar
+75076,2.7_ref,2,7,45,ref,12,B,B,uh ik heb die ene met dat uh dat plateautje hoe noemde jij dat? aan de rechterkant,00:14:20.097,860097,00:14:25.539,865539,uh ik heb die ene met dat uh dat plateautje hoe noemde jij dat aan de rechterkant
+75076,2.7_ref,2,7,45,ref,12,B,A,hmhm,00:14:24.146,864146,00:14:24.973,864973,hmhm
+75076,2.7_ref,2,7,45,ref,12,B,B,en dan een uitsteeksel links met daar weer een uitsteeksel bovenop,00:14:25.680,865680,00:14:29.277,869277,en dan een uitsteeksel links met daar weer een uitsteeksel bovenop
+75076,2.7_ref,2,7,45,ref,12,B,A,ja dat is nummer #zeven# bij mij,00:14:29.159,869159,00:14:30.687,870687,ja dat is nummer bij mij
+75076,2.7_loc,2,7,46,loc,12,B,B,en uh die staat aan de linkerkant,00:14:32.985,872985,00:14:36.154,876154,en uh die staat aan de linkerkant
+75076,2.7_loc,2,7,46,loc,12,B,A,hmhm,00:14:35.701,875701,00:14:36.580,876580,hmhm
+75076,2.7_loc,2,7,46,loc,12,B,B,er passen er twee vanaf de linkerkant tussen,00:14:36.329,876329,00:14:38.584,878584,er passen er twee vanaf de linkerkant tussen
+75076,2.7_loc,2,7,46,loc,12,B,A,hmhm,00:14:38.633,878633,00:14:39.116,879116,hmhm
+75076,2.7_loc,2,7,46,loc,12,B,B,en hij staat ook uh wel een stukje boven de middellijn,00:14:39.009,879009,00:14:43.966,883966,en hij staat ook uh wel een stukje boven de middellijn
+75076,2.7_loc,2,7,46,loc,12,B,B,met dan ik denk dat er één tussen past vanaf de middellijn en niet één boven,00:14:44.123,884123,00:14:48.587,888587,met dan ik denk dat er één tussen past vanaf de middellijn en niet één boven
+75076,2.7_loc,2,7,46,loc,12,B,A,dan is bij mij nee niet de goede plek,00:14:49.404,889404,00:14:51.869,891869,dan is bij mij nee niet de goede plek
+75076,2.8_ref,2,8,47,ref,7,A,A,um f] ik heb die ene weer met dat uh een soort van tafeltje laat maar zeggen aan de bovenkant dat het zo er zo doorheen gaat met twee van die pootjes er onderaan,00:14:53.070,893070,00:15:00.440,900440,um ik heb die ene weer met dat uh een soort van tafeltje laat maar zeggen aan de bovenkant dat het zo er zo doorheen gaat met twee van die pootjes er onderaan
+75076,2.8_ref,2,8,47,ref,7,A,B,oh ja die,00:14:59.717,899717,00:15:00.711,900711,oh ja die
+75076,2.8_ref,2,8,47,ref,7,A,A,met dat ding erbovenop *laugh*,00:15:00.758,900758,00:15:02.443,902443,met dat ding erbovenop
+75076,2.8_ref,2,8,47,ref,7,A,B,dat is ,00:15:00.817,900817,00:15:01.519,901519,dat is
+75076,2.8_ref,2,8,47,ref,7,A,B,ja *laugh* dat is #P#,00:15:02.211,902211,00:15:03.998,903998,ja dat is
+75076,2.8_ref,2,8,47,ref,7,A,A,hmhm,00:15:04.090,904090,00:15:04.707,904707,hmhm
+75076,2.8_loc,2,8,48,loc,7,A,A,bij mij staat die aan de rechterkant van het scherm,00:15:05.523,905523,00:15:07.511,907511,bij mij staat die aan de rechterkant van het scherm
+75076,2.8_loc,2,8,48,loc,7,A,B,ja,00:15:07.562,907562,00:15:07.818,907818,ja
+75076,2.8_loc,2,8,48,loc,7,A,A,ik denk net iets boven de middellijn ja net iets boven de uh middellijn,00:15:07.972,907972,00:15:12.074,912074,ik denk net iets boven de middellijn ja net iets boven de uh middellijn
+75076,2.8_loc,2,8,48,loc,7,A,A,en hij staat wel redelijk in het midden van de rechterkant,00:15:12.680,912680,00:15:15.356,915356,en hij staat wel redelijk in het midden van de rechterkant
+75076,2.8_loc,2,8,48,loc,7,A,B,mmm,00:15:12.902,912902,00:15:13.517,913517,mmm
+75076,2.8_loc,2,8,48,loc,7,A,A,er passen nog twee boven en er past er sowieso nog eentje naast,00:15:15.510,915510,00:15:18.189,918189,er passen nog twee boven en er past er sowieso nog eentje naast
+75076,2.8_loc,2,8,48,loc,7,A,B,hoe zeker ben je dat die net iets boven de middellijn zit? ik zou hem er echt op plaatsen *laugh*,00:15:17.316,917316,00:15:21.897,921897,hoe zeker ben je dat die net iets boven de middellijn zit ik zou hem er echt op plaatsen
+75076,2.8_loc,2,8,48,loc,7,A,A,ja zou ook wel kunnen,00:15:21.417,921417,00:15:22.914,922914,ja zou ook wel kunnen
+75076,2.8_loc,2,8,48,loc,7,A,B,uh even kijken,00:15:23.338,923338,00:15:24.499,924499,uh even kijken
+75076,2.8_loc,2,8,48,loc,7,A,A,even kijken als ik het scherm kijk,00:15:23.619,923619,00:15:25.105,925105,even kijken als ik het scherm kijk
+75076,2.8_loc,2,8,48,loc,7,A,A,ja laat dat de onderkant van de ja nee d] hij loopt erdoorheen of hij zit er net iets boven,00:15:25.615,925615,00:15:30.529,930529,ja laat dat de onderkant van de ja nee hij loopt erdoorheen of hij zit er net iets boven
+75076,2.8_loc,2,8,48,loc,7,A,B,*stutter* ja ik weet niet,00:15:28.719,928719,00:15:30.479,930479,ja ik weet niet
+75076,2.8_loc,2,8,48,loc,7,A,B,ik denk dat het wel dezelfde plek is ja,00:15:30.592,930592,00:15:32.198,932198,ik denk dat het wel dezelfde plek is ja
+75076,2.8_loc,2,8,48,loc,7,A,A,hmhm,00:15:32.002,932002,00:15:32.638,932638,hmhm
+75076,2.9_ref,2,9,49,ref,6,B,B,uh dit is die ene met het ei met de stok erdoorheen,00:15:34.768,934768,00:15:37.432,937432,uh dit is die ene met het ei met de stok erdoorheen
+75076,2.9_ref,2,9,49,ref,6,B,A,ja is bij mij nummer #vijf#,00:15:37.599,937599,00:15:39.600,939600,ja is bij mij nummer
+75076,2.9_loc,2,9,50,loc,6,B,B,en uh hij staat aan de linkerkant,00:15:42.279,942279,00:15:44.630,944630,en uh hij staat aan de linkerkant
+75076,2.9_loc,2,9,50,loc,6,B,B,uh in het midden van de linkerkant zeg maar,00:15:44.741,944741,00:15:46.855,946855,uh in het midden van de linkerkant zeg maar
+75076,2.9_loc,2,9,50,loc,6,B,B,en uh net wat boven de middellijn,00:15:47.402,947402,00:15:49.838,949838,en uh net wat boven de middellijn
+75076,2.9_loc,2,9,50,loc,6,B,A,staat die bij mij niet,00:15:49.672,949672,00:15:50.819,950819,staat die bij mij niet
+75076,2.9_loc,2,9,50,loc,6,B,B,oké,00:15:50.721,950721,00:15:51.347,951347,oké
+75076,2.10_ref,2,10,51,ref,13,A,A,oh ik heb weer dat uh ding wat op een um op een vierkant staat met die twee soort van spiraaltjes aan beide kanten,00:15:53.208,953208,00:15:59.468,959468,oh ik heb weer dat uh ding wat op een um op een vierkant staat met die twee soort van spiraaltjes aan beide kanten
+75076,2.10_ref,2,10,51,ref,13,A,B,oh ja,00:15:58.564,958564,00:15:59.195,959195,oh ja
+75076,2.10_ref,2,10,51,ref,13,A,B,dat is uh #J#,00:15:59.438,959438,00:16:00.560,960560,dat is uh
+75076,2.10_loc,2,10,52,loc,13,A,A,bij mij staat die helemaal rechtsonder in de hoek,00:16:01.760,961760,00:16:03.798,963798,bij mij staat die helemaal rechtsonder in de hoek
+75076,2.10_loc,2,10,52,loc,13,A,B,nee daar staat die bij mij niet,00:16:04.009,964009,00:16:05.574,965574,nee daar staat die bij mij niet
+75076,2.11_ref,2,11,53,ref,2,B,B,uh dit is die ene met de punt boven op dat uh driehoek,00:16:07.424,967424,00:16:10.444,970444,uh dit is die ene met de punt boven op dat uh driehoek
+75076,2.11_ref,2,11,53,ref,2,B,A,ja is bij mij nummer #zes#,00:16:10.184,970184,00:16:11.668,971668,ja is bij mij nummer
+75076,2.11_loc,2,11,54,loc,2,B,B,oh en hij staat uh *laugh* aan de rechterkant,00:16:14.184,974184,00:16:16.444,976444,oh en hij staat uh aan de rechterkant
+75076,2.11_loc,2,11,54,loc,2,B,A,ja,00:16:16.549,976549,00:16:16.983,976983,ja
+75076,2.11_loc,2,11,54,loc,2,B,B,um er past er nog eentje rechts naast en hij staat een stukje onder de middellijn er past er eentje onder,00:16:16.829,976829,00:16:23.022,983022,um er past er nog eentje rechts naast en hij staat een stukje onder de middellijn er past er eentje onder
+75076,2.11_loc,2,11,54,loc,2,B,A,ja ik denk dat we dezelfde plek hebben *click of the computer*,00:16:23.141,983141,00:16:24.649,984649,ja ik denk dat we dezelfde plek hebben
+75076,2.12_ref,2,12,55,ref,15,A,A,um f] ik heb die ene m] uh met dat vierkant laat maar zeggen een beetje aan de onderkant erdoorheen,00:16:26.264,986264,00:16:31.439,991439,um ik heb die ene uh met dat vierkant laat maar zeggen een beetje aan de onderkant erdoorheen
+75076,2.12_ref,2,12,55,ref,15,A,A,en dan die L aan de linkerkant,00:16:31.575,991575,00:16:33.543,993543,en dan die l aan de linkerkant
+75076,2.12_ref,2,12,55,ref,15,A,B,oh die,00:16:31.739,991739,00:16:32.284,992284,oh die
+75076,2.12_ref,2,12,55,ref,15,A,B,ja,00:16:32.719,992719,00:16:33.223,993223,ja
+75076,2.12_ref,2,12,55,ref,15,A,B,dat is #C#,00:16:33.362,993362,00:16:34.273,994273,dat is
+75076,2.12_loc,2,12,56,loc,15,A,A,en bij mij staat die f] uh een bee] helemaal bovenaan er past er geen meer uh naar de bovenlijn en dan aan de rechterkant beetje in het midden laat maar zeggen,00:16:36.348,996348,00:16:45.120,1005120,en bij mij staat die uh een helemaal bovenaan er past er geen meer uh naar de bovenlijn en dan aan de rechterkant beetje in het midden laat maar zeggen
+75076,2.12_loc,2,12,56,loc,15,A,B,hmhm,00:16:40.588,1000588,00:16:41.261,1001261,hmhm
+75076,2.12_loc,2,12,56,loc,15,A,B,ja,00:16:42.050,1002050,00:16:42.405,1002405,ja
+75076,2.12_loc,2,12,56,loc,15,A,B,ja daar heb ik hem ook staan,00:16:45.100,1005100,00:16:46.546,1006546,ja daar heb ik hem ook staan
+75076,2.13_ref,2,13,57,ref,8,B,B,um dit is oh die ene die ik een kip noemde maar die niet de kip was met het boek uh en dan de twee stapeltjes aan de p] zijkant van het boek,00:16:48.552,1008552,00:16:55.378,1015378,um dit is oh die ene die ik een kip noemde maar die niet de kip was met het boek uh en dan de twee stapeltjes aan de zijkant van het boek
+75076,2.13_ref,2,13,57,ref,8,B,A,ja klopt dat is bij mij #negen#,00:16:52.715,1012715,00:16:56.339,1016339,ja klopt dat is bij mij
+75076,2.13_loc,2,13,58,loc,8,B,B,en hij staat aan de linkerkant uh helemaal onderaan,00:16:58.434,1018434,00:17:02.202,1022202,en hij staat aan de linkerkant uh helemaal onderaan
+75076,2.13_loc,2,13,58,loc,8,B,A,hmhm,00:17:02.045,1022045,00:17:02.580,1022580,hmhm
+75076,2.13_loc,2,13,58,loc,8,B,B,en dan ja iets rechts van het midden,00:17:02.713,1022713,00:17:06.497,1026497,en dan ja iets rechts van het midden
+75076,2.13_loc,2,13,58,loc,8,B,A,er zouden nog drie aan de linkerkant passen ongeveer?,00:17:05.362,1025362,00:17:07.938,1027938,er zouden nog drie aan de linkerkant passen ongeveer
+75076,2.13_loc,2,13,58,loc,8,B,B,ja denk het wel,00:17:07.846,1027846,00:17:08.995,1028995,ja denk het wel
+75076,2.13_loc,2,13,58,loc,8,B,A,ja staat die bij mij op dezelfde plek denk ik *click of the computer*,00:17:08.565,1028565,00:17:10.506,1030506,ja staat die bij mij op dezelfde plek denk ik
+75076,2.14_ref,2,14,59,ref,1,A,A,um f] dit is die ene weer met dat paddenstoeltje bovenop en dan dat hele grote vierkant aan de rechterkant erbij en die twee stapeltjes aan de linkerkant,00:17:11.678,1031678,00:17:19.921,1039921,um dit is die ene weer met dat paddenstoeltje bovenop en dan dat hele grote vierkant aan de rechterkant erbij en die twee stapeltjes aan de linkerkant
+75076,2.14_ref,2,14,59,ref,1,A,B,oh die,00:17:17.855,1037855,00:17:18.675,1038675,oh die
+75076,2.14_ref,2,14,59,ref,1,A,B,ja,00:17:18.815,1038815,00:17:19.080,1039080,ja
+75076,2.14_ref,2,14,59,ref,1,A,B,dat is #G#,00:17:19.314,1039314,00:17:20.097,1040097,dat is
+75076,2.14_loc,2,14,60,loc,1,A,A,bij mij staat die n] echt ja nee niet op de middelijn als je het scherm laat maar zeggen in tweeën deelt zo staat die net iets links,00:17:21.738,1041738,00:17:28.941,1048941,bij mij staat die echt ja nee niet op de middelijn als je het scherm laat maar zeggen in tweeën deelt zo staat die net iets links
+75076,2.14_loc,2,14,60,loc,1,A,B,ja,00:17:28.820,1048820,00:17:29.214,1049214,ja
+75076,2.14_loc,2,14,60,loc,1,A,A,en net iets onder de middellijn denk ik,00:17:29.298,1049298,00:17:32.424,1052424,en net iets onder de middellijn denk ik
+75076,2.14_loc,2,14,60,loc,1,A,B,ja ik heb hem ook onder de middellijn,00:17:32.397,1052397,00:17:34.134,1054134,ja ik heb hem ook onder de middellijn
+75076,2.14_loc,2,14,60,loc,1,A,A,ja,00:17:34.256,1054256,00:17:34.534,1054534,ja
+75076,2.14_loc,2,14,60,loc,1,A,B,um,00:17:35.072,1055072,00:17:35.565,1055565,um
+75076,2.15_ref,2,15,61,ref,4,B,B,oh nou heb ik wel de kip met het isteken aan de rechterkant,00:17:37.732,1057732,00:17:40.510,1060510,oh nou heb ik wel de kip met het isteken aan de rechterkant
+75076,2.15_ref,2,15,61,ref,4,B,A,ja,00:17:39.949,1059949,00:17:40.649,1060649,ja
+75076,2.15_ref,2,15,61,ref,4,B,A,is bij mij nummer #twee# trouwens,00:17:41.047,1061047,00:17:42.648,1062648,is bij mij nummer trouwens
+75076,2.15_loc,2,15,62,loc,4,B,B,en hij staat um *smack one's lips* aan de linkerkant oh god hij zweeft een beetje uh onder de middellijn,00:17:44.155,1064155,00:17:50.349,1070349,en hij staat um aan de linkerkant oh god hij zweeft een beetje uh onder de middellijn
+75076,2.15_loc,2,15,62,loc,4,B,A,ja,00:17:48.651,1068651,00:17:49.091,1069091,ja
+75076,2.15_loc,2,15,62,loc,4,B,B,um *smack one's lips* ja er past er ruim eentje links naast en ruim eentje onder,00:17:51.081,1071081,00:17:55.663,1075663,um ja er past er ruim eentje links naast en ruim eentje onder
+75076,2.15_loc,2,15,62,loc,4,B,A,dan denk ik dat we dezelfde plek hebben,00:17:55.368,1075368,00:17:57.270,1077270,dan denk ik dat we dezelfde plek hebben
+75076,2.15_loc,2,15,62,loc,4,B,A,even kijken,00:17:57.557,1077557,00:17:58.293,1078293,even kijken
+75076,2.16_ref,2,16,63,ref,5,A,A,uh ik heb die hele compacte weer,00:18:00.176,1080176,00:18:01.775,1081775,uh ik heb die hele compacte weer
+75076,2.16_ref,2,16,63,ref,5,A,B,oh die dat is uh #E#,00:18:01.789,1081789,00:18:03.820,1083820,oh die dat is uh
+75076,2.16_loc,2,16,64,loc,5,A,A,en bij mij staat die *breath* um even kijken net iets onder de middellijn,00:18:05.520,1085520,00:18:11.436,1091436,en bij mij staat die um even kijken net iets onder de middellijn
+75076,2.16_loc,2,16,64,loc,5,A,B,nee bij mij staat die boven,00:18:11.460,1091460,00:18:12.924,1092924,nee bij mij staat die boven
+75076,2.16_loc,2,16,64,loc,5,A,A,en net iets,00:18:11.514,1091514,00:18:12.466,1092466,en net iets
+75076,2.16_loc,2,16,64,loc,5,A,A,oh,00:18:12.654,1092654,00:18:13.107,1093107,oh
+75076,3.1_ref,3,1,65,ref,9,B,B,uh dit is die ene met de ha] halve cirkel aan de achterkant,00:18:15.482,1095482,00:18:19.792,1099792,uh dit is die ene met de halve cirkel aan de achterkant
+75076,3.1_ref,3,1,65,ref,9,B,A,ja,00:18:19.805,1099805,00:18:20.718,1100718,ja
+75076,3.1_ref,3,1,65,ref,9,B,B,en een kegeltje rechts,00:18:19.925,1099925,00:18:21.678,1101678,en een kegeltje rechts
+75076,3.1_ref,3,1,65,ref,9,B,A,ja,00:18:21.589,1101589,00:18:21.992,1101992,ja
+75076,3.1_ref,3,1,65,ref,9,B,A,is bij mij nummer #acht#,00:18:22.045,1102045,00:18:23.214,1103214,is bij mij nummer
+75076,3.1_loc,3,1,66,loc,9,B,B,en deze staat um aan de rechterkant er past er eentje van rechts tussen en er past geen meer boven,00:18:25.748,1105748,00:18:32.270,1112270,en deze staat um aan de rechterkant er past er eentje van rechts tussen en er past geen meer boven
+75076,3.1_loc,3,1,66,loc,9,B,B,oh hij staat dus aan de bovenkant van de middellijn,00:18:33.001,1113001,00:18:34.577,1114577,oh hij staat dus aan de bovenkant van de middellijn
+75076,3.1_loc,3,1,66,loc,9,B,A,ja,00:18:34.947,1114947,00:18:35.788,1115788,ja
+75076,3.1_loc,3,1,66,loc,9,B,A,er past nee er past bij mij ook geentje meer boven,00:18:35.873,1115873,00:18:38.576,1118576,er past nee er past bij mij ook geentje meer boven
+75076,3.1_loc,3,1,66,loc,9,B,B,de er past een halve boven,00:18:36.886,1116886,00:18:38.726,1118726,de er past een halve boven
+75076,3.2_ref,3,2,67,ref,10,A,A,ik heb diegene met die zoutvaatjes weer,00:18:41.664,1121664,00:18:43.526,1123526,ik heb diegene met die zoutvaatjes weer
+75076,3.2_ref,3,2,67,ref,10,A,B,oh die dat is #F#,00:18:43.692,1123692,00:18:44.829,1124829,oh die dat is
+75076,3.2_loc,3,2,68,loc,10,A,A,en bij mij staat die n] of op de middellijn of er net iets onder,00:18:45.920,1125920,00:18:49.809,1129809,en bij mij staat die of op de middellijn of er net iets onder
+75076,3.2_loc,3,2,68,loc,10,A,A,aan de linkerkant in het midden laat maar zeggen,00:18:50.036,1130036,00:18:52.262,1132262,aan de linkerkant in het midden laat maar zeggen
+75076,3.2_loc,3,2,68,loc,10,A,B,uh nee daar staat die bij mij niet,00:18:53.243,1133243,00:18:54.564,1134564,uh nee daar staat die bij mij niet
+75076,3.2_loc,3,2,68,loc,10,A,A,oké,00:18:54.421,1134421,00:18:54.661,1134661,oké
+75076,3.3_ref,3,3,69,ref,15,B,B,uh dit is die ene met dat uh f] uh vlak eromheen,00:18:56.736,1136736,00:19:00.979,1140979,uh dit is die ene met dat uh uh vlak eromheen
+75076,3.3_ref,3,3,69,ref,15,B,B,dat vierkant zo,00:19:01.042,1141042,00:19:02.170,1142170,dat vierkant zo
+75076,3.3_ref,3,3,69,ref,15,B,B,uh en de #L#,00:19:02.320,1142320,00:19:03.251,1143251,uh en de
+75076,3.3_ref,3,3,69,ref,15,B,A,ja,00:19:02.486,1142486,00:19:03.266,1143266,ja
+75076,3.3_ref,3,3,69,ref,15,B,B,aan de linkerkant,00:19:03.389,1143389,00:19:04.541,1144541,aan de linkerkant
+75076,3.3_ref,3,3,69,ref,15,B,A,ja is bij mij nummer #dertien#,00:19:04.203,1144203,00:19:05.492,1145492,ja is bij mij nummer
+75076,3.3_loc,3,3,70,loc,15,B,B,en hij staat uh linksboven,00:19:07.600,1147600,00:19:10.231,1150231,en hij staat uh linksboven
+75076,3.3_loc,3,3,70,loc,15,B,B,past er misschien net eentje links naast maar geen boven net niet,00:19:10.816,1150816,00:19:14.903,1154903,past er misschien net eentje links naast maar geen boven net niet
+75076,3.3_loc,3,3,70,loc,15,B,A,oh,00:19:14.298,1154298,00:19:14.546,1154546,oh
+75076,3.3_loc,3,3,70,loc,15,B,A,nee staat die bij mij niet *click of the computer*,00:19:14.680,1154680,00:19:15.887,1155887,nee staat die bij mij niet
+75076,3.4_ref,3,4,71,ref,12,A,A,ik heb diegene met dat uh plateautje weer aan de rechterkant en dan dat uitsteeksel met die piek erop,00:19:17.333,1157333,00:19:22.620,1162620,ik heb diegene met dat uh plateautje weer aan de rechterkant en dan dat uitsteeksel met die piek erop
+75076,3.4_ref,3,4,71,ref,12,A,B,oh ja,00:19:21.380,1161380,00:19:21.731,1161731,oh ja
+75076,3.4_ref,3,4,71,ref,12,A,B,dat is #C#,00:19:22.187,1162187,00:19:23.207,1163207,dat is
+75076,3.4_loc,3,4,72,loc,12,A,A,bij mij staat die uh net iets rechts van de middellijn denk ik,00:19:24.517,1164517,00:19:29.885,1169885,bij mij staat die uh net iets rechts van de middellijn denk ik
+75076,3.4_loc,3,4,72,loc,12,A,B,ja,00:19:29.800,1169800,00:19:30.183,1170183,ja
+75076,3.4_loc,3,4,72,loc,12,A,A,en ja net een beetje als je het scherm door de helft verdeelt dat die dan net ja hoe zeg je dat?,00:19:30.177,1170177,00:19:37.739,1177739,en ja net een beetje als je het scherm door de helft verdeelt dat die dan net ja hoe zeg je dat
+75076,3.4_loc,3,4,72,loc,12,A,B,staat die onder of boven de middellijn?,00:19:37.683,1177683,00:19:39.445,1179445,staat die onder of boven de middellijn
+75076,3.4_loc,3,4,72,loc,12,A,A,als j],00:19:37.835,1177835,00:19:38.164,1178164,als
+75076,3.4_loc,3,4,72,loc,12,A,A,boven,00:19:38.958,1178958,00:19:39.674,1179674,boven
+75076,3.4_loc,3,4,72,loc,12,A,B,boven nee bij mij staat die onder,00:19:39.568,1179568,00:19:41.087,1181087,boven nee bij mij staat die onder
+75076,3.4_loc,3,4,72,loc,12,A,A,oké,00:19:40.643,1180643,00:19:41.406,1181406,oké
+75076,3.5_ref,3,5,73,ref,1,B,B,uh ik heb die ene met het paddenstoeltje bovenop,00:19:43.471,1183471,00:19:46.304,1186304,uh ik heb die ene met het paddenstoeltje bovenop
+75076,3.5_ref,3,5,73,ref,1,B,A,mmm ja nummer n] en dat vierkante vlak?,00:19:46.291,1186291,00:19:49.594,1189594,mmm ja nummer en dat vierkante vlak
+75076,3.5_ref,3,5,73,ref,1,B,B,ja,00:19:49.492,1189492,00:19:49.896,1189896,ja
+75076,3.5_ref,3,5,73,ref,1,B,A,ja nummer #negen#,00:19:50.008,1190008,00:19:50.881,1190881,ja nummer
+75076,3.5_loc,3,5,74,loc,1,B,B,en hij staat um net iets links van de middellijn en onder de middellijn,00:19:51.804,1191804,00:19:57.627,1197627,en hij staat um net iets links van de middellijn en onder de middellijn
+75076,3.5_loc,3,5,74,loc,1,B,A,hmhm,00:19:54.729,1194729,00:19:55.337,1195337,hmhm
+75076,3.5_loc,3,5,74,loc,1,B,A,past er nog eentje onder?,00:19:56.448,1196448,00:19:57.715,1197715,past er nog eentje onder
+75076,3.5_loc,3,5,74,loc,1,B,B,ja daar past er nog eentje onder,00:19:58.081,1198081,00:19:59.275,1199275,ja daar past er nog eentje onder
+75076,3.5_loc,3,5,74,loc,1,B,A,ja staat die bij mij ook,00:19:58.901,1198901,00:20:00.293,1200293,ja staat die bij mij ook
+75076,3.6_ref,3,6,75,ref,4,A,A,uh ik heb de kip,00:20:01.828,1201828,00:20:02.710,1202710,uh ik heb de kip
+75076,3.6_ref,3,6,75,ref,4,A,B,dat is #M#,00:20:04.044,1204044,00:20:04.840,1204840,dat is
+75076,3.6_ref,3,6,75,ref,4,A,A,hmhm,00:20:04.808,1204808,00:20:05.364,1205364,hmhm
+75076,3.6_loc,3,6,76,loc,4,A,A,bij mij staat die helemaal uh links onderaan maar er past er nog wel eentje links van,00:20:06.165,1206165,00:20:10.485,1210485,bij mij staat die helemaal uh links onderaan maar er past er nog wel eentje links van
+75076,3.6_loc,3,6,76,loc,4,A,B,ja dat heb ik ook,00:20:10.168,1210168,00:20:11.287,1211287,ja dat heb ik ook
+75076,3.7_ref,3,7,77,ref,7,B,B,uh ik heb die ene met de tafel eromheen,00:20:12.887,1212887,00:20:14.875,1214875,uh ik heb die ene met de tafel eromheen
+75076,3.7_ref,3,7,77,ref,7,B,B,en dat ding erop,00:20:15.305,1215305,00:20:16.268,1216268,en dat ding erop
+75076,3.7_ref,3,7,77,ref,7,B,A,en die pootjes ja,00:20:16.002,1216002,00:20:16.999,1216999,en die pootjes ja
+75076,3.7_ref,3,7,77,ref,7,B,B,ja,00:20:16.953,1216953,00:20:17.328,1217328,ja
+75076,3.7_ref,3,7,77,ref,7,B,A,dat is bij mij nummer #veertien#,00:20:17.066,1217066,00:20:18.077,1218077,dat is bij mij nummer
+75076,3.7_loc,3,7,78,loc,7,B,B,en hij staat um *smack one's lips* ja uh onder helum] helemaal onderaan het scherm en dan misschien net iets links van de middellijn ,00:20:19.655,1219655,00:20:27.127,1227127,en hij staat um ja uh onder helemaal onderaan het scherm en dan misschien net iets links van de middellijn
+75076,3.7_loc,3,7,78,loc,7,B,A,ja heb ik ook,00:20:26.960,1226960,00:20:27.849,1227849,ja heb ik ook
+75076,3.8_ref,3,8,79,ref,16,A,A,uh ik heb diegene weer met dat uh trappetje aan de uh rechterkant dat omgekeerde trappetje laat maar zeggen,00:20:29.490,1229490,00:20:34.763,1234763,uh ik heb diegene weer met dat uh trappetje aan de uh rechterkant dat omgekeerde trappetje laat maar zeggen
+75076,3.8_ref,3,8,79,ref,16,A,A,en die kegel bovenop en die kegel aan de,00:20:35.033,1235033,00:20:36.891,1236891,en die kegel bovenop en die kegel aan de
+75076,3.8_ref,3,8,79,ref,16,A,B,oh die twee ja,00:20:35.428,1235428,00:20:36.454,1236454,oh die twee ja
+75076,3.8_ref,3,8,79,ref,16,A,B,dat is #J#,00:20:36.610,1236610,00:20:37.525,1237525,dat is
+75076,3.8_ref,3,8,79,ref,16,A,A,hmhm,00:20:37.613,1237613,00:20:38.177,1238177,hmhm
+75076,3.8_loc,3,8,80,loc,16,A,A,en bij mij staat die aan de rechterkant van het scherm een beetje in het midden,00:20:38.895,1238895,00:20:41.694,1241694,en bij mij staat die aan de rechterkant van het scherm een beetje in het midden
+75076,3.8_loc,3,8,80,loc,16,A,A,en dan net iets boven de middellijn,00:20:41.831,1241831,00:20:43.441,1243441,en dan net iets boven de middellijn
+75076,3.8_loc,3,8,80,loc,16,A,B,uh dus fe] heel f] duidelijk naar rechts zeg maar,00:20:44.044,1244044,00:20:47.027,1247027,uh dus heel duidelijk naar rechts zeg maar
+75076,3.8_loc,3,8,80,loc,16,A,A,ja,00:20:46.695,1246695,00:20:47.244,1247244,ja
+75076,3.8_loc,3,8,80,loc,16,A,B,oh nee daar staat die bij mij niet,00:20:47.246,1247246,00:20:48.454,1248454,oh nee daar staat die bij mij niet
+75076,3.9_ref,3,9,81,ref,13,B,B,oh ik heb die ene die op zo'n vlak staat en twee van die spiraaldingen aan de zijkant heeft,00:20:50.062,1250062,00:20:54.271,1254271,oh ik heb die ene die op zon vlak staat en twee van die spiraaldingen aan de zijkant heeft
+75076,3.9_ref,3,9,81,ref,13,B,A,ja,00:20:53.231,1253231,00:20:53.797,1253797,ja
+75076,3.9_ref,3,9,81,ref,13,B,A,dat is bij mij nummer #elf#,00:20:53.904,1253904,00:20:55.020,1255020,dat is bij mij nummer
+75076,3.9_loc,3,9,82,loc,13,B,B,en hij staat um links in het midden ergens,00:20:56.834,1256834,00:21:00.600,1260600,en hij staat um links in het midden ergens
+75076,3.9_loc,3,9,82,loc,13,B,A,hmhm,00:21:00.464,1260464,00:21:01.057,1261057,hmhm
+75076,3.9_loc,3,9,82,loc,13,B,B,en net iets onder de middellijn?,00:21:00.642,1260642,00:21:02.227,1262227,en net iets onder de middellijn
+75076,3.9_loc,3,9,82,loc,13,B,A,onder,00:21:02.447,1262447,00:21:03.129,1263129,onder
+75076,3.9_loc,3,9,82,loc,13,B,B,ja,00:21:03.334,1263334,00:21:03.751,1263751,ja
+75076,3.9_loc,3,9,82,loc,13,B,A,nee bij mij staat die erboven,00:21:03.472,1263472,00:21:04.780,1264780,nee bij mij staat die erboven
+75076,3.10_ref,3,10,83,ref,2,A,A,uh ik heb die met die piramide bovenop,00:21:06.553,1266553,00:21:08.427,1268427,uh ik heb die met die piramide bovenop
+75076,3.10_ref,3,10,83,ref,2,A,B,de piramide bovenop,00:21:09.091,1269091,00:21:10.543,1270543,de piramide bovenop
+75076,3.10_ref,3,10,83,ref,2,A,A,of het driehoek,00:21:10.245,1270245,00:21:11.189,1271189,of het driehoek
+75076,3.10_ref,3,10,83,ref,2,A,B,oh driehoek en dan een vaag dingetje links en,00:21:12.983,1272983,00:21:16.196,1276196,oh driehoek en dan een vaag dingetje links en
+75076,3.10_ref,3,10,83,ref,2,A,A,ja,00:21:15.651,1275651,00:21:16.102,1276102,ja
+75076,3.10_ref,3,10,83,ref,2,A,A,zo'n blok rechts,00:21:16.458,1276458,00:21:17.632,1277632,zon blok rechts
+75076,3.10_ref,3,10,83,ref,2,A,B,ja,00:21:17.386,1277386,00:21:17.763,1277763,ja
+75076,3.10_ref,3,10,83,ref,2,A,A,beetje in het midden,00:21:17.696,1277696,00:21:18.430,1278430,beetje in het midden
+75076,3.10_ref,3,10,83,ref,2,A,B,dat is #E#,00:21:18.065,1278065,00:21:18.915,1278915,dat is
+75076,3.10_loc,3,10,84,loc,2,A,A,bij mij staat die aan de l] rechterkant van het scherm,00:21:20.114,1280114,00:21:22.791,1282791,bij mij staat die aan de rechterkant van het scherm
+75076,3.10_loc,3,10,84,loc,2,A,B,hmhm,00:21:22.767,1282767,00:21:23.254,1283254,hmhm
+75076,3.10_loc,3,10,84,loc,2,A,A,onder de middellijn,00:21:22.852,1282852,00:21:23.763,1283763,onder de middellijn
+75076,3.10_loc,3,10,84,loc,2,A,B,ja,00:21:23.737,1283737,00:21:24.136,1284136,ja
+75076,3.10_loc,3,10,84,loc,2,A,A,past er nog wel één flink onder,00:21:24.095,1284095,00:21:25.948,1285948,past er nog wel één flink onder
+75076,3.10_loc,3,10,84,loc,2,A,B,ja,00:21:26.273,1286273,00:21:26.735,1286735,ja
+75076,3.10_loc,3,10,84,loc,2,A,A,oké en even kijken ja net onder de middellijn laat maar zeggen,00:21:26.825,1286825,00:21:30.591,1290591,oké en even kijken ja net onder de middellijn laat maar zeggen
+75076,3.10_loc,3,10,84,loc,2,A,B,en,00:21:27.531,1287531,00:21:27.928,1287928,en
+75076,3.10_loc,3,10,84,loc,2,A,B,en dan staat die in aan het midden in het midden van het rechtervak zeg maar,00:21:30.637,1290637,00:21:33.665,1293665,en dan staat die in aan het midden in het midden van het rechtervak zeg maar
+75076,3.10_loc,3,10,84,loc,2,A,A,niet in het midden van het rechtervak,00:21:34.221,1294221,00:21:35.978,1295978,niet in het midden van het rechtervak
+75076,3.10_loc,3,10,84,loc,2,A,B,passen er twee naast?,00:21:35.657,1295657,00:21:36.987,1296987,passen er twee naast
+75076,3.10_loc,3,10,84,loc,2,A,A,ja ver er passen er wel echt drie naast,00:21:37.010,1297010,00:21:39.132,1299132,ja ver er passen er wel echt drie naast
+75076,3.10_loc,3,10,84,loc,2,A,B,drie naast dus hij staat bijna tegen de middellijn aan,00:21:39.315,1299315,00:21:41.594,1301594,drie naast dus hij staat bijna tegen de middellijn aan
+75076,3.10_loc,3,10,84,loc,2,A,A,ja,00:21:41.580,1301580,00:21:42.276,1302276,ja
+75076,3.10_loc,3,10,84,loc,2,A,B,oké nee daar is de mijne niet,00:21:42.112,1302112,00:21:43.590,1303590,oké nee daar is de mijne niet
+75076,3.11_ref,3,11,85,ref,11,B,B,uh ik heb um die ene met het ei aan de voorkant en twee dingen boven,00:21:47.612,1307612,00:21:51.660,1311660,uh ik heb um die ene met het ei aan de voorkant en twee dingen boven
+75076,3.11_ref,3,11,85,ref,11,B,A,mmm *searching sound*,00:21:52.207,1312207,00:21:53.893,1313893,mmm
+75076,3.11_ref,3,11,85,ref,11,B,A,oh ja dat is bij mij nummer #negen#,00:21:54.763,1314763,00:21:56.331,1316331,oh ja dat is bij mij nummer
+75076,3.11_loc,3,11,86,loc,11,B,B,en hij staat *breath* um *smack one's lips* links van het midden er past er nog net eentje naast,00:21:58.213,1318213,00:22:03.767,1323767,en hij staat um links van het midden er past er nog net eentje naast
+75076,3.11_loc,3,11,86,loc,11,B,B,e],00:22:03.889,1323889,00:22:04.413,1324413,
+75076,3.11_loc,3,11,86,loc,11,B,A,staat die helemaal bovenaan bij jou?,00:22:03.914,1323914,00:22:05.262,1325262,staat die helemaal bovenaan bij jou
+75076,3.11_loc,3,11,86,loc,11,B,B,nee,00:22:05.347,1325347,00:22:05.772,1325772,nee
+75076,3.11_loc,3,11,86,loc,11,B,A,nee staat die bij mij wel,00:22:05.614,1325614,00:22:06.814,1326814,nee staat die bij mij wel
+75076,3.12_ref,3,12,87,ref,6,A,A,uh ik heb die met dat ei en met de staaf erdoorheen,00:22:08.815,1328815,00:22:10.820,1330820,uh ik heb die met dat ei en met de staaf erdoorheen
+75076,3.12_ref,3,12,87,ref,6,A,B,um waar is die?,00:22:10.933,1330933,00:22:13.460,1333460,um waar is die
+75076,3.12_ref,3,12,87,ref,6,A,B,oh daar,00:22:13.873,1333873,00:22:14.301,1334301,oh daar
+75076,3.12_ref,3,12,87,ref,6,A,B,uh dat is #A#,00:22:14.553,1334553,00:22:15.448,1335448,uh dat is
+75076,3.12_loc,3,12,88,loc,6,A,A,bij mij staat die in het uh midden van de rechterkant van het scherm,00:22:16.582,1336582,00:22:19.943,1339943,bij mij staat die in het uh midden van de rechterkant van het scherm
+75076,3.12_loc,3,12,88,loc,6,A,A,en er past er nog ruim eentje onder en er past er ook ruim eentje naast,00:22:20.080,1340080,00:22:23.450,1343450,en er past er nog ruim eentje onder en er past er ook ruim eentje naast
+75076,3.12_loc,3,12,88,loc,6,A,B,hmhm,00:22:20.248,1340248,00:22:20.699,1340699,hmhm
+75076,3.12_loc,3,12,88,loc,6,A,B,nee bij mij staat die echt in het midden f] midden,00:22:22.090,1342090,00:22:24.274,1344274,nee bij mij staat die echt in het midden midden
+75076,3.12_loc,3,12,88,loc,6,A,A,oké,00:22:24.328,1344328,00:22:24.976,1344976,oké
+75076,3.13_ref,3,13,89,ref,5,B,B,uh ik heb die hele compacte,00:22:27.551,1347551,00:22:28.939,1348939,uh ik heb die hele compacte
+75076,3.13_ref,3,13,89,ref,5,B,A,mmm ja is bij mij nummer #één#,00:22:29.203,1349203,00:22:33.145,1353145,mmm ja is bij mij nummer
+75076,3.13_loc,3,13,90,loc,5,B,B,hij staat helemaal aan de bovenkant,00:22:34.935,1354935,00:22:36.662,1356662,hij staat helemaal aan de bovenkant
+75076,3.13_loc,3,13,90,loc,5,B,A,hmhm,00:22:36.466,1356466,00:22:36.884,1356884,hmhm
+75076,3.13_loc,3,13,90,loc,5,B,B,vrij in het midden ik zou zeggen iets links van het midden,00:22:36.858,1356858,00:22:39.752,1359752,vrij in het midden ik zou zeggen iets links van het midden
+75076,3.13_loc,3,13,90,loc,5,B,A,iets bedoel je net links van de middellijn?,00:22:40.787,1360787,00:22:43.502,1363502,iets bedoel je net links van de middellijn
+75076,3.13_loc,3,13,90,loc,5,B,B,net links van de middellijn ja,00:22:43.383,1363383,00:22:44.640,1364640,net links van de middellijn ja
+75076,3.13_loc,3,13,90,loc,5,B,A,ja en dan helemaal bovenaan,00:22:44.229,1364229,00:22:45.605,1365605,ja en dan helemaal bovenaan
+75076,3.13_loc,3,13,90,loc,5,B,B,ja,00:22:45.348,1365348,00:22:45.698,1365698,ja
+75076,3.13_loc,3,13,90,loc,5,B,A,heb ik ook *click of the computer*,00:22:45.758,1365758,00:22:46.383,1366383,heb ik ook
+75076,3.14_ref,3,14,91,ref,8,A,A,um ik heb die met dat boek weer met die twee trapjes erdoorheen,00:22:47.564,1367564,00:22:50.700,1370700,um ik heb die met dat boek weer met die twee trapjes erdoorheen
+75076,3.14_ref,3,14,91,ref,8,A,B,oh ja die,00:22:50.611,1370611,00:22:51.378,1371378,oh ja die
+75076,3.14_ref,3,14,91,ref,8,A,B,uh dat is #H#,00:22:51.797,1371797,00:22:52.606,1372606,uh dat is
+75076,3.14_loc,3,14,92,loc,8,A,A,die staat een beetje op een lastige plek,00:22:54.264,1374264,00:22:55.875,1375875,die staat een beetje op een lastige plek
+75076,3.14_loc,3,14,92,loc,8,A,A,uh of hij staat aan de een beetje in het midden van de linkerkant,00:22:56.016,1376016,00:22:58.800,1378800,uh of hij staat aan de een beetje in het midden van de linkerkant
+75076,3.14_loc,3,14,92,loc,8,A,B,ja,00:22:59.139,1379139,00:22:59.622,1379622,ja
+75076,3.14_loc,3,14,92,loc,8,A,A,en dan past er sowieso nog eentje boven en sowieso ruim nog eentje aan de linkerkant,00:22:59.224,1379224,00:23:04.613,1384613,en dan past er sowieso nog eentje boven en sowieso ruim nog eentje aan de linkerkant
+75076,3.14_loc,3,14,92,loc,8,A,A,anderhalf laat maar zeggen past nog aan de linker,00:23:04.998,1384998,00:23:06.748,1386748,anderhalf laat maar zeggen past nog aan de linker
+75076,3.14_loc,3,14,92,loc,8,A,B,o] oh bij mij past er echt wel twee aan de linkerkant,00:23:05.414,1385414,00:23:09.349,1389349,oh bij mij past er echt wel twee aan de linkerkant
+75076,3.14_loc,3,14,92,loc,8,A,A,ik denk ja ik denk bij mij ook wel *laugh*,00:23:08.937,1388937,00:23:10.776,1390776,ik denk ja ik denk bij mij ook wel
+75076,3.14_loc,3,14,92,loc,8,A,A,even kijken als je goed past,00:23:10.906,1390906,00:23:12.087,1392087,even kijken als je goed past
+75076,3.14_loc,3,14,92,loc,8,A,B,maa] bij mij is wel echt ja echt midden midden van de linkerkant,00:23:11.268,1391268,00:23:14.844,1394844,bij mij is wel echt ja echt midden midden van de linkerkant
+75076,3.14_loc,3,14,92,loc,8,A,A,ja,00:23:15.245,1395245,00:23:16.640,1396640,ja
+75076,3.14_loc,3,14,92,loc,8,A,B,en dan eentje daarboven eigenlijk net boven de middellijn zeg maar,00:23:16.855,1396855,00:23:20.290,1400290,en dan eentje daarboven eigenlijk net boven de middellijn zeg maar
+75076,3.14_loc,3,14,92,loc,8,A,A,ja,00:23:20.676,1400676,00:23:21.128,1401128,ja
+75076,3.14_loc,3,14,92,loc,8,A,B,oké,00:23:21.508,1401508,00:23:22.018,1402018,oké
+75076,3.14_loc,3,14,92,loc,8,A,B,dan uh staat die op dezelfde plek denk ik,00:23:22.191,1402191,00:23:23.838,1403838,dan uh staat die op dezelfde plek denk ik
+75076,3.14_loc,3,14,92,loc,8,A,A,hmhm,00:23:23.745,1403745,00:23:24.368,1404368,hmhm
+75076,3.15_ref,3,15,93,ref,3,B,B,uh ik heb het wijnglas,00:23:26.251,1406251,00:23:27.513,1407513,uh ik heb het wijnglas
+75076,3.15_ref,3,15,93,ref,3,B,A,hmhm,00:23:27.789,1407789,00:23:29.172,1409172,hmhm
+75076,3.15_ref,3,15,93,ref,3,B,A,nummer #tien# is dat bij mij *click of the computer*,00:23:29.559,1409559,00:23:30.803,1410803,nummer is dat bij mij
+75076,3.15_loc,3,15,94,loc,3,B,B,en hij staat uh helemaal aan de onderkant,00:23:32.329,1412329,00:23:34.252,1414252,en hij staat uh helemaal aan de onderkant
+75076,3.15_loc,3,15,94,loc,3,B,A,hmhm,00:23:33.985,1413985,00:23:34.491,1414491,hmhm
+75076,3.15_loc,3,15,94,loc,3,B,B,en dan in het midden van de linkerhelft,00:23:34.553,1414553,00:23:36.582,1416582,en dan in het midden van de linkerhelft
+75076,3.15_loc,3,15,94,loc,3,B,A,ja heb ik ook *click of the computer*,00:23:36.292,1416292,00:23:37.418,1417418,ja heb ik ook
+75076,3.16_ref,3,16,95,ref,14,A,A,ik heb die met die balk en dat ei bovenop,00:23:38.497,1418497,00:23:40.620,1420620,ik heb die met die balk en dat ei bovenop
+75076,3.16_ref,3,16,95,ref,14,A,B,oh ja,00:23:40.518,1420518,00:23:40.989,1420989,oh ja
+75076,3.16_ref,3,16,95,ref,14,A,B,dat is #L#,00:23:41.049,1421049,00:23:41.698,1421698,dat is
+75076,3.16_loc,3,16,96,loc,14,A,A,en bij mij staat die aan de linkerkant van het scherm ik denk net wel langs de middellijn aan de linkerkant,00:23:42.792,1422792,00:23:48.881,1428881,en bij mij staat die aan de linkerkant van het scherm ik denk net wel langs de middellijn aan de linkerkant
+75076,3.16_loc,3,16,96,loc,14,A,A,past er geen meer boven denk ik,00:23:49.134,1429134,00:23:51.331,1431331,past er geen meer boven denk ik
+75076,3.16_loc,3,16,96,loc,14,A,A,ja laat maar zeggen een uh,00:23:52.705,1432705,00:23:53.963,1433963,ja laat maar zeggen een uh
+75076,3.16_loc,3,16,96,loc,14,A,B,mmm hij staat staat die echt naast de middellijn?,00:23:52.738,1432738,00:23:55.446,1435446,mmm hij staat staat die echt naast de middellijn
+75076,3.16_loc,3,16,96,loc,14,A,A,mmm,00:23:56.156,1436156,00:23:57.298,1437298,mmm
+75076,3.16_loc,3,16,96,loc,14,A,B,bij mij past er echt wel duidelijk eentje tussen dat ding en de middellijn,00:23:56.596,1436596,00:23:59.869,1439869,bij mij past er echt wel duidelijk eentje tussen dat ding en de middellijn
+75076,3.16_loc,3,16,96,loc,14,A,A,duidelij] nee bij mij past er n] ja een halve past ertussen laat maar zeggen,00:23:59.919,1439919,00:24:03.690,1443690,nee bij mij past er ja een halve past ertussen laat maar zeggen
+75076,3.16_loc,3,16,96,loc,14,A,B,nee dan denk ik en ik ik twijfel ook een beetje of er nog eentje boven past of niet,00:24:03.303,1443303,00:24:07.835,1447835,nee dan denk ik en ik ik twijfel ook een beetje of er nog eentje boven past of niet
+75076,3.16_loc,3,16,96,loc,14,A,A,ja bij mij oo] ik snap wat je bedoelt ja ik kijk een beetje naar dat logo laat maar zeggen op de op het scherm om te kijken waar de middellijn is,00:24:08.046,1448046,00:24:14.061,1454061,ja bij mij ik snap wat je bedoelt ja ik kijk een beetje naar dat logo laat maar zeggen op de op het scherm om te kijken waar de middellijn is
+75076,3.16_loc,3,16,96,loc,14,A,B,het is i],00:24:09.747,1449747,00:24:10.353,1450353,het is
+75076,3.16_loc,3,16,96,loc,14,A,B,welk logo? oh dat ding,00:24:14.539,1454539,00:24:15.855,1455855,welk logo oh dat ding
+75076,3.16_loc,3,16,96,loc,14,A,A,oh,00:24:15.456,1455456,00:24:15.782,1455782,oh
+75076,3.16_loc,3,16,96,loc,14,A,A,ja,00:24:15.955,1455955,00:24:16.419,1456419,ja
+75076,3.16_loc,3,16,96,loc,14,A,B,nee ik zie oh daar onderaan,00:24:16.308,1456308,00:24:17.695,1457695,nee ik zie oh daar onderaan
+75076,3.16_loc,3,16,96,loc,14,A,A,ja,00:24:17.544,1457544,00:24:18.125,1458125,ja
+75076,3.16_loc,3,16,96,loc,14,A,B,neve mind,00:24:17.911,1457911,00:24:18.756,1458756,neve mind
+75076,3.16_loc,3,16,96,loc,14,A,A,maar ik denk ja dan past er nog als ik daar in het midden van kijk dan past er nog ja een halve tussen laat maar zeggen,00:24:18.530,1458530,00:24:23.558,1463558,maar ik denk ja dan past er nog als ik daar in het midden van kijk dan past er nog ja een halve tussen laat maar zeggen
+75076,3.16_loc,3,16,96,loc,14,A,B,oeh ik twijfel een beetje,00:24:23.826,1463826,00:24:25.237,1465237,oeh ik twijfel een beetje
+75076,3.16_loc,3,16,96,loc,14,A,A,kijk als je puur het figuurtje zou nemen dan zou er nog eentje boven passen maar laat maar zeggen met de ruimte die er normaal omheen komt zou het niet meer pas,00:24:27.011,1467011,00:24:33.209,1473209,kijk als je puur het figuurtje zou nemen dan zou er nog eentje boven passen maar laat maar zeggen met de ruimte die er normaal omheen komt zou het niet meer pas
+75076,3.16_loc,3,16,96,loc,14,A,B,ja nee dan echt niet inderdaad,00:24:32.161,1472161,00:24:34.117,1474117,ja nee dan echt niet inderdaad
+75076,3.16_loc,3,16,96,loc,14,A,A,nee oké,00:24:33.873,1473873,00:24:34.609,1474609,nee oké
+75076,3.16_loc,3,16,96,loc,14,A,B,het figuurtje is ook best wel groot dus ik weet niet of ik hem inderdaad tussen de middellijn zou kunnen proppen,00:24:34.504,1474504,00:24:38.399,1478399,het figuurtje is ook best wel groot dus ik weet niet of ik hem inderdaad tussen de middellijn zou kunnen proppen
+75076,3.16_loc,3,16,96,loc,14,A,B,ik denk dat die inderdaad op dezelfde plek staat,00:24:39.380,1479380,00:24:42.625,1482625,ik denk dat die inderdaad op dezelfde plek staat
+75076,3.16_loc,3,16,96,loc,14,A,A,nee,00:24:39.496,1479496,00:24:39.858,1479858,nee
+75076,4.1_ref,4,1,97,ref,10,B,A,hmhm,00:24:43.169,1483169,00:24:43.719,1483719,hmhm
+75076,4.1_ref,4,1,97,ref,10,B,B,uh de twee uh zoutvaatjes,00:24:44.424,1484424,00:24:46.589,1486589,uh de twee uh zoutvaatjes
+75076,4.1_ref,4,1,97,ref,10,B,A,ja f] die staan bij mij um ik kan ze niet vinden,00:24:46.776,1486776,00:24:52.975,1492975,ja die staan bij mij um ik kan ze niet vinden
+75076,4.1_ref,4,1,97,ref,10,B,A,ja nummer #drie#,00:24:53.650,1493650,00:24:54.650,1494650,ja nummer
+75076,4.1_loc,4,1,98,loc,10,B,B,en hij staat onderaan,00:24:56.066,1496066,00:24:57.528,1497528,en hij staat onderaan
+75076,4.1_loc,4,1,98,loc,10,B,B,uh in het midden van de linkerhelft,00:24:57.773,1497773,00:25:00.384,1500384,uh in het midden van de linkerhelft
+75076,4.1_loc,4,1,98,loc,10,B,A,mmm ja hoeveel passen nog aan de linkerkant?,00:25:01.272,1501272,00:25:04.682,1504682,mmm ja hoeveel passen nog aan de linkerkant
+75076,4.1_loc,4,1,98,loc,10,B,B,twee,00:25:05.414,1505414,00:25:06.050,1506050,twee
+75076,4.1_loc,4,1,98,loc,10,B,A,twee ruim?,00:25:06.456,1506456,00:25:07.386,1507386,twee ruim
+75076,4.1_loc,4,1,98,loc,10,B,A,of twee?,00:25:07.596,1507596,00:25:08.486,1508486,of twee
+75076,4.1_loc,4,1,98,loc,10,B,B,nee niet twee ruim,00:25:07.818,1507818,00:25:09.087,1509087,nee niet twee ruim
+75076,4.1_loc,4,1,98,loc,10,B,A,ja bij mij zou er nog wel zou er eentje passen denk ik,00:25:09.846,1509846,00:25:13.012,1513012,ja bij mij zou er nog wel zou er eentje passen denk ik
+75076,4.1_loc,4,1,98,loc,10,B,B,maar houd jij nou die ruimte over die je normaal gesproken altijd tussen de dingen hebt of niet?,00:25:13.685,1513685,00:25:18.426,1518426,maar houd jij nou die ruimte over die je normaal gesproken altijd tussen de dingen hebt of niet
+75076,4.1_loc,4,1,98,loc,10,B,A,ja,00:25:17.925,1517925,00:25:18.542,1518542,ja
+75076,4.1_loc,4,1,98,loc,10,B,B,oh oké nee dat doe ik nooit,00:25:18.801,1518801,00:25:20.333,1520333,oh oké nee dat doe ik nooit
+75076,4.1_loc,4,1,98,loc,10,B,B,ik doe altijd echt vanaf de zijkant van het scherm,00:25:20.408,1520408,00:25:22.420,1522420,ik doe altijd echt vanaf de zijkant van het scherm
+75076,4.1_loc,4,1,98,loc,10,B,A,even kijken vanaf de zijk] oh zo bedoel je ja,00:25:22.452,1522452,00:25:24.373,1524373,even kijken vanaf de oh zo bedoel je ja
+75076,4.1_loc,4,1,98,loc,10,B,B,hu] hij staat misschien als je het linkerdeel weer in tweeën splitst dan staat hij daar ietsje rechts van,00:25:23.595,1523595,00:25:29.239,1529239,hij staat misschien als je het linkerdeel weer in tweeën splitst dan staat hij daar ietsje rechts van
+75076,4.1_loc,4,1,98,loc,10,B,A,even kijken als je het linkerdeel in twee,00:25:29.506,1529506,00:25:30.980,1530980,even kijken als je het linkerdeel in twee
+75076,4.1_loc,4,1,98,loc,10,B,B,denk ik,00:25:30.962,1530962,00:25:31.629,1531629,denk ik
+75076,4.1_loc,4,1,98,loc,10,B,A,nee dan staat die bij mij niet op de goede plek denk ik,00:25:31.481,1531481,00:25:33.469,1533469,nee dan staat die bij mij niet op de goede plek denk ik
+75076,4.2_ref,4,2,99,ref,15,A,B,oké,00:25:34.644,1534644,00:25:35.084,1535084,oké
+75076,4.2_ref,4,2,99,ref,15,A,A,uh ik heb die ene met de L aan de linkerkant,00:25:35.178,1535178,00:25:37.513,1537513,uh ik heb die ene met de l aan de linkerkant
+75076,4.2_ref,4,2,99,ref,15,A,B,even kijken,00:25:37.532,1537532,00:25:38.988,1538988,even kijken
+75076,4.2_ref,4,2,99,ref,15,A,A,en dat vierkant erdoorheen,00:25:37.939,1537939,00:25:39.542,1539542,en dat vierkant erdoorheen
+75076,4.2_ref,4,2,99,ref,15,A,B,oh daar,00:25:40.397,1540397,00:25:41.008,1541008,oh daar
+75076,4.2_ref,4,2,99,ref,15,A,B,dat is uh #J#,00:25:41.309,1541309,00:25:42.514,1542514,dat is uh
+75076,4.2_loc,4,2,100,loc,15,A,A,bij mij staat die n] net uh rechts van de middellijn aan de onderkant,00:25:43.685,1543685,00:25:48.178,1548178,bij mij staat die net uh rechts van de middellijn aan de onderkant
+75076,4.2_loc,4,2,100,loc,15,A,B,hmhm,00:25:47.214,1547214,00:25:47.658,1547658,hmhm
+75076,4.2_loc,4,2,100,loc,15,A,A,past er n] geen meer onder,00:25:48.231,1548231,00:25:49.424,1549424,past er geen meer onder
+75076,4.2_loc,4,2,100,loc,15,A,B,ja,00:25:48.542,1548542,00:25:48.920,1548920,ja
+75076,4.2_loc,4,2,100,loc,15,A,B,dat heb ik ook *click of the computer*,00:25:49.451,1549451,00:25:50.258,1550258,dat heb ik ook
+75076,4.3_ref,4,3,101,ref,6,B,B,uh dit is die met uh het ei met een stok erdoorheen,00:25:51.707,1551707,00:25:54.391,1554391,uh dit is die met uh het ei met een stok erdoorheen
+75076,4.3_ref,4,3,101,ref,6,B,A,nummer #vijf#,00:25:54.795,1554795,00:25:55.851,1555851,nummer
+75076,4.3_loc,4,3,102,loc,6,B,B,en hij staat um net boven de middellijn en *breath* ja ietsje rechts van de middellijn,00:25:57.510,1557510,00:26:03.620,1563620,en hij staat um net boven de middellijn en ja ietsje rechts van de middellijn
+75076,4.3_loc,4,3,102,loc,6,B,B,ja misschien,00:26:04.259,1564259,00:26:05.260,1565260,ja misschien
+75076,4.3_loc,4,3,102,loc,6,B,A,iet] oh,00:26:04.720,1564720,00:26:05.493,1565493,oh
+75076,4.3_loc,4,3,102,loc,6,B,A,uh staat die een beetje in het midden van de rechterkant of staat die echt net rechts van de van de echte middellijn?,00:26:05.740,1565740,00:26:10.374,1570374,uh staat die een beetje in het midden van de rechterkant of staat die echt net rechts van de van de echte middellijn
+75076,4.3_loc,4,3,102,loc,6,B,B,nou er past wel iets tussen de middellijn maar niet hij staat meer links van de rechterhelft dan dat die rechts,00:26:10.727,1570727,00:26:18.338,1578338,nou er past wel iets tussen de middellijn maar niet hij staat meer links van de rechterhelft dan dat die rechts
+75076,4.3_loc,4,3,102,loc,6,B,A,nee staat die bij mij niet op de goede plek *click of the computer*,00:26:17.807,1577807,00:26:19.690,1579690,nee staat die bij mij niet op de goede plek
+75076,4.3_loc,4,3,102,loc,6,B,B,oké,00:26:19.560,1579560,00:26:20.116,1580116,oké
+75076,4.4_ref,4,4,103,ref,1,A,A,uh ik heb die met het paddenstoeltje bovenop,00:26:20.717,1580717,00:26:22.521,1582521,uh ik heb die met het paddenstoeltje bovenop
+75076,4.4_ref,4,4,103,ref,1,A,B,even kijken,00:26:22.709,1582709,00:26:24.116,1584116,even kijken
+75076,4.4_ref,4,4,103,ref,1,A,B,who ik kan hem niet oh daar zie,00:26:25.680,1585680,00:26:26.796,1586796,who ik kan hem niet oh daar zie
+75076,4.4_ref,4,4,103,ref,1,A,B,dat is #D#,00:26:26.817,1586817,00:26:27.553,1587553,dat is
+75076,4.4_ref,4,4,103,ref,1,A,A,hmhm,00:26:27.535,1587535,00:26:28.093,1588093,hmhm
+75076,4.4_loc,4,4,104,loc,1,A,A,bij mij staat die of op of net links van de middellijn,00:26:28.765,1588765,00:26:32.802,1592802,bij mij staat die of op of net links van de middellijn
+75076,4.4_loc,4,4,104,loc,1,A,B,ja,00:26:32.714,1592714,00:26:33.136,1593136,ja
+75076,4.4_loc,4,4,104,loc,1,A,A,en wel net erboven,00:26:33.283,1593283,00:26:35.279,1595279,en wel net erboven
+75076,4.4_loc,4,4,104,loc,1,A,B,ja dat heb ik ook,00:26:36.167,1596167,00:26:37.378,1597378,ja dat heb ik ook
+75076,4.4_loc,4,4,104,loc,1,A,A,hmhm,00:26:37.229,1597229,00:26:37.875,1597875,hmhm
+75076,4.5_ref,4,5,105,ref,16,B,B,uh dat is die ene met het trappetje rechts,00:26:39.547,1599547,00:26:41.720,1601720,uh dat is die ene met het trappetje rechts
+75076,4.5_ref,4,5,105,ref,16,B,B,en de twee kegels,00:26:42.195,1602195,00:26:43.347,1603347,en de twee kegels
+75076,4.5_ref,4,5,105,ref,16,B,A,hmhm,00:26:43.293,1603293,00:26:44.675,1604675,hmhm
+75076,4.5_ref,4,5,105,ref,16,B,A,ja,00:26:46.235,1606235,00:26:46.455,1606455,ja
+75076,4.5_ref,4,5,105,ref,16,B,A,nummer #negen#,00:26:46.510,1606510,00:26:47.283,1607283,nummer
+75076,4.5_loc,4,5,106,loc,16,B,B,en hij staat um *smack one's lips *breath* ongeveer in het midden van de rechterhelft en dan net wat onder de middellijn,00:26:49.034,1609034,00:26:55.794,1615794,en hij staat um ongeveer in het midden van de rechterhelft en dan net wat onder de middellijn
+75076,4.5_loc,4,5,106,loc,16,B,A,oh eronder nee bij mij staat die erboven ,00:26:56.106,1616106,00:26:57.859,1617859,oh eronder nee bij mij staat die erboven
+75076,4.5_loc,4,5,106,loc,16,B,B,oké dat is duidelijk,00:26:57.829,1617829,00:26:58.889,1618889,oké dat is duidelijk
+75076,4.6_ref,4,6,107,ref,13,A,A,ik heb die uh op dat vierkant met die twee spiraaltjes,00:26:58.961,1618961,00:27:02.159,1622159,ik heb die uh op dat vierkant met die twee spiraaltjes
+75076,4.6_ref,4,6,107,ref,13,A,A,aan de beide zijkanten,00:27:02.236,1622236,00:27:03.439,1623439,aan de beide zijkanten
+75076,4.6_ref,4,6,107,ref,13,A,B,oh ja dat is #P#,00:27:02.419,1622419,00:27:03.590,1623590,oh ja dat is
+75076,4.6_loc,4,6,108,loc,13,A,A,mij staat die aan de rechterkant van het scherm,00:27:04.626,1624626,00:27:06.693,1626693,mij staat die aan de rechterkant van het scherm
+75076,4.6_loc,4,6,108,loc,13,A,B,hmhm,00:27:06.597,1626597,00:27:07.174,1627174,hmhm
+75076,4.6_loc,4,6,108,loc,13,A,A,net rechts van de middellijn,00:27:06.746,1626746,00:27:08.249,1628249,net rechts van de middellijn
+75076,4.6_loc,4,6,108,loc,13,A,B,oh nee bij mij staat die wel echt in het midden van de rechterhelft,00:27:08.184,1628184,00:27:11.070,1631070,oh nee bij mij staat die wel echt in het midden van de rechterhelft
+75076,4.6_loc,4,6,108,loc,13,A,A,nee is bij mij niet,00:27:10.690,1630690,00:27:11.901,1631901,nee is bij mij niet
+75076,4.6_loc,4,6,108,loc,13,A,B,oké *click of the computer*,00:27:11.693,1631693,00:27:12.123,1632123,oké
+75076,4.7_ref,4,7,109,ref,12,B,B,uh oh ik heb die ene met het plateautje en dan *breath* het ding met de toren erop of whatever,00:27:13.666,1633666,00:27:18.841,1638841,uh oh ik heb die ene met het plateautje en dan het ding met de toren erop of whatever
+75076,4.7_ref,4,7,109,ref,12,B,A,ja nummer #één#,00:27:18.259,1638259,00:27:19.877,1639877,ja nummer
+75076,4.7_ref,4,7,109,ref,12,B,A,oh ja wel,00:27:20.215,1640215,00:27:21.307,1641307,oh ja wel
+75076,4.7_loc,4,7,110,loc,12,B,B,en hij staat uh aan de linkerkant,00:27:22.627,1642627,00:27:25.165,1645165,en hij staat uh aan de linkerkant
+75076,4.7_loc,4,7,110,loc,12,B,B,er past er denk ik geen meer links van en uh onder de middellijn,00:27:25.317,1645317,00:27:28.873,1648873,er past er denk ik geen meer links van en uh onder de middellijn
+75076,4.7_loc,4,7,110,loc,12,B,A,ja ik denk dat we dezelfde plek hebben,00:27:29.904,1649904,00:27:31.396,1651396,ja ik denk dat we dezelfde plek hebben
+75076,4.7_loc,4,7,110,loc,12,B,B,ja,00:27:31.386,1651386,00:27:31.776,1651776,ja
+75076,4.8_ref,4,8,111,ref,7,A,A,uh ik heb diegene met die tafel met die pootjes laat maar zeggen,00:27:33.068,1653068,00:27:35.640,1655640,uh ik heb diegene met die tafel met die pootjes laat maar zeggen
+75076,4.8_ref,4,8,111,ref,7,A,B,oké,00:27:35.444,1655444,00:27:36.335,1656335,oké
+75076,4.8_ref,4,8,111,ref,7,A,B,dat is #N#,00:27:36.512,1656512,00:27:37.591,1657591,dat is
+75076,4.8_loc,4,8,112,loc,7,A,A,bij mij staat die uh horizontaal laat maar zeggen net boven de middellijn,00:27:39.098,1659098,00:27:44.000,1664000,bij mij staat die uh horizontaal laat maar zeggen net boven de middellijn
+75076,4.8_loc,4,8,112,loc,7,A,B,hmhm,00:27:43.949,1663949,00:27:44.659,1664659,hmhm
+75076,4.8_loc,4,8,112,loc,7,A,A,en dan wel redelijk in het midden van de linkerkant van het scherm,00:27:44.303,1664303,00:27:46.978,1666978,en dan wel redelijk in het midden van de linkerkant van het scherm
+75076,4.8_loc,4,8,112,loc,7,A,B,ja heb ik ook,00:27:46.778,1666778,00:27:47.718,1667718,ja heb ik ook
+75076,4.9_ref,4,9,113,ref,2,B,B,dit is die ene met de driehoek bovenop,00:27:49.672,1669672,00:27:51.531,1671531,dit is die ene met de driehoek bovenop
+75076,4.9_ref,4,9,113,ref,2,B,A,ja,00:27:51.584,1671584,00:27:52.314,1672314,ja
+75076,4.9_ref,4,9,113,ref,2,B,B,de punt,00:27:51.655,1671655,00:27:52.533,1672533,de punt
+75076,4.9_ref,4,9,113,ref,2,B,A,nummer #tien#,00:27:52.479,1672479,00:27:53.228,1673228,nummer
+75076,4.9_loc,4,9,114,loc,2,B,B,en hij staat um onder links,00:27:55.360,1675360,00:27:58.551,1678551,en hij staat um onder links
+75076,4.9_loc,4,9,114,loc,2,B,A,mij s],00:27:57.143,1677143,00:27:57.689,1677689,mij
+75076,4.9_loc,4,9,114,loc,2,B,A,bij mij staat die helemaal onderaan het scherm,00:27:58.463,1678463,00:28:00.163,1680163,bij mij staat die helemaal onderaan het scherm
+75076,4.9_loc,4,9,114,loc,2,B,B,uh,00:27:58.625,1678625,00:27:59.091,1679091,uh
+75076,4.9_loc,4,9,114,loc,2,B,B,ja bij mij ook,00:28:00.274,1680274,00:28:01.200,1681200,ja bij mij ook
+75076,4.9_loc,4,9,114,loc,2,B,A,oké,00:28:00.578,1680578,00:28:01.200,1681200,oké
+75076,4.9_loc,4,9,114,loc,2,B,B,of ja met die ruimte ertussen nog zeg maar ja,00:28:01.573,1681573,00:28:04.008,1684008,of ja met die ruimte ertussen nog zeg maar ja
+75076,4.9_loc,4,9,114,loc,2,B,A,ja ja ja,00:28:03.045,1683045,00:28:03.728,1683728,ja ja ja
+75076,4.9_loc,4,9,114,loc,2,B,B,en er past er net eentje links van,00:28:04.212,1684212,00:28:06.053,1686053,en er past er net eentje links van
+75076,4.9_loc,4,9,114,loc,2,B,A,net,00:28:06.358,1686358,00:28:07.031,1687031,net
+75076,4.9_loc,4,9,114,loc,2,B,B,wacht,00:28:06.394,1686394,00:28:06.788,1686788,wacht
+75076,4.9_loc,4,9,114,loc,2,B,B,nou ja nee hij past er wel ligt er een beetje aan of je die ruimte overhoudt zeg maar,00:28:07.996,1687996,00:28:11.168,1691168,nou ja nee hij past er wel ligt er een beetje aan of je die ruimte overhoudt zeg maar
+75076,4.9_loc,4,9,114,loc,2,B,A,(even kij]) nee bij mij passen er wel twee naast,00:28:12.134,1692134,00:28:13.988,1693988,nee bij mij passen er wel twee naast
+75076,4.9_loc,4,9,114,loc,2,B,B,oh nee dat uh past bij mij echt niet,00:28:14.097,1694097,00:28:16.058,1696058,oh nee dat uh past bij mij echt niet
+75076,4.10_ref,4,10,115,ref,9,A,A,ik heb diegene weer met uh dat halve cirkeltje bovenop,00:28:17.060,1697060,00:28:19.960,1699960,ik heb diegene weer met uh dat halve cirkeltje bovenop
+75076,4.10_ref,4,10,115,ref,9,A,A,en het staat op dat vierkant,00:28:19.985,1699985,00:28:21.767,1701767,en het staat op dat vierkant
+75076,4.10_ref,4,10,115,ref,9,A,A,of op dat ja rechthoekige ding laat maar zeggen,00:28:21.877,1701877,00:28:24.256,1704256,of op dat ja rechthoekige ding laat maar zeggen
+75076,4.10_ref,4,10,115,ref,9,A,B,even kijken het halve cirkeltje bovenop,00:28:24.684,1704684,00:28:26.827,1706827,even kijken het halve cirkeltje bovenop
+75076,4.10_ref,4,10,115,ref,9,A,A,ja links bovenop staat die halve cirkel,00:28:26.393,1706393,00:28:28.800,1708800,ja links bovenop staat die halve cirkel
+75076,4.10_ref,4,10,115,ref,9,A,B,oh dat ene ding,00:28:29.614,1709614,00:28:30.768,1710768,oh dat ene ding
+75076,4.10_ref,4,10,115,ref,9,A,A,hmhm,00:28:30.647,1710647,00:28:31.287,1711287,hmhm
+75076,4.10_ref,4,10,115,ref,9,A,B,uh dat is #C#,00:28:30.890,1710890,00:28:31.835,1711835,uh dat is
+75076,4.10_loc,4,10,116,loc,9,A,A,bij mij staat die uh in het midden van de rechterhelft,00:28:33.033,1713033,00:28:37.117,1717117,bij mij staat die uh in het midden van de rechterhelft
+75076,4.10_loc,4,10,116,loc,9,A,B,nee bij mij staat die echt tegen de middellijn aan,00:28:36.859,1716859,00:28:38.538,1718538,nee bij mij staat die echt tegen de middellijn aan
+75076,4.10_loc,4,10,116,loc,9,A,A,oké,00:28:38.456,1718456,00:28:38.940,1718940,oké
+75076,4.11_ref,4,11,117,ref,14,B,B,uh ik heb dat ene ding met het ei bovenop en het balkje aan de voorkant,00:28:40.884,1720884,00:28:44.204,1724204,uh ik heb dat ene ding met het ei bovenop en het balkje aan de voorkant
+75076,4.11_ref,4,11,117,ref,14,B,A,*searching sound* ei bovenop balkje e] ja nummer #zes#,00:28:44.535,1724535,00:28:49.352,1729352,ei bovenop balkje ja nummer
+75076,4.11_loc,4,11,118,loc,14,B,B,en hij staat um *breath* aan de rechterkant,00:28:51.019,1731019,00:28:54.792,1734792,en hij staat um aan de rechterkant
+75076,4.11_loc,4,11,118,loc,14,B,B,um ja net iets rechts van het midden van de rechterkant,00:28:54.936,1734936,00:28:58.049,1738049,um ja net iets rechts van het midden van de rechterkant
+75076,4.11_loc,4,11,118,loc,14,B,B,er past er eentje tussen rechts,00:28:58.138,1738138,00:28:59.399,1739399,er past er eentje tussen rechts
+75076,4.11_loc,4,11,118,loc,14,B,A,ja,00:28:59.334,1739334,00:29:00.062,1740062,ja
+75076,4.11_loc,4,11,118,loc,14,B,B,en hij staat ja op de middellijn,00:28:59.944,1739944,00:29:01.652,1741652,en hij staat ja op de middellijn
+75076,4.11_loc,4,11,118,loc,14,B,A,erop?,00:29:01.918,1741918,00:29:02.491,1742491,erop
+75076,4.11_loc,4,11,118,loc,14,B,A,nee is bij mij niet bij mij staat die wel duidelijk onder *click of the computer*,00:29:02.701,1742701,00:29:05.024,1745024,nee is bij mij niet bij mij staat die wel duidelijk onder
+75076,4.12_ref,4,12,119,ref,5,A,A,ik heb die compacte weer,00:29:06.404,1746404,00:29:07.459,1747459,ik heb die compacte weer
+75076,4.12_ref,4,12,119,ref,5,A,B,um waar is die?,00:29:08.039,1748039,00:29:10.126,1750126,um waar is die
+75076,4.12_ref,4,12,119,ref,5,A,B,uh dat is #E#,00:29:10.158,1750158,00:29:11.113,1751113,uh dat is
+75076,4.12_loc,4,12,120,loc,5,A,A,hmhm,00:29:12.411,1752411,00:29:13.281,1753281,hmhm
+75076,4.12_loc,4,12,120,loc,5,A,A,en bij mij staat die een beetje in het midden van de linkerhelft,00:29:13.620,1753620,00:29:18.078,1758078,en bij mij staat die een beetje in het midden van de linkerhelft
+75076,4.12_loc,4,12,120,loc,5,A,B,hmhm,00:29:17.762,1757762,00:29:18.177,1758177,hmhm
+75076,4.12_loc,4,12,120,loc,5,A,A,en dan net onder de middellijn,00:29:18.213,1758213,00:29:19.657,1759657,en dan net onder de middellijn
+75076,4.12_loc,4,12,120,loc,5,A,B,ja heb ik ook,00:29:20.900,1760900,00:29:22.388,1762388,ja heb ik ook
+75076,4.13_ref,4,13,121,ref,8,B,B,uh oh ik heb die ene met het boek en de twee uh stapeltjes ernaast,00:29:25.028,1765028,00:29:28.493,1768493,uh oh ik heb die ene met het boek en de twee uh stapeltjes ernaast
+75076,4.13_ref,4,13,121,ref,8,B,A,ja nummer #elf#,00:29:28.013,1768013,00:29:29.341,1769341,ja nummer
+75076,4.13_loc,4,13,122,loc,8,B,B,en hij staat uh in het midden van de linkerhelft en dan boven de middellijn,00:29:31.137,1771137,00:29:35.204,1775204,en hij staat uh in het midden van de linkerhelft en dan boven de middellijn
+75076,4.13_loc,4,13,122,loc,8,B,A,zou er nog eentje boven passen?,00:29:35.953,1775953,00:29:37.727,1777727,zou er nog eentje boven passen
+75076,4.13_loc,4,13,122,loc,8,B,B,nee,00:29:37.558,1777558,00:29:38.066,1778066,nee
+75076,4.13_loc,4,13,122,loc,8,B,A,nee bij mij ook niet meer,00:29:37.926,1777926,00:29:39.098,1779098,nee bij mij ook niet meer
+75076,4.14_ref,4,14,123,ref,11,A,A,uh ik heb die met het ei aan de linker] aan de rechterkant sorry en dat vierkantje en die kegel bovenop,00:29:40.705,1780705,00:29:45.714,1785714,uh ik heb die met het ei aan de aan de rechterkant sorry en dat vierkantje en die kegel bovenop
+75076,4.14_ref,4,14,123,ref,11,A,B,ja,00:29:45.706,1785706,00:29:46.122,1786122,ja
+75076,4.14_ref,4,14,123,ref,11,A,A,of penseel,00:29:46.141,1786141,00:29:47.066,1787066,of penseel
+75076,4.14_ref,4,14,123,ref,11,A,B,dat is #G#,00:29:46.255,1786255,00:29:46.987,1786987,dat is
+75076,4.14_loc,4,14,124,loc,11,A,A,en bij mij staat die *breath* uh even kijken net links van de middellijn en net onder,00:29:49.134,1789134,00:29:56.082,1796082,en bij mij staat die uh even kijken net links van de middellijn en net onder
+75076,4.14_loc,4,14,124,loc,11,A,B,ja,00:29:54.940,1794940,00:29:55.394,1795394,ja
+75076,4.14_loc,4,14,124,loc,11,A,B,de middellijn,00:29:56.534,1796534,00:29:57.304,1797304,de middellijn
+75076,4.14_loc,4,14,124,loc,11,A,B,um ja,00:29:57.839,1797839,00:30:00.067,1800067,um ja
+75076,4.14_loc,4,14,124,loc,11,A,B,er zouden er wel twee onder passen toch?,00:30:00.184,1800184,00:30:02.029,1802029,er zouden er wel twee onder passen toch
+75076,4.14_loc,4,14,124,loc,11,A,A,ja,00:30:01.453,1801453,00:30:02.095,1802095,ja
+75076,4.14_loc,4,14,124,loc,11,A,B,ja,00:30:02.165,1802165,00:30:02.597,1802597,ja
+75076,4.15_ref,4,15,125,ref,4,B,B,ik heb de kip,00:30:04.746,1804746,00:30:05.594,1805594,ik heb de kip
+75076,4.15_ref,4,15,125,ref,4,B,A,ja,00:30:05.815,1805815,00:30:06.674,1806674,ja
+75076,4.15_ref,4,15,125,ref,4,B,A,nummer #negen#,00:30:06.701,1806701,00:30:07.693,1807693,nummer
+75076,4.15_loc,4,15,126,loc,4,B,B,hij staat um aan de linkerkant ja wel rechts aan van de linkerkant,00:30:08.645,1808645,00:30:17.470,1817470,hij staat um aan de linkerkant ja wel rechts aan van de linkerkant
+75076,4.15_loc,4,15,126,loc,4,B,A,ja,00:30:17.172,1817172,00:30:17.676,1817676,ja
+75076,4.15_loc,4,15,126,loc,4,B,B,en uh er past er net eentje boven denk ik en ja en net eentje onder tot de middellijn denk ik,00:30:18.280,1818280,00:30:24.797,1824797,en uh er past er net eentje boven denk ik en ja en net eentje onder tot de middellijn denk ik
+75076,4.15_loc,4,15,126,loc,4,B,B,ongeveer in de helft van het bovenste vlak,00:30:25.324,1825324,00:30:27.475,1827475,ongeveer in de helft van het bovenste vlak
+75076,4.15_loc,4,15,126,loc,4,B,A,uh,00:30:25.845,1825845,00:30:26.413,1826413,uh
+75076,4.15_loc,4,15,126,loc,4,B,A,ja ik denk wel dat we dezelfde hebben *click of the computer*,00:30:27.881,1827881,00:30:30.267,1830267,ja ik denk wel dat we dezelfde hebben
+75076,4.16_ref,4,16,127,ref,3,A,A,ik heb die wijnbeker,00:30:31.838,1831838,00:30:33.015,1833015,ik heb die wijnbeker
+75076,4.16_ref,4,16,127,ref,3,A,B,oké,00:30:33.221,1833221,00:30:33.848,1833848,oké
+75076,4.16_ref,4,16,127,ref,3,A,B,uh dat is #L#,00:30:33.895,1833895,00:30:34.937,1834937,uh dat is
+75076,4.16_loc,4,16,128,loc,3,A,A,bij mij staat die helemaal rechts van het scherm en ook w] wel helemaal boven er zou niks meer boven of naast passen,00:30:36.237,1836237,00:30:42.171,1842171,bij mij staat die helemaal rechts van het scherm en ook wel helemaal boven er zou niks meer boven of naast passen
+75076,4.16_loc,4,16,128,loc,3,A,B,hmhm,00:30:38.811,1838811,00:30:39.268,1839268,hmhm
+75076,4.16_loc,4,16,128,loc,3,A,B,mmm,00:30:44.958,1844958,00:30:45.767,1845767,mmm
+75076,4.16_loc,4,16,128,loc,3,A,B,ik zou er net eentje rechts van kunnen plaatsen denk ik als je geen ruimte overhoudt,00:30:46.159,1846159,00:30:51.005,1851005,ik zou er net eentje rechts van kunnen plaatsen denk ik als je geen ruimte overhoudt
+75076,4.16_loc,4,16,128,loc,3,A,A,een hee],00:30:46.297,1846297,00:30:46.872,1846872,een
+75076,4.16_loc,4,16,128,loc,3,A,A,ja dan houd je geen ruimte meer over maar het zou dan wel kunnen inderdaad,00:30:51.521,1851521,00:30:54.296,1854296,ja dan houd je geen ruimte meer over maar het zou dan wel kunnen inderdaad
+75076,4.16_loc,4,16,128,loc,3,A,B,ja oké maar hij past er niet uh hij is redelijk lang dus hij past er niet meer boven inderdaad,00:30:53.335,1853335,00:30:57.837,1857837,ja oké maar hij past er niet uh hij is redelijk lang dus hij past er niet meer boven inderdaad
+75076,4.16_loc,4,16,128,loc,3,A,A,nee klopt,00:30:57.287,1857287,00:30:58.249,1858249,nee klopt
+75076,4.16_loc,4,16,128,loc,3,A,B,nee oké,00:30:57.927,1857927,00:30:58.614,1858614,nee oké
+75076,5.1_ref,5,1,129,ref,7,B,A,hmhm,00:31:00.302,1860302,00:31:01.048,1861048,hmhm
+75076,5.1_ref,5,1,129,ref,7,B,B,ik heb die ene met de tafel eromheen,00:31:00.500,1860500,00:31:02.420,1862420,ik heb die ene met de tafel eromheen
+75076,5.1_ref,5,1,129,ref,7,B,B,en die twee pootjes,00:31:02.973,1862973,00:31:04.028,1864028,en die twee pootjes
+75076,5.1_ref,5,1,129,ref,7,B,A,ja,00:31:03.667,1863667,00:31:03.927,1863927,ja
+75076,5.1_ref,5,1,129,ref,7,B,A,uh nummer #tien#,00:31:04.034,1864034,00:31:04.859,1864859,uh nummer
+75076,5.1_loc,5,1,130,loc,7,B,B,en hij staat um *smack one's lips* net iets links van de middellijn,00:31:07.052,1867052,00:31:10.597,1870597,en hij staat um net iets links van de middellijn
+75076,5.1_loc,5,1,130,loc,7,B,B,en net boven de middellijn,00:31:10.913,1870913,00:31:13.113,1873113,en net boven de middellijn
+75076,5.1_loc,5,1,130,loc,7,B,A,nee staat die bij mij niet,00:31:13.053,1873053,00:31:14.398,1874398,nee staat die bij mij niet
+75076,5.2_ref,5,2,131,ref,6,A,A,uh ik heb die ene met dat ei en met de staaf erdoorheen,00:31:16.528,1876528,00:31:18.588,1878588,uh ik heb die ene met dat ei en met de staaf erdoorheen
+75076,5.2_ref,5,2,131,ref,6,A,B,oké dat is #H#,00:31:18.883,1878883,00:31:20.230,1880230,oké dat is
+75076,5.2_loc,5,2,132,loc,6,A,A,bij mij staat die net ietsjes rechts van de middellijn,00:31:21.324,1881324,00:31:24.046,1884046,bij mij staat die net ietsjes rechts van de middellijn
+75076,5.2_loc,5,2,132,loc,6,A,A,uh redelijk onderaan er zou er als je geen ruimte overhoudt zou er nog eentje onder passen,00:31:24.221,1884221,00:31:29.403,1889403,uh redelijk onderaan er zou er als je geen ruimte overhoudt zou er nog eentje onder passen
+75076,5.2_loc,5,2,132,loc,6,A,B,hmhm,00:31:24.478,1884478,00:31:25.182,1885182,hmhm
+75076,5.2_loc,5,2,132,loc,6,A,B,ja,00:31:29.011,1889011,00:31:29.369,1889369,ja
+75076,5.3_ref,5,3,133,ref,11,B,B,uh ik heb die ene met het ei rechts en de twee dingen bovenop,00:31:31.143,1891143,00:31:34.166,1894166,uh ik heb die ene met het ei rechts en de twee dingen bovenop
+75076,5.3_ref,5,3,133,ref,11,B,A,ja nummer #vijf#,00:31:34.282,1894282,00:31:35.417,1895417,ja nummer
+75076,5.3_loc,5,3,134,loc,11,B,B,en hij staat net boven de middellijn en *breath* ja een stukje rechts van de middellijn er past er echt wel eentje tussen,00:31:36.799,1896799,00:31:44.228,1904228,en hij staat net boven de middellijn en ja een stukje rechts van de middellijn er past er echt wel eentje tussen
+75076,5.3_loc,5,3,134,loc,11,B,B,maar hij staat n] ja hij staat nog wel links van het midden van de rechterhelft,00:31:44.625,1904625,00:31:47.939,1907939,maar hij staat ja hij staat nog wel links van het midden van de rechterhelft
+75076,5.3_loc,5,3,134,loc,11,B,A,tus],00:31:44.677,1904677,00:31:45.261,1905261,
+75076,5.3_loc,5,3,134,loc,11,B,A,links van het midden van de rechterhelft nee staat die bij mij niet,00:31:48.061,1908061,00:31:50.582,1910582,links van het midden van de rechterhelft nee staat die bij mij niet
+75076,5.3_loc,5,3,134,loc,11,B,B,oké,00:31:51.117,1911117,00:31:51.702,1911702,oké
+75076,5.3_loc,5,3,134,loc,11,B,A,ik snap wat je bedoelt,00:31:51.290,1911290,00:31:52.385,1912385,ik snap wat je bedoelt
+75076,5.3_loc,5,3,134,loc,11,B,A,uh ik heb de twee zoutvaatjes,00:31:52.573,1912573,00:31:54.152,1914152,uh ik heb de twee zoutvaatjes
+75076,5.4_ref,5,4,135,ref,10,A,B,even kijken,00:31:54.110,1914110,00:31:55.367,1915367,even kijken
+75076,5.4_ref,5,4,135,ref,10,A,B,oh dat is #L#,00:31:57.335,1917335,00:31:58.312,1918312,oh dat is
+75076,5.4_loc,5,4,136,loc,10,A,A,bij mij staat die uh ik denk wel op de middellijn als in,00:32:00.016,1920016,00:32:04.163,1924163,bij mij staat die uh ik denk wel op de middellijn als in
+75076,5.4_loc,5,4,136,loc,10,A,B,nee staat die bij mij niet,00:32:03.417,1923417,00:32:05.050,1925050,nee staat die bij mij niet
+75076,5.4_loc,5,4,136,loc,10,A,A,nee maar ik bedoel uh laat maar zeggen op de helft zo op de middellijn,00:32:04.699,1924699,00:32:07.557,1927557,nee maar ik bedoel uh laat maar zeggen op de helft zo op de middellijn
+75076,5.4_loc,5,4,136,loc,10,A,A,en dan staat die wel net iets rechts daarvan,00:32:08.021,1928021,00:32:11.197,1931197,en dan staat die wel net iets rechts daarvan
+75076,5.4_loc,5,4,136,loc,10,A,B,staat die aan de rechterkant van het scherm?,00:32:12.198,1932198,00:32:13.909,1933909,staat die aan de rechterkant van het scherm
+75076,5.4_loc,5,4,136,loc,10,A,A,ja,00:32:13.951,1933951,00:32:14.558,1934558,ja
+75076,5.4_loc,5,4,136,loc,10,A,A,net wel,00:32:14.722,1934722,00:32:15.497,1935497,net wel
+75076,5.4_loc,5,4,136,loc,10,A,B,oh nee bij mij staat die echt duidelijk aan de rechterkant van het scherm zeg maar,00:32:15.163,1935163,00:32:18.401,1938401,oh nee bij mij staat die echt duidelijk aan de rechterkant van het scherm zeg maar
+75076,5.4_loc,5,4,136,loc,10,A,A,oh oké,00:32:17.837,1937837,00:32:18.489,1938489,oh oké
+75076,5.4_loc,5,4,136,loc,10,A,B,dus niet in de buurt van de middellijn,00:32:18.533,1938533,00:32:19.847,1939847,dus niet in de buurt van de middellijn
+75076,5.5_ref,5,5,137,ref,9,B,B,uh dit is die ene met de cirkel aan de achterkant of de halve cirkel en dan een,00:32:21.929,1941929,00:32:26.829,1946829,uh dit is die ene met de cirkel aan de achterkant of de halve cirkel en dan een
+75076,5.5_ref,5,5,137,ref,9,B,A,hm,00:32:26.497,1946497,00:32:27.021,1947021,hm
+75076,5.5_ref,5,5,137,ref,9,B,B,hij s] staat op zo'n standaardje,00:32:27.010,1947010,00:32:28.513,1948513,hij staat op zon standaardje
+75076,5.5_ref,5,5,137,ref,9,B,A,nummer #zeven#,00:32:28.674,1948674,00:32:29.598,1949598,nummer
+75076,5.5_loc,5,5,138,loc,9,B,B,en hij staat um *smack one's lips* *breath* ja links en onder,00:32:31.595,1951595,00:32:36.448,1956448,en hij staat um ja links en onder
+75076,5.5_loc,5,5,138,loc,9,B,B,maar daar zweeft die een beetje er past er net m] misschien eentje onder,00:32:36.655,1956655,00:32:41.544,1961544,maar daar zweeft die een beetje er past er net misschien eentje onder
+75076,5.5_loc,5,5,138,loc,9,B,B,of net niet,00:32:41.691,1961691,00:32:42.494,1962494,of net niet
+75076,5.5_loc,5,5,138,loc,9,B,A,ja i] staat die laat maar zeggen helemaal links onderaan?,00:32:42.297,1962297,00:32:45.765,1965765,ja staat die laat maar zeggen helemaal links onderaan
+75076,5.5_loc,5,5,138,loc,9,B,B,en hij staat,00:32:43.354,1963354,00:32:44.311,1964311,en hij staat
+75076,5.5_loc,5,5,138,loc,9,B,B,nee niet helemaal links onderaan,00:32:46.096,1966096,00:32:47.717,1967717,nee niet helemaal links onderaan
+75076,5.5_loc,5,5,138,loc,9,B,B,er passen echt wel twee tussen li] vanaf links,00:32:47.936,1967936,00:32:50.451,1970451,er passen echt wel twee tussen vanaf links
+75076,5.5_loc,5,5,138,loc,9,B,A,(um),00:32:47.948,1967948,00:32:48.525,1968525,
+75076,5.5_loc,5,5,138,loc,9,B,A,oh nee dat heb ik niet,00:32:50.099,1970099,00:32:51.243,1971243,oh nee dat heb ik niet
+75076,5.6_ref,5,6,139,ref,4,A,A,ik heb de kip weer,00:32:53.243,1973243,00:32:54.092,1974092,ik heb de kip weer
+75076,5.6_ref,5,6,139,ref,4,A,B,um ja dat is #F#,00:32:54.913,1974913,00:32:57.592,1977592,um ja dat is
+75076,5.6_loc,5,6,140,loc,4,A,A,en bij mij staat die uh rechts naast de middellijn,00:32:58.175,1978175,00:33:00.764,1980764,en bij mij staat die uh rechts naast de middellijn
+75076,5.6_loc,5,6,140,loc,4,A,B,hmhm,00:33:00.755,1980755,00:33:01.223,1981223,hmhm
+75076,5.6_loc,5,6,140,loc,4,A,A,en er zou er net wel net niet eentje onder passen,00:33:00.976,1980976,00:33:04.564,1984564,en er zou er net wel net niet eentje onder passen
+75076,5.6_loc,5,6,140,loc,4,A,B,ja,00:33:05.603,1985603,00:33:06.046,1986046,ja
+75076,5.6_loc,5,6,140,loc,4,A,A,het rode vierkant zou er net volgens mij nog onder passen laat maar zeggen,00:33:05.919,1985919,00:33:08.973,1988973,het rode vierkant zou er net volgens mij nog onder passen laat maar zeggen
+75076,5.6_loc,5,6,140,loc,4,A,A,wat eromheen zou staan,00:33:09.759,1989759,00:33:10.808,1990808,wat eromheen zou staan
+75076,5.6_loc,5,6,140,loc,4,A,B,ik kan het rode vierkant niet zien,00:33:09.965,1989965,00:33:11.904,1991904,ik kan het rode vierkant niet zien
+75076,5.6_loc,5,6,140,loc,4,A,A,oh ja klopt sorry *laugh*,00:33:10.850,1990850,00:33:12.084,1992084,oh ja klopt sorry
+75076,5.6_loc,5,6,140,loc,4,A,A,zou er net eentje onder passen denk ik net wel net niet,00:33:12.881,1992881,00:33:15.585,1995585,zou er net eentje onder passen denk ik net wel net niet
+75076,5.6_loc,5,6,140,loc,4,A,B,ja i] ik heb ook zo'n net wel net niet situatie,00:33:14.585,1994585,00:33:17.804,1997804,ja ik heb ook zon net wel net niet situatie
+75076,5.6_loc,5,6,140,loc,4,A,A,hmhm,00:33:17.349,1997349,00:33:17.929,1997929,hmhm
+75076,5.7_ref,5,7,141,ref,13,B,B,uh dat is die ene die op een uh ding staat en twee spiralen aan de zijkant,00:33:19.194,1999194,00:33:23.305,2003305,uh dat is die ene die op een uh ding staat en twee spiralen aan de zijkant
+75076,5.7_ref,5,7,141,ref,13,B,A,ja nummer #negen#,00:33:23.745,2003745,00:33:24.885,2004885,ja nummer
+75076,5.7_loc,5,7,142,loc,13,B,B,hij staat uh op de middellijn en dan boven de middellijn,00:33:26.363,2006363,00:33:32.382,2012382,hij staat uh op de middellijn en dan boven de middellijn
+75076,5.7_loc,5,7,142,loc,13,B,B,er past er geen meer boven,00:33:32.819,2012819,00:33:34.621,2014621,er past er geen meer boven
+75076,5.7_loc,5,7,142,loc,13,B,A,oh,00:33:34.190,2014190,00:33:34.542,2014542,oh
+75076,5.7_loc,5,7,142,loc,13,B,A,nee dat heb ik niet,00:33:34.613,2014613,00:33:35.529,2015529,nee dat heb ik niet
+75076,5.7_loc,5,7,142,loc,13,B,B,maar het is ook krap,00:33:34.751,2014751,00:33:36.106,2016106,maar het is ook krap
+75076,5.8_ref,5,8,143,ref,12,A,A,ik heb die met dat plateautje aan de rechterkant,00:33:37.391,2017391,00:33:39.329,2019329,ik heb die met dat plateautje aan de rechterkant
+75076,5.8_ref,5,8,143,ref,12,A,A,en dat uitsteeksel met die piek aan de linkerkant,00:33:39.481,2019481,00:33:41.864,2021864,en dat uitsteeksel met die piek aan de linkerkant
+75076,5.8_ref,5,8,143,ref,12,A,B,ja,00:33:41.646,2021646,00:33:42.442,2022442,ja
+75076,5.8_ref,5,8,143,ref,12,A,B,ik ben blind,00:33:43.540,2023540,00:33:44.793,2024793,ik ben blind
+75076,5.8_ref,5,8,143,ref,12,A,B,oh daar is die dat is #A#,00:33:46.985,2026985,00:33:48.413,2028413,oh daar is die dat is
+75076,5.8_loc,5,8,144,loc,12,A,A,hmhm,00:33:49.356,2029356,00:33:49.919,2029919,hmhm
+75076,5.8_loc,5,8,144,loc,12,A,A,oh en bij mij staat die um *breath* als je van boven en onder kijkt laat maar zeggen wel redelijk op de middellijn,00:33:50.989,2030989,00:33:56.693,2036693,oh en bij mij staat die um als je van boven en onder kijkt laat maar zeggen wel redelijk op de middellijn
+75076,5.8_loc,5,8,144,loc,12,A,B,ja heb ik ook,00:33:56.744,2036744,00:33:57.758,2037758,ja heb ik ook
+75076,5.8_loc,5,8,144,loc,12,A,A,en dan eigenlijk ook wel in het midden van de linkerkant van het scherm,00:33:57.297,2037297,00:34:00.104,2040104,en dan eigenlijk ook wel in het midden van de linkerkant van het scherm
+75076,5.8_loc,5,8,144,loc,12,A,B,ja heb ik ook,00:34:00.193,2040193,00:34:01.489,2041489,ja heb ik ook
+75076,5.8_loc,5,8,144,loc,12,A,A,hmhm,00:34:01.322,2041322,00:34:01.909,2041909,hmhm
+75076,5.9_ref,5,9,145,ref,1,B,B,oh ik heb die ene met de twee uh stapeltjes aan de linkerkant,00:34:04.139,2044139,00:34:08.041,2048041,oh ik heb die ene met de twee uh stapeltjes aan de linkerkant
+75076,5.9_ref,5,9,145,ref,1,B,B,en dan een vlak aan de voorkant oh de paddenstoel dat was hoe de we hem noemden,00:34:08.735,2048735,00:34:11.847,2051847,en dan een vlak aan de voorkant oh de paddenstoel dat was hoe de we hem noemden
+75076,5.9_ref,5,9,145,ref,1,B,A,ja,00:34:08.958,2048958,00:34:10.115,2050115,ja
+75076,5.9_ref,5,9,145,ref,1,B,A,nummer #één#,00:34:11.121,2051121,00:34:11.947,2051947,nummer
+75076,5.9_loc,5,9,146,loc,1,B,B,en hij staat uh net rechts van de middellijn,00:34:13.517,2053517,00:34:16.188,2056188,en hij staat uh net rechts van de middellijn
+75076,5.9_loc,5,9,146,loc,1,B,B,en ik zou ook zeggen op de middellijn als je naar boven onder kijkt,00:34:16.435,2056435,00:34:20.440,2060440,en ik zou ook zeggen op de middellijn als je naar boven onder kijkt
+75076,5.9_loc,5,9,146,loc,1,B,A,nee heb ik niet,00:34:19.041,2059041,00:34:20.191,2060191,nee heb ik niet
+75076,5.10_ref,5,10,147,ref,8,A,A,ik heb die met dat boek bovenop,00:34:22.388,2062388,00:34:23.831,2063831,ik heb die met dat boek bovenop
+75076,5.10_ref,5,10,147,ref,8,A,A,en die twee stapeltjes erdoorheen,00:34:24.280,2064280,00:34:25.646,2065646,en die twee stapeltjes erdoorheen
+75076,5.10_ref,5,10,147,ref,8,A,B,uh dat is #D#,00:34:26.025,2066025,00:34:27.229,2067229,uh dat is
+75076,5.10_loc,5,10,148,loc,8,A,A,uh bij mij staat die aan de linkerkant van het scherm,00:34:28.893,2068893,00:34:32.058,2072058,uh bij mij staat die aan de linkerkant van het scherm
+75076,5.10_loc,5,10,148,loc,8,A,A,uh beetje laat maar zeggen *stutter*,00:34:32.435,2072435,00:34:34.578,2074578,uh beetje laat maar zeggen
+75076,5.10_loc,5,10,148,loc,8,A,B,helemaal onder?,00:34:33.844,2073844,00:34:34.713,2074713,helemaal onder
+75076,5.10_loc,5,10,148,loc,8,A,A,ja er zou er net wel net niet eentje onder passen,00:34:35.194,2075194,00:34:38.420,2078420,ja er zou er net wel net niet eentje onder passen
+75076,5.10_loc,5,10,148,loc,8,A,A,dus het figuur zelf zou er niet meer onder passen laat ik het zo zeggen,00:34:38.908,2078908,00:34:41.870,2081870,dus het figuur zelf zou er niet meer onder passen laat ik het zo zeggen
+75076,5.10_loc,5,10,148,loc,8,A,B,nee dat heb ik ook,00:34:40.865,2080865,00:34:41.918,2081918,nee dat heb ik ook
+75076,5.10_loc,5,10,148,loc,8,A,B,dus echt gewoon die normale rand alleen maar over eigenlijk,00:34:41.982,2081982,00:34:45.527,2085527,dus echt gewoon die normale rand alleen maar over eigenlijk
+75076,5.10_loc,5,10,148,loc,8,A,A,ja en als je even kijken um het staat een beetje in het midden van de linkerkant,00:34:44.501,2084501,00:34:51.285,2091285,ja en als je even kijken um het staat een beetje in het midden van de linkerkant
+75076,5.10_loc,5,10,148,loc,8,A,B,past er nog eentje links naast?,00:34:50.860,2090860,00:34:52.495,2092495,past er nog eentje links naast
+75076,5.10_loc,5,10,148,loc,8,A,A,ja ruim er passen er wel twee naast,00:34:52.542,2092542,00:34:54.750,2094750,ja ruim er passen er wel twee naast
+75076,5.10_loc,5,10,148,loc,8,A,B,oh nee,00:34:53.506,2093506,00:34:54.070,2094070,oh nee
+75076,5.10_loc,5,10,148,loc,8,A,B,nee bij mij echt niet,00:34:54.619,2094619,00:34:55.812,2095812,nee bij mij echt niet
+75076,5.10_loc,5,10,148,loc,8,A,A,oké,00:34:55.417,2095417,00:34:55.982,2095982,oké
+75076,5.10_loc,5,10,148,loc,8,A,B,net zeg maar,00:34:56.083,2096083,00:34:57.149,2097149,net zeg maar
+75076,5.11_ref,5,11,149,ref,15,B,B,uh dit is die ene met het uh vierkant eromheen,00:34:57.563,2097563,00:35:00.397,2100397,uh dit is die ene met het uh vierkant eromheen
+75076,5.11_ref,5,11,149,ref,15,B,B,en de L aan de linkerkant,00:35:00.880,2100880,00:35:02.304,2102304,en de l aan de linkerkant
+75076,5.11_ref,5,11,149,ref,15,B,A,searching sound,00:35:02.670,2102670,00:35:03.795,2103795,searching sound
+75076,5.11_ref,5,11,149,ref,15,B,A,nummer #negen#,00:35:04.829,2104829,00:35:05.691,2105691,nummer
+75076,5.11_loc,5,11,150,loc,15,B,B,en hij staat aan de rechterkant van het scherm,00:35:07.548,2107548,00:35:09.752,2109752,en hij staat aan de rechterkant van het scherm
+75076,5.11_loc,5,11,150,loc,15,B,A,helemaal rechts?,00:35:09.615,2109615,00:35:10.719,2110719,helemaal rechts
+75076,5.11_loc,5,11,150,loc,15,B,B,ja,00:35:11.029,2111029,00:35:11.460,2111460,ja
+75076,5.11_loc,5,11,150,loc,15,B,B,er past hij past er zelf niet meer rechts naast,00:35:11.534,2111534,00:35:13.789,2113789,er past hij past er zelf niet meer rechts naast
+75076,5.11_loc,5,11,150,loc,15,B,A,bij mij past er echt helemaal niks meer naast,00:35:13.986,2113986,00:35:15.863,2115863,bij mij past er echt helemaal niks meer naast
+75076,5.11_loc,5,11,150,loc,15,B,B,staat die echt tegen tegen de rand aan?,00:35:16.188,2116188,00:35:18.654,2118654,staat die echt tegen tegen de rand aan
+75076,5.11_loc,5,11,150,loc,15,B,A,ja,00:35:17.230,2117230,00:35:17.624,2117624,ja
+75076,5.11_loc,5,11,150,loc,15,B,A,bijna wel ja,00:35:17.945,2117945,00:35:18.975,2118975,bijna wel ja
+75076,5.11_loc,5,11,150,loc,15,B,A,echt een centimeter of zo ervan af,00:35:19.113,2119113,00:35:20.707,2120707,echt een centimeter of zo ervan af
+75076,5.11_loc,5,11,150,loc,15,B,B,oh nee dan uh nee bij mij past er ja,00:35:20.639,2120639,00:35:23.510,2123510,oh nee dan uh nee bij mij past er ja
+75076,5.11_loc,5,11,150,loc,15,B,A,oké,00:35:22.196,2122196,00:35:22.712,2122712,oké
+75076,5.11_loc,5,11,150,loc,15,B,A,oh wacht ja dan moet ik wel drukken,00:35:23.174,2123174,00:35:24.795,2124795,oh wacht ja dan moet ik wel drukken
+75076,5.11_loc,5,11,150,loc,15,B,B,dan moet je ja,00:35:25.036,2125036,00:35:25.804,2125804,dan moet je ja
+75076,5.12_ref,5,12,151,ref,14,A,A,ik heb die met dat ei bovenop en die verticale balk aan de rechterkant,00:35:26.848,2126848,00:35:29.911,2129911,ik heb die met dat ei bovenop en die verticale balk aan de rechterkant
+75076,5.12_ref,5,12,151,ref,14,A,B,oh dat is #J#,00:35:29.720,2129720,00:35:30.764,2130764,oh dat is
+75076,5.12_loc,5,12,152,loc,14,A,A,bij mij staat die op de middellijn nee net iets boven de middellijn,00:35:32.304,2132304,00:35:36.541,2136541,bij mij staat die op de middellijn nee net iets boven de middellijn
+75076,5.12_loc,5,12,152,loc,14,A,A,en aan de rechterkant van het scherm,00:35:37.186,2137186,00:35:39.061,2139061,en aan de rechterkant van het scherm
+75076,5.12_loc,5,12,152,loc,14,A,B,hmhm,00:35:39.303,2139303,00:35:39.857,2139857,hmhm
+75076,5.12_loc,5,12,152,loc,14,A,A,redelijk in het midden,00:35:39.536,2139536,00:35:40.629,2140629,redelijk in het midden
+75076,5.12_loc,5,12,152,loc,14,A,A,wel ietsjes rechts van het midden denk ik,00:35:40.693,2140693,00:35:42.776,2142776,wel ietsjes rechts van het midden denk ik
+75076,5.12_loc,5,12,152,loc,14,A,B,ja dat denk ik ook wel,00:35:43.318,2143318,00:35:45.071,2145071,ja dat denk ik ook wel
+75076,5.12_loc,5,12,152,loc,14,A,A,er past er ruim eentje naast aan de rechterkant,00:35:43.989,2143989,00:35:46.745,2146745,er past er ruim eentje naast aan de rechterkant
+75076,5.12_loc,5,12,152,loc,14,A,B,staat die op de middellijn?,00:35:46.070,2146070,00:35:47.766,2147766,staat die op de middellijn
+75076,5.12_loc,5,12,152,loc,14,A,B,uh boven de net boven?,00:35:48.052,2148052,00:35:49.563,2149563,uh boven de net boven
+75076,5.12_loc,5,12,152,loc,14,A,A,ja erop er net boven,00:35:49.505,2149505,00:35:51.144,2151144,ja erop er net boven
+75076,5.12_loc,5,12,152,loc,14,A,B,ik heb ongeveer nou ik denk wel dat die op dezelfde plek staat,00:35:50.897,2150897,00:35:54.414,2154414,ik heb ongeveer nou ik denk wel dat die op dezelfde plek staat
+75076,5.12_loc,5,12,152,loc,14,A,A,er passen er nog twee boven ruim,00:35:54.436,2154436,00:35:56.389,2156389,er passen er nog twee boven ruim
+75076,5.12_loc,5,12,152,loc,14,A,B,ja en ook twee boo] uh twee onder,00:35:56.560,2156560,00:35:58.692,2158692,ja en ook twee uh twee onder
+75076,5.12_loc,5,12,152,loc,14,A,A,ja,00:35:58.763,2158763,00:35:59.186,2159186,ja
+75076,5.12_loc,5,12,152,loc,14,A,B,ja,00:35:59.246,2159246,00:35:59.816,2159816,ja
+75076,5.13_ref,5,13,153,ref,5,B,B,uh ik heb die compacte *breath*,00:36:02.112,2162112,00:36:03.483,2163483,uh ik heb die compacte
+75076,5.13_ref,5,13,153,ref,5,B,A,mmm nummer #zestien#,00:36:03.875,2163875,00:36:06.479,2166479,mmm nummer
+75076,5.13_loc,5,13,154,loc,5,B,B,en hij staat uh a] aan de onderkant,00:36:08.582,2168582,00:36:11.177,2171177,en hij staat uh aan de onderkant
+75076,5.13_loc,5,13,154,loc,5,B,B,en dan aan het midden van de rechterkant,00:36:11.548,2171548,00:36:13.687,2173687,en dan aan het midden van de rechterkant
+75076,5.13_loc,5,13,154,loc,5,B,A,ja heb ik ook,00:36:13.930,2173930,00:36:14.888,2174888,ja heb ik ook
+75076,5.14_ref,5,14,155,ref,16,A,A,ik heb die met dat trappetje aan de rechterkant en die twee kegels boven en links,00:36:16.517,2176517,00:36:20.705,2180705,ik heb die met dat trappetje aan de rechterkant en die twee kegels boven en links
+75076,5.14_ref,5,14,155,ref,16,A,B,dat is #B#,00:36:21.153,2181153,00:36:21.951,2181951,dat is
+75076,5.14_loc,5,14,156,loc,16,A,A,en bij mij staat die uh aan de rechterkant van het scherm onder de middellijn,00:36:23.361,2183361,00:36:27.954,2187954,en bij mij staat die uh aan de rechterkant van het scherm onder de middellijn
+75076,5.14_loc,5,14,156,loc,16,A,A,er past er nog eentje rechts en er past er nog eentje onder,00:36:28.195,2188195,00:36:30.666,2190666,er past er nog eentje rechts en er past er nog eentje onder
+75076,5.14_loc,5,14,156,loc,16,A,B,nee bij mij past er geen meer rechts,00:36:30.776,2190776,00:36:32.241,2192241,nee bij mij past er geen meer rechts
+75076,5.15_ref,5,15,157,ref,3,B,B,ik heb het wijnglas,00:36:33.645,2193645,00:36:34.883,2194883,ik heb het wijnglas
+75076,5.15_ref,5,15,157,ref,3,B,A,nummer #vier#,00:36:35.219,2195219,00:36:36.236,2196236,nummer
+75076,5.15_ref,5,15,157,ref,3,B,A,ja *click of the computer*,00:36:36.805,2196805,00:36:37.313,2197313,ja
+75076,5.15_loc,5,15,158,loc,3,B,B,en hij staat links van de middellijn net,00:36:38.288,2198288,00:36:40.792,2200792,en hij staat links van de middellijn net
+75076,5.15_loc,5,15,158,loc,3,B,B,en um *smack one's lips* ja vrij net iets onder de middellijn denk ik,00:36:41.314,2201314,00:36:46.773,2206773,en um ja vrij net iets onder de middellijn denk ik
+75076,5.15_loc,5,15,158,loc,3,B,A,ja heb ik ook denk ik *click of the computer*,00:36:45.996,2205996,00:36:47.529,2207529,ja heb ik ook denk ik
+75076,5.16_ref,5,16,159,ref,2,A,A,uh f] ik heb die met dat uh driehoekje bovenop,00:36:48.988,2208988,00:36:51.342,2211342,uh ik heb die met dat uh driehoekje bovenop
+75076,5.16_ref,5,16,159,ref,2,A,B,ja,00:36:52.566,2212566,00:36:52.880,2212880,ja
+75076,5.16_ref,5,16,159,ref,2,A,B,dat is #G#,00:36:52.976,2212976,00:36:53.752,2213752,dat is
+75076,5.16_loc,5,16,160,loc,2,A,A,en hij staat bij mij uh helemaal uh links bovenin past niks meer boven of links naast,00:36:53.938,2213938,00:37:00.040,2220040,en hij staat bij mij uh helemaal uh links bovenin past niks meer boven of links naast
+75076,5.16_loc,5,16,160,loc,2,A,B,ja het is een beetje krap aan de linkerkant,00:37:01.606,2221606,00:37:03.344,2223344,ja het is een beetje krap aan de linkerkant
+75076,5.16_loc,5,16,160,loc,2,A,A,bij mij zou het echt niet meer passen laat maar zeggen,00:37:03.641,2223641,00:37:05.589,2225589,bij mij zou het echt niet meer passen laat maar zeggen
+75076,5.16_loc,5,16,160,loc,2,A,A,hetzelfde figuur zou er niet nog een keer passen,00:37:06.209,2226209,00:37:08.272,2228272,hetzelfde figuur zou er niet nog een keer passen
+75076,5.16_loc,5,16,160,loc,2,A,B,nee bij mij ook niet,00:37:08.580,2228580,00:37:10.117,2230117,nee bij mij ook niet
+75076,5.16_loc,5,16,160,loc,2,A,B,denk ik,00:37:10.947,2230947,00:37:11.709,2231709,denk ik
+75076,6.1_ref,6,1,161,ref,10,B,B,uh ik heb die twee m] uh met de twee zoutvaatjes,00:37:14.294,2234294,00:37:17.018,2237018,uh ik heb die twee uh met de twee zoutvaatjes
+75076,6.1_ref,6,1,161,ref,10,B,A,hmhm,00:37:17.428,2237428,00:37:18.377,2238377,hmhm
+75076,6.1_ref,6,1,161,ref,10,B,A,nummer #vijf#,00:37:20.008,2240008,00:37:20.838,2240838,nummer
+75076,6.1_loc,6,1,162,loc,10,B,B,en hij staat in het midden en dan um *breath* onder het midden er past er nog eentje onder,00:37:21.778,2241778,00:37:29.050,2249050,en hij staat in het midden en dan um onder het midden er past er nog eentje onder
+75076,6.1_loc,6,1,162,loc,10,B,A,uh hoe bedoel je wacht hoe bedoel je in het midden eerst?,00:37:30.458,2250458,00:37:33.131,2253131,uh hoe bedoel je wacht hoe bedoel je in het midden eerst
+75076,6.1_loc,6,1,162,loc,10,B,B,s],00:37:32.024,2252024,00:37:32.393,2252393,
+75076,6.1_loc,6,1,162,loc,10,B,B,hij staat in het midden van rechts en links,00:37:33.106,2253106,00:37:35.267,2255267,hij staat in het midden van rechts en links
+75076,6.1_loc,6,1,162,loc,10,B,A,oh gewoon in het midden van het scherm ja,00:37:33.184,2253184,00:37:34.684,2254684,oh gewoon in het midden van het scherm ja
+75076,6.1_loc,6,1,162,loc,10,B,A,ja,00:37:34.959,2254959,00:37:35.457,2255457,ja
+75076,6.1_loc,6,1,162,loc,10,B,B,en dan staat die um *breath* ja midden onder zeg maar,00:37:35.437,2255437,00:37:39.342,2259342,en dan staat die um ja midden onder zeg maar
+75076,6.1_loc,6,1,162,loc,10,B,A,j],00:37:39.582,2259582,00:37:40.298,2260298,
+75076,6.1_loc,6,1,162,loc,10,B,B,er past er eentje onder,00:37:39.607,2259607,00:37:40.842,2260842,er past er eentje onder
+75076,6.1_loc,6,1,162,loc,10,B,A,ja bij mij ook,00:37:40.585,2260585,00:37:41.666,2261666,ja bij mij ook
+75076,6.2_ref,6,2,163,ref,11,A,A,uh ik heb die ene met dat ei aan de rechterkant en de kegel en het staafje bovenop,00:37:43.401,2263401,00:37:47.332,2267332,uh ik heb die ene met dat ei aan de rechterkant en de kegel en het staafje bovenop
+75076,6.2_ref,6,2,163,ref,11,A,B,ja dat is #J#,00:37:47.154,2267154,00:37:48.219,2268219,ja dat is
+75076,6.2_loc,6,2,164,loc,11,A,A,bij mij staat die uh rechts uh van het scherm,00:37:49.068,2269068,00:37:52.204,2272204,bij mij staat die uh rechts uh van het scherm
+75076,6.2_loc,6,2,164,loc,11,A,B,hmhm,00:37:52.314,2272314,00:37:52.867,2272867,hmhm
+75076,6.2_loc,6,2,164,loc,11,A,A,een beetje in het midden van de rechterkant,00:37:52.740,2272740,00:37:54.719,2274719,een beetje in het midden van de rechterkant
+75076,6.2_loc,6,2,164,loc,11,A,A,wel een s] en dan laat maar zeggen precies uh er past er nog eentje boven,00:37:54.956,2274956,00:37:58.504,2278504,wel een en dan laat maar zeggen precies uh er past er nog eentje boven
+75076,6.2_loc,6,2,164,loc,11,A,B,oh nee bij mij staat die in het midden als je naar boven en onder kijkt,00:37:58.771,2278771,00:38:01.632,2281632,oh nee bij mij staat die in het midden als je naar boven en onder kijkt
+75076,6.2_loc,6,2,164,loc,11,A,B,dus daar staat die bij jou niet,00:38:01.794,2281794,00:38:02.829,2282829,dus daar staat die bij jou niet
+75076,6.2_loc,6,2,164,loc,11,A,A,nee,00:38:02.175,2282175,00:38:02.522,2282522,nee
+75076,6.2_loc,6,2,164,loc,11,A,B,oké,00:38:02.841,2282841,00:38:03.196,2283196,oké
+75076,6.3_ref,6,3,165,ref,8,B,B,uh dit is die ene met het boek en de twee stapeltjes aan de zijkant,00:38:05.361,2285361,00:38:08.803,2288803,uh dit is die ene met het boek en de twee stapeltjes aan de zijkant
+75076,6.3_ref,6,3,165,ref,8,B,A,#veertien#,00:38:08.841,2288841,00:38:09.609,2289609,
+75076,6.3_loc,6,3,166,loc,8,B,B,hij staat aan de linkerkant past er geen meer links naast en,00:38:11.467,2291467,00:38:15.256,2295256,hij staat aan de linkerkant past er geen meer links naast en
+75076,6.3_loc,6,3,166,loc,8,B,A,oh heb ik niet *laugh*,00:38:14.537,2294537,00:38:15.808,2295808,oh heb ik niet
+75076,6.3_loc,6,3,166,loc,8,B,B,oké,00:38:15.539,2295539,00:38:16.043,2296043,oké
+75076,6.3_loc,6,3,166,loc,8,B,A,past nog ruim wel,00:38:15.964,2295964,00:38:17.121,2297121,past nog ruim wel
+75076,6.4_ref,6,4,167,ref,7,A,A,ik heb die met dat tafeltje met die twee pootjes,00:38:17.602,2297602,00:38:19.745,2299745,ik heb die met dat tafeltje met die twee pootjes
+75076,6.4_ref,6,4,167,ref,7,A,B,uh dat is #D#,00:38:19.966,2299966,00:38:20.789,2300789,uh dat is
+75076,6.4_ref,6,4,167,ref,7,A,A,bij mij staat die helemaal rechts van het scherm,00:38:21.590,2301590,00:38:23.687,2303687,bij mij staat die helemaal rechts van het scherm
+75076,6.4_loc,6,4,168,loc,7,A,B,nee bij mij past er nog wel uh bijna eentje naast,00:38:24.074,2304074,00:38:27.063,2307063,nee bij mij past er nog wel uh bijna eentje naast
+75076,6.4_loc,6,4,168,loc,7,A,A,nee wacht er zou ja *laugh* er past er nog sowieso één boven,00:38:26.699,2306699,00:38:29.736,2309736,nee wacht er zou ja er past er nog sowieso één boven
+75076,6.4_loc,6,4,168,loc,7,A,B,nee,00:38:29.759,2309759,00:38:30.255,2310255,nee
+75076,6.4_loc,6,4,168,loc,7,A,A,oh,00:38:30.237,2310237,00:38:30.764,2310764,oh
+75076,6.5_ref,6,5,169,ref,4,B,B,uh ik heb de kip,00:38:32.942,2312942,00:38:33.872,2313872,uh ik heb de kip
+75076,6.5_ref,6,5,169,ref,4,B,A,nummer #zes#,00:38:34.274,2314274,00:38:35.058,2315058,nummer
+75076,6.5_loc,6,5,170,loc,4,B,B,en hij staat links van de middellijn,00:38:36.957,2316957,00:38:39.837,2319837,en hij staat links van de middellijn
+75076,6.5_loc,6,5,170,loc,4,B,B,ja net een stukje links zeg maar,00:38:40.591,2320591,00:38:42.440,2322440,ja net een stukje links zeg maar
+75076,6.5_loc,6,5,170,loc,4,B,B,en dan net iets onder de middellijn,00:38:42.558,2322558,00:38:45.141,2325141,en dan net iets onder de middellijn
+75076,6.5_loc,6,5,170,loc,4,B,A,ja,00:38:45.367,2325367,00:38:46.735,2326735,ja
+75076,6.5_loc,6,5,170,loc,4,B,B,of er misschien op,00:38:45.690,2325690,00:38:47.134,2327134,of er misschien op
+75076,6.5_loc,6,5,170,loc,4,B,A,ja bij mij ook,00:38:47.355,2327355,00:38:48.788,2328788,ja bij mij ook
+75076,6.6_ref,6,6,171,ref,3,A,A,oh sorry ik heb de het wijnglas,00:38:51.925,2331925,00:38:53.936,2333936,oh sorry ik heb de het wijnglas
+75076,6.6_ref,6,6,171,ref,3,A,B,uh dat is #F#,00:38:54.240,2334240,00:38:55.365,2335365,uh dat is
+75076,6.6_loc,6,6,172,loc,3,A,A,bij mij staat die net ietsjes boven de middellijn,00:38:56.591,2336591,00:38:58.947,2338947,bij mij staat die net ietsjes boven de middellijn
+75076,6.6_loc,6,6,172,loc,3,A,A,of ja wel boven de middellijn,00:38:59.311,2339311,00:39:00.776,2340776,of ja wel boven de middellijn
+75076,6.6_loc,6,6,172,loc,3,A,B,gewoon helemaal erboven zeg maar,00:39:00.945,2340945,00:39:02.757,2342757,gewoon helemaal erboven zeg maar
+75076,6.6_loc,6,6,172,loc,3,A,A,j],00:39:02.721,2342721,00:39:04.008,2344008,
+75076,6.6_loc,6,6,172,loc,3,A,B,ook het onderstukje,00:39:02.876,2342876,00:39:04.369,2344369,ook het onderstukje
+75076,6.6_loc,6,6,172,loc,3,A,A,ja ik denk het wel,00:39:04.891,2344891,00:39:06.460,2346460,ja ik denk het wel
+75076,6.6_loc,6,6,172,loc,3,A,B,past er nog eentje boven?,00:39:06.429,2346429,00:39:07.680,2347680,past er nog eentje boven
+75076,6.6_loc,6,6,172,loc,3,A,A,ja makkelijk,00:39:07.462,2347462,00:39:08.386,2348386,ja makkelijk
+75076,6.6_loc,6,6,172,loc,3,A,B,nee,00:39:08.420,2348420,00:39:08.822,2348822,nee
+75076,6.7_ref,6,7,173,ref,14,B,B,ik heb die ene met het ei bovenop en het uh verticale staafje ervoor en het j],00:39:11.219,2351219,00:39:15.723,2355723,ik heb die ene met het ei bovenop en het uh verticale staafje ervoor en het
+75076,6.7_ref,6,7,173,ref,14,B,A,nummer #drie# *click of the computer*,00:39:15.077,2355077,00:39:15.943,2355943,nummer
+75076,6.7_ref,6,7,173,ref,14,B,B,ja,00:39:15.894,2355894,00:39:16.283,2356283,ja
+75076,6.7_loc,6,7,174,loc,14,B,B,en hij staat aan de rechterkant net helemaal rechts zeg maar,00:39:17.106,2357106,00:39:20.872,2360872,en hij staat aan de rechterkant net helemaal rechts zeg maar
+75076,6.7_loc,6,7,174,loc,14,B,A,ja,00:39:20.754,2360754,00:39:21.171,2361171,ja
+75076,6.7_loc,6,7,174,loc,14,B,B,en dan net iets onder de middellijn,00:39:21.316,2361316,00:39:22.598,2362598,en dan net iets onder de middellijn
+75076,6.7_loc,6,7,174,loc,14,B,A,net eronder?,00:39:23.434,2363434,00:39:24.205,2364205,net eronder
+75076,6.7_loc,6,7,174,loc,14,B,B,n] net onder,00:39:24.400,2364400,00:39:25.251,2365251,net onder
+75076,6.7_loc,6,7,174,loc,14,B,B,of ja i],00:39:25.391,2365391,00:39:26.776,2366776,of ja
+75076,6.7_loc,6,7,174,loc,14,B,A,ja ook erop laat maar zeggen?,00:39:26.407,2366407,00:39:28.103,2368103,ja ook erop laat maar zeggen
+75076,6.7_loc,6,7,174,loc,14,B,B,ja misschien is het ei erop of zo,00:39:28.464,2368464,00:39:30.290,2370290,ja misschien is het ei erop of zo
+75076,6.7_loc,6,7,174,loc,14,B,A,ja,00:39:30.440,2370440,00:39:30.836,2370836,ja
+75076,6.7_loc,6,7,174,loc,14,B,B,er passen,00:39:30.572,2370572,00:39:31.212,2371212,er passen
+75076,6.7_loc,6,7,174,loc,14,B,B,ja,00:39:31.286,2371286,00:39:31.552,2371552,ja
+75076,6.8_ref,6,8,175,ref,13,A,A,ik heb die ene uh op dat plateau met die twee staafjes uh met die spiraaltjes aan de zijkant,00:39:33.432,2373432,00:39:37.937,2377937,ik heb die ene uh op dat plateau met die twee staafjes uh met die spiraaltjes aan de zijkant
+75076,6.8_ref,6,8,175,ref,13,A,B,die spiraaltjes,00:39:36.379,2376379,00:39:37.475,2377475,die spiraaltjes
+75076,6.8_ref,6,8,175,ref,13,A,B,dat is uh #L#,00:39:37.586,2377586,00:39:38.550,2378550,dat is uh
+75076,6.8_loc,6,8,176,loc,13,A,A,bij mij staat die aan de linkerkant van het scherm,00:39:39.781,2379781,00:39:41.842,2381842,bij mij staat die aan de linkerkant van het scherm
+75076,6.8_loc,6,8,176,loc,13,A,B,nee staat die bij mij niet,00:39:41.628,2381628,00:39:42.941,2382941,nee staat die bij mij niet
+75076,6.8_loc,6,8,176,loc,13,A,A,oh,00:39:42.423,2382423,00:39:42.829,2382829,oh
+75076,6.9_ref,6,9,177,ref,2,B,B,uh ik heb die met de driehoek bovenop,00:39:44.703,2384703,00:39:46.645,2386645,uh ik heb die met de driehoek bovenop
+75076,6.9_ref,6,9,177,ref,2,B,A,nummer #tien#,00:39:46.843,2386843,00:39:47.729,2387729,nummer
+75076,6.9_loc,6,9,178,loc,2,B,B,hij staat aan de rechterkant van het scherm een beetje in het midden van het rechtervlak en dan onder de middellijn,00:39:49.728,2389728,00:39:55.018,2395018,hij staat aan de rechterkant van het scherm een beetje in het midden van het rechtervlak en dan onder de middellijn
+75076,6.9_loc,6,9,178,loc,2,B,A,als je laat maar zeggen in het rechtervak kijkt staat die dan meer links of meer rechts?,00:39:55.734,2395734,00:39:58.744,2398744,als je laat maar zeggen in het rechtervak kijkt staat die dan meer links of meer rechts
+75076,6.9_loc,6,9,178,loc,2,B,B,meer rechts,00:39:59.147,2399147,00:40:01.143,2401143,meer rechts
+75076,6.9_loc,6,9,178,loc,2,B,A,ja bij mij ook,00:40:00.606,2400606,00:40:01.640,2401640,ja bij mij ook
+75076,6.9_loc,6,9,178,loc,2,B,A,uh er past er nog eentje naast en anderhalf onder laat maar zeggen,00:40:01.694,2401694,00:40:05.279,2405279,uh er past er nog eentje naast en anderhalf onder laat maar zeggen
+75076,6.9_loc,6,9,178,loc,2,B,A,twee één ik w] ja,00:40:05.980,2405980,00:40:07.586,2407586,twee één ik ja
+75076,6.9_loc,6,9,178,loc,2,B,B,passen er bij jou twee onder denk je of bijna?,00:40:08.160,2408160,00:40:10.436,2410436,passen er bij jou twee onder denk je of bijna
+75076,6.9_loc,6,9,178,loc,2,B,A,uh als je kijkt op het scherm laat maar zeggen wat zou kunnen passen van hoe je het zo neerzet dan past er sowieso nog één,00:40:10.179,2410179,00:40:15.279,2415279,uh als je kijkt op het scherm laat maar zeggen wat zou kunnen passen van hoe je het zo neerzet dan past er sowieso nog één
+75076,6.9_loc,6,9,178,loc,2,B,B,ja,00:40:15.305,2415305,00:40:15.705,2415705,ja
+75076,6.9_loc,6,9,178,loc,2,B,A,maar als je echt alleen die figuurtjes neemt dan zouden er net twee passen,00:40:15.416,2415416,00:40:18.184,2418184,maar als je echt alleen die figuurtjes neemt dan zouden er net twee passen
+75076,6.9_loc,6,9,178,loc,2,B,A,maar wel echt net als je twee kleine neemt,00:40:18.283,2418283,00:40:20.136,2420136,maar wel echt net als je twee kleine neemt
+75076,6.9_loc,6,9,178,loc,2,B,B,past staat die wel onder de middellijn?,00:40:19.292,2419292,00:40:20.999,2420999,past staat die wel onder de middellijn
+75076,6.9_loc,6,9,178,loc,2,B,A,ja wel net,00:40:21.437,2421437,00:40:22.822,2422822,ja wel net
+75076,6.9_loc,6,9,178,loc,2,B,A,ja,00:40:23.383,2423383,00:40:23.861,2423861,ja
+75076,6.9_loc,6,9,178,loc,2,B,B,oké ik denk dat die op dezelfde plek is,00:40:24.613,2424613,00:40:26.090,2426090,oké ik denk dat die op dezelfde plek is
+75076,6.9_loc,6,9,178,loc,2,B,A,hmhm,00:40:25.808,2425808,00:40:26.510,2426510,hmhm
+75076,6.10_ref,6,10,179,ref,9,A,A,uh ik heb die ene met die halve cirkel bovenop,00:40:28.160,2428160,00:40:30.177,2430177,uh ik heb die ene met die halve cirkel bovenop
+75076,6.10_ref,6,10,179,ref,9,A,B,en uh dat op zo'n uh houdertje zeg maar,00:40:31.957,2431957,00:40:34.605,2434605,en uh dat op zon uh houdertje zeg maar
+75076,6.10_ref,6,10,179,ref,9,A,A,ja,00:40:33.829,2433829,00:40:34.261,2434261,ja
+75076,6.10_ref,6,10,179,ref,9,A,B,dat is #C#,00:40:34.749,2434749,00:40:35.570,2435570,dat is
+75076,6.10_loc,6,10,180,loc,9,A,A,uh hij staat bij mij uh aan de rechterkant van het scherm helemaal bovenaan,00:40:37.318,2437318,00:40:41.052,2441052,uh hij staat bij mij uh aan de rechterkant van het scherm helemaal bovenaan
+75076,6.10_loc,6,10,180,loc,9,A,B,hmhm,00:40:40.166,2440166,00:40:40.649,2440649,hmhm
+75076,6.10_loc,6,10,180,loc,9,A,A,past absoluut niks meer boven,00:40:41.084,2441084,00:40:42.329,2442329,past absoluut niks meer boven
+75076,6.10_loc,6,10,180,loc,9,A,B,nee,00:40:41.235,2441235,00:40:41.682,2441682,nee
+75076,6.11_ref,6,11,181,ref,6,B,B,ik heb die ene met het ei met het balkje erdoor doorheen,00:40:43.990,2443990,00:40:46.799,2446799,ik heb die ene met het ei met het balkje erdoor doorheen
+75076,6.11_ref,6,11,181,ref,6,B,A,nummer #vijftien#,00:40:46.844,2446844,00:40:47.765,2447765,nummer
+75076,6.11_loc,6,11,182,loc,6,B,B,hij staat uh *breath* aan in het midden van het rechtervlak,00:40:49.443,2449443,00:40:53.276,2453276,hij staat uh aan in het midden van het rechtervlak
+75076,6.11_loc,6,11,182,loc,6,B,B,dus rechts en dan in het midden (?),00:40:53.730,2453730,00:40:55.801,2455801,dus rechts en dan in het midden
+75076,6.11_loc,6,11,182,loc,6,B,A,ja bij mij staat die wel aan het rechtervlak staat die wel echt aan de rechterkant daarvan,00:40:55.938,2455938,00:41:01.019,2461019,ja bij mij staat die wel aan het rechtervlak staat die wel echt aan de rechterkant daarvan
+75076,6.11_loc,6,11,182,loc,6,B,B,en dan,00:40:56.111,2456111,00:40:56.489,2456489,en dan
+75076,6.11_loc,6,11,182,loc,6,B,B,nee er passen er echt makkelijk twee naast,00:41:00.759,2460759,00:41:02.728,2462728,nee er passen er echt makkelijk twee naast
+75076,6.11_loc,6,11,182,loc,6,B,A,aan van de middellijn of van de rechterkant gekeken?,00:41:03.494,2463494,00:41:05.817,2465817,aan van de middellijn of van de rechterkant gekeken
+75076,6.11_loc,6,11,182,loc,6,B,B,van de rechterkant,00:41:05.473,2465473,00:41:06.352,2466352,van de rechterkant
+75076,6.11_loc,6,11,182,loc,6,B,A,ja passen bij mij ook wel twee naast,00:41:06.192,2466192,00:41:07.795,2467795,ja passen bij mij ook wel twee naast
+75076,6.11_loc,6,11,182,loc,6,B,A,even kijken,00:41:08.259,2468259,00:41:09.028,2469028,even kijken
+75076,6.11_loc,6,11,182,loc,6,B,B,um,00:41:08.335,2468335,00:41:08.869,2468869,um
+75076,6.11_loc,6,11,182,loc,6,B,A,hoeveel passen er aan de bovenkant?,00:41:09.288,2469288,00:41:10.759,2470759,hoeveel passen er aan de bovenkant
+75076,6.11_loc,6,11,182,loc,6,B,B,eentje,00:41:11.131,2471131,00:41:11.933,2471933,eentje
+75076,6.11_loc,6,11,182,loc,6,B,A,nee dan denk ik niet dat die op dezelfde plek staat *click of the computer*,00:41:13.048,2473048,00:41:15.337,2475337,nee dan denk ik niet dat die op dezelfde plek staat
+75076,6.12_ref,6,12,183,ref,1,A,A,ik heb die ene met die paddenstoel bovenop en dat uh vierkante vlak aan de rechterkant,00:41:16.804,2476804,00:41:20.543,2480543,ik heb die ene met die paddenstoel bovenop en dat uh vierkante vlak aan de rechterkant
+75076,6.12_ref,6,12,183,ref,1,A,B,ja,00:41:19.619,2479619,00:41:20.153,2480153,ja
+75076,6.12_ref,6,12,183,ref,1,A,B,dat is #B#,00:41:20.403,2480403,00:41:21.257,2481257,dat is
+75076,6.12_loc,6,12,184,loc,1,A,A,bij mij staat die uh rechts van de middellijn,00:41:22.133,2482133,00:41:24.595,2484595,bij mij staat die uh rechts van de middellijn
+75076,6.12_loc,6,12,184,loc,1,A,A,net er rechts van,00:41:24.717,2484717,00:41:25.958,2485958,net er rechts van
+75076,6.12_loc,6,12,184,loc,1,A,B,ja,00:41:25.773,2485773,00:41:26.153,2486153,ja
+75076,6.12_loc,6,12,184,loc,1,A,A,en dan er past er geen meer onder denk ik,00:41:26.100,2486100,00:41:28.618,2488618,en dan er past er geen meer onder denk ik
+75076,6.12_loc,6,12,184,loc,1,A,B,ja heb ik ook,00:41:28.203,2488203,00:41:29.298,2489298,ja heb ik ook
+75076,6.12_loc,6,12,184,loc,1,A,A,oké,00:41:28.977,2488977,00:41:29.382,2489382,oké
+75076,6.13_ref,6,13,185,ref,16,B,B,uh ik heb die ene met het trappetje rechts en de twee kegels,00:41:31.458,2491458,00:41:34.709,2494709,uh ik heb die ene met het trappetje rechts en de twee kegels
+75076,6.13_ref,6,13,185,ref,16,B,A,mmm ja nummer #vier#,00:41:36.551,2496551,00:41:38.144,2498144,mmm ja nummer
+75076,6.13_loc,6,13,186,loc,16,B,B,hij staat um ja linksboven,00:41:39.933,2499933,00:41:42.479,2502479,hij staat um ja linksboven
+75076,6.13_loc,6,13,186,loc,16,B,B,maar er is wel wat ruimte links en wat ruimte boven,00:41:42.645,2502645,00:41:45.453,2505453,maar er is wel wat ruimte links en wat ruimte boven
+75076,6.13_loc,6,13,186,loc,16,B,B,maar niet dat die er nog een keertje tussen zou passen,00:41:45.872,2505872,00:41:47.991,2507991,maar niet dat die er nog een keertje tussen zou passen
+75076,6.13_loc,6,13,186,loc,16,B,A,ja,00:41:47.744,2507744,00:41:48.174,2508174,ja
+75076,6.13_loc,6,13,186,loc,16,B,A,heb ik ook,00:41:48.365,2508365,00:41:49.060,2509060,heb ik ook
+75076,6.14_ref,6,14,187,ref,5,A,A,ik heb die compacte,00:41:49.818,2509818,00:41:50.848,2510848,ik heb die compacte
+75076,6.14_ref,6,14,187,ref,5,A,B,ja,00:41:52.181,2512181,00:41:52.939,2512939,ja
+75076,6.14_ref,6,14,187,ref,5,A,B,dat is #O#,00:41:53.100,2513100,00:41:53.991,2513991,dat is
+75076,6.14_loc,6,14,188,loc,5,A,A,bij mij staat die helemaal uh links onderaan in de hoek,00:41:54.636,2514636,00:41:57.753,2517753,bij mij staat die helemaal uh links onderaan in de hoek
+75076,6.14_loc,6,14,188,loc,5,A,A,maar er is wel meer ruimte laat maar zeggen uh van links gekeken dan dat er van onder is,00:41:57.884,2517884,00:42:02.967,2522967,maar er is wel meer ruimte laat maar zeggen uh van links gekeken dan dat er van onder is
+75076,6.14_loc,6,14,188,loc,5,A,B,ja,00:42:02.472,2522472,00:42:02.907,2522907,ja
+75076,6.15_ref,6,15,189,ref,12,B,B,uh dit is met het plateautje rechts en dan uh dat ding links met de toren erop,00:42:05.697,2525697,00:42:09.857,2529857,uh dit is met het plateautje rechts en dan uh dat ding links met de toren erop
+75076,6.15_ref,6,15,189,ref,12,B,A,uh dat is bij mij nummer ik ben hem even kwijt hoor,00:42:09.780,2529780,00:42:15.004,2535004,uh dat is bij mij nummer ik ben hem even kwijt hoor
+75076,6.15_ref,6,15,189,ref,12,B,A,oh nummer #dertien#,00:42:15.057,2535057,00:42:15.980,2535980,oh nummer
+75076,6.15_loc,6,15,190,loc,12,B,B,hij staat um *smack one's lips* *breath* aan de linkerkant onder de middellijn,00:42:17.613,2537613,00:42:21.610,2541610,hij staat um aan de linkerkant onder de middellijn
+75076,6.15_loc,6,15,190,loc,12,B,A,bij mij staat die helemaal tegen de linkerkant aan,00:42:21.650,2541650,00:42:23.945,2543945,bij mij staat die helemaal tegen de linkerkant aan
+75076,6.15_loc,6,15,190,loc,12,B,B,nee,00:42:23.395,2543395,00:42:23.833,2543833,nee
+75076,6.15_loc,6,15,190,loc,12,B,A,oké,00:42:24.209,2544209,00:42:24.626,2544626,oké
+75076,6.16_ref,6,16,191,ref,15,A,A,ik heb degene met de uh de L aan de linkerkant,00:42:27.443,2547443,00:42:30.516,2550516,ik heb degene met de uh de l aan de linkerkant
+75076,6.16_ref,6,16,191,ref,15,A,B,oh dat is #N#,00:42:30.437,2550437,00:42:31.425,2551425,oh dat is
+75076,6.16_loc,6,16,192,loc,15,A,A,bij mij staat die helemaal aan de bovenkant van het scherm,00:42:32.294,2552294,00:42:34.427,2554427,bij mij staat die helemaal aan de bovenkant van het scherm
+75076,6.16_loc,6,16,192,loc,15,A,B,ja,00:42:34.453,2554453,00:42:34.868,2554868,ja
+75076,6.16_loc,6,16,192,loc,15,A,A,en net iets ik denk net rechts van de middellijn,00:42:34.945,2554945,00:42:38.309,2558309,en net iets ik denk net rechts van de middellijn
+75076,6.16_loc,6,16,192,loc,15,A,B,ja heb ik ook,00:42:37.784,2557784,00:42:38.756,2558756,ja heb ik ook

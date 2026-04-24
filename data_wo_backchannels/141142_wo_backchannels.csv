@@ -1,0 +1,811 @@
+pair,trial,round,trial_nr,trial_id,task,target,director,participant,speech,onset,onset_msec,offset,offset_msec,speech_clean
+141142,1.1_ref,1,1,1,ref,9,B,A,jij ziet als het goed is uh een rood vierkant,00:00:27.734,27734,00:00:31.758,31758,jij ziet als het goed is uh een rood vierkant
+141142,1.1_ref,1,1,1,ref,9,B,B,het um hij is het is een kopje,00:00:29.769,29769,00:00:33.558,33558,het um hij is het is een kopje
+141142,1.1_ref,1,1,1,ref,9,B,B,er zit er steekt een stokje zo uit en bovenop staat een kegel,00:00:33.839,33839,00:00:37.271,37271,er zit er steekt een stokje zo uit en bovenop staat een kegel
+141142,1.1_ref,1,1,1,ref,9,B,B,aan de zijkant staat een cirkel,00:00:37.972,37972,00:00:39.647,39647,aan de zijkant staat een cirkel
+141142,1.1_ref,1,1,1,ref,9,B,A,een kegel,00:00:40.994,40994,00:00:42.164,42164,een kegel
+141142,1.1_ref,1,1,1,ref,9,B,A,uh even kijken aan de zijkant een cirkel,00:00:42.944,42944,00:00:47.379,47379,uh even kijken aan de zijkant een cirkel
+141142,1.1_ref,1,1,1,ref,9,B,A,um *smack one's lips* *breath* staat er nog meer op dan alleen die kegel?,00:00:48.866,48866,00:00:55.094,55094,um staat er nog meer op dan alleen die kegel
+141142,1.1_ref,1,1,1,ref,9,B,B,um ik geloof alleen maar de kegel uh,00:00:55.327,55327,00:00:59.169,59169,um ik geloof alleen maar de kegel uh
+141142,1.1_ref,1,1,1,ref,9,B,B,en er hangt een cirkel half naast,00:01:00.254,60254,00:01:02.367,62367,en er hangt een cirkel half naast
+141142,1.1_ref,1,1,1,ref,9,B,B,en er steekt nog een stokje uit,00:01:04.490,64490,00:01:06.195,66195,en er steekt nog een stokje uit
+141142,1.1_ref,1,1,1,ref,9,B,A,oké want uh ja ik zie er eentje die daar wel op lijkt,00:01:09.388,69388,00:01:14.623,74623,oké want uh ja ik zie er eentje die daar wel op lijkt
+141142,1.1_ref,1,1,1,ref,9,B,B,welke?,00:01:15.728,75728,00:01:16.685,76685,welke
+141142,1.1_ref,1,1,1,ref,9,B,A,ja nou inderdaad een een een bol die aan de zijkant zit,00:01:17.540,77540,00:01:21.522,81522,ja nou inderdaad een een een bol die aan de zijkant zit
+141142,1.1_ref,1,1,1,ref,9,B,A,aan de rechterkant van het plaatje,00:01:21.602,81602,00:01:23.663,83663,aan de rechterkant van het plaatje
+141142,1.1_ref,1,1,1,ref,9,B,A,en dan aan de linkerkant steekt *breath* inderdaad uh iets uit,00:01:24.052,84052,00:01:28.925,88925,en dan aan de linkerkant steekt inderdaad uh iets uit
+141142,1.1_ref,1,1,1,ref,9,B,A,um en dan aan de bovenkant heb je een kegel maar ik zie ook nog een *breath* een rechthoekig ding wat naast die kegel staat wat omhoogsteekt,00:01:29.754,89754,00:01:38.523,98523,um en dan aan de bovenkant heb je een kegel maar ik zie ook nog een een rechthoekig ding wat naast die kegel staat wat omhoogsteekt
+141142,1.1_ref,1,1,1,ref,9,B,B,nee in dit plaatje zit geen rechthoekig ding,00:01:38.181,98181,00:01:40.117,100117,nee in dit plaatje zit geen rechthoekig ding
+141142,1.1_ref,1,1,1,ref,9,B,B,aan de onderkant zit nog wel je hebt het bekertje en dan zit daaronder nog een soort van uh rechthoekje,00:01:40.221,100221,00:01:45.063,105063,aan de onderkant zit nog wel je hebt het bekertje en dan zit daaronder nog een soort van uh rechthoekje
+141142,1.1_ref,1,1,1,ref,9,B,B,onder,00:01:45.450,105450,00:01:46.280,106280,onder
+141142,1.1_ref,1,1,1,ref,9,B,A,nou dat uh die zie ik niet,00:01:59.029,119029,00:02:01.271,121271,nou dat uh die zie ik niet
+141142,1.1_ref,1,1,1,ref,9,B,A,misschien ligt het aan mij maar *laugh*,00:02:03.555,123555,00:02:06.012,126012,misschien ligt het aan mij maar
+141142,1.1_ref,1,1,1,ref,9,B,B,dus kopje en dan heb je er een kegel die eruit steekt een cirkeltje ertegenaan geplakt,00:02:04.172,124172,00:02:10.940,130940,dus kopje en dan heb je er een kegel die eruit steekt een cirkeltje ertegenaan geplakt
+141142,1.1_ref,1,1,1,ref,9,B,B,steekt nog een stokje uit en dan nog een uh *breath* een uh ja een r] uh,00:02:11.356,131356,00:02:16.848,136848,steekt nog een stokje uit en dan nog een uh een uh ja een uh
+141142,1.1_ref,1,1,1,ref,9,B,A,oh oh zo oh dat die zit die cirkel uh achter het kopje,00:02:16.033,136033,00:02:20.716,140716,oh oh zo oh dat die zit die cirkel uh achter het kopje
+141142,1.1_ref,1,1,1,ref,9,B,B,cirkel zit achter het kopje,00:02:21.914,141914,00:02:23.684,143684,cirkel zit achter het kopje
+141142,1.1_ref,1,1,1,ref,9,B,A,dan is het uh nummer #dertien#,00:02:24.455,144455,00:02:26.716,146716,dan is het uh nummer
+141142,1.1_ref,1,1,1,ref,9,B,A,ja dus nummer #dertien#,00:02:29.537,149537,00:02:30.982,150982,ja dus nummer
+141142,1.1_ref,1,1,1,ref,9,B,B,#G#?,00:02:29.694,149694,00:02:30.871,150871,
+141142,1.1_loc,1,1,2,loc,9,B,A,oké waar zit die?,00:02:34.807,154807,00:02:35.950,155950,oké waar zit die
+141142,1.1_loc,1,1,2,loc,9,B,B,bij mij zit die mi] in het midden en onder,00:02:36.123,156123,00:02:39.499,159499,bij mij zit die in het midden en onder
+141142,1.1_loc,1,1,2,loc,9,B,B,onder in het midden,00:02:39.551,159551,00:02:40.556,160556,onder in het midden
+141142,1.1_loc,1,1,2,loc,9,B,B,bij jou ook?,00:02:43.934,163934,00:02:44.758,164758,bij jou ook
+141142,1.1_loc,1,1,2,loc,9,B,A,ja hij zit niet helemaal uh zeg maar tegen de onderkant aan maar iets erboven,00:02:46.312,166312,00:02:52.351,172351,ja hij zit niet helemaal uh zeg maar tegen de onderkant aan maar iets erboven
+141142,1.1_loc,1,1,2,loc,9,B,A,oké dan zit die dus op dezelfde plek,00:02:53.883,173883,00:02:56.258,176258,oké dan zit die dus op dezelfde plek
+141142,1.2_ref,1,2,3,ref,6,A,A,oké nou ik zie rood vierkant om,00:02:59.559,179559,00:03:02.886,182886,oké nou ik zie rood vierkant om
+141142,1.2_ref,1,2,3,ref,6,A,A,uh nou ja het is dus weer een kopje met een uh bol die aan de voorkant aan de rechterkant zit,00:03:03.586,183586,00:03:10.014,190014,uh nou ja het is dus weer een kopje met een uh bol die aan de voorkant aan de rechterkant zit
+141142,1.2_ref,1,2,3,ref,6,A,A,en uh door die bol heen zit een uh een uh rechthoekig stokje met een met daar ook een uh *breath*,00:03:10.915,190915,00:03:19.975,199975,en uh door die bol heen zit een uh een uh rechthoekig stokje met een met daar ook een uh
+141142,1.2_ref,1,2,3,ref,6,A,A,een cirkel aan aan de rechterkant,00:03:19.975,199975,00:03:22.117,202117,een cirkel aan aan de rechterkant
+141142,1.2_ref,1,2,3,ref,6,A,B,is het #F#?,00:03:22.024,202024,00:03:23.044,203044,is het
+141142,1.2_ref,1,2,3,ref,6,A,B,want ik denk dat ik hem uh nu zie,00:03:24.574,204574,00:03:26.601,206601,want ik denk dat ik hem uh nu zie
+141142,1.2_ref,1,2,3,ref,6,A,A,en en er zit uh aan de bovenkant een soort van ja een plukje,00:03:26.542,206542,00:03:31.156,211156,en en er zit uh aan de bovenkant een soort van ja een plukje
+141142,1.2_ref,1,2,3,ref,6,A,A,naar de li] die naar de linkerkant gaat,00:03:31.272,211272,00:03:33.479,213479,naar de die naar de linkerkant gaat
+141142,1.2_ref,1,2,3,ref,6,A,B,ik zie hem,00:03:33.802,213802,00:03:34.623,214623,ik zie hem
+141142,1.2_ref,1,2,3,ref,6,A,B,het is #F#,00:03:34.945,214945,00:03:36.062,216062,het is
+141142,1.2_loc,1,2,4,loc,6,A,A,um ja nou en bij mij zit die um qua hoogte uh ongeveer in het midden,00:03:39.412,219412,00:03:46.842,226842,um ja nou en bij mij zit die um qua hoogte uh ongeveer in het midden
+141142,1.2_loc,1,2,4,loc,6,A,A,en um *smack one's lips* hij zit naar de aan de rechterkant van het scherm,00:03:47.336,227336,00:03:52.381,232381,en um hij zit naar de aan de rechterkant van het scherm
+141142,1.2_loc,1,2,4,loc,6,A,B,ja bij mij ook,00:03:52.379,232379,00:03:53.655,233655,ja bij mij ook
+141142,1.2_loc,1,2,4,loc,6,A,A,um maar nee niet helemaal aan de tegen de rechterkant aan,00:03:53.303,233303,00:03:58.329,238329,um maar nee niet helemaal aan de tegen de rechterkant aan
+141142,1.2_loc,1,2,4,loc,6,A,A,maar ongeveer tussen in het midden van het midden en de f] verre rechterkant zeg maar,00:03:58.419,238419,00:04:04.642,244642,maar ongeveer tussen in het midden van het midden en de verre rechterkant zeg maar
+141142,1.2_loc,1,2,4,loc,6,A,B,oké bij mij zi] zit die *breath* is het het meest rechtse plaatje,00:04:04.146,244146,00:04:08.309,248309,oké bij mij zit die is het het meest rechtse plaatje
+141142,1.2_loc,1,2,4,loc,6,A,B,bij jou niet?,00:04:08.524,248524,00:04:09.334,249334,bij jou niet
+141142,1.2_loc,1,2,4,loc,6,A,A,bij mij is het niet het meest rechtse plaatje,00:04:09.261,249261,00:04:11.781,251781,bij mij is het niet het meest rechtse plaatje
+141142,1.3_ref,1,3,5,ref,15,B,B,dit is een kopje weer,00:04:14.394,254394,00:04:15.891,255891,dit is een kopje weer
+141142,1.3_ref,1,3,5,ref,15,B,B,en er zit een f] f] een vierkantje omheen heb je het kopje en dan *breath* zit het vierkantje eromheen er staan twee kleine cilindertjes op,00:04:15.982,255982,00:04:25.119,265119,en er zit een een vierkantje omheen heb je het kopje en dan zit het vierkantje eromheen er staan twee kleine cilindertjes op
+141142,1.3_ref,1,3,5,ref,15,B,B,een soort van L-vormig uitsteeksel,00:04:25.716,265716,00:04:28.168,268168,een soort van lvormig uitsteeksel
+141142,1.3_ref,1,3,5,ref,15,B,B,en een uh ja no] nog een uh cilindervormig uitsteeksel,00:04:28.960,268960,00:04:33.572,273572,en een uh ja nog een uh cilindervormig uitsteeksel
+141142,1.3_ref,1,3,5,ref,15,B,A,ja oké dan uh is dat uh nummer #zes# voor mij,00:04:33.279,273279,00:04:37.259,277259,ja oké dan uh is dat uh nummer voor mij
+141142,1.3_loc,1,3,6,loc,15,B,B,nou ja en hij staat ja *breath* als je het midden hebt staat die rech] het meest staa] staat die rechts van het midden maar nog steeds heel dicht bij het midden,00:04:39.520,279520,00:04:48.424,288424,nou ja en hij staat ja als je het midden hebt staat die het meest staat die rechts van het midden maar nog steeds heel dicht bij het midden
+141142,1.3_loc,1,3,6,loc,15,B,B,bovenin,00:04:48.843,288843,00:04:49.730,289730,bovenin
+141142,1.3_loc,1,3,6,loc,15,B,A,bovenin,00:04:50.169,290169,00:04:50.928,290928,bovenin
+141142,1.3_loc,1,3,6,loc,15,B,B,bij jou ook?,00:04:51.296,291296,00:04:52.185,292185,bij jou ook
+141142,1.3_loc,1,3,6,loc,15,B,A,ja bij mij ook,00:04:51.741,291741,00:04:53.003,293003,ja bij mij ook
+141142,1.4_ref,1,4,7,ref,14,A,A,um *smack one's lips* er staat nu een uh cir] of een uh rood vierkant om,00:04:57.957,297957,00:05:03.115,303115,um er staat nu een uh of een uh rood vierkant om
+141142,1.4_ref,1,4,7,ref,14,A,A,ja er is een een bol aan de bovenkant,00:05:03.257,303257,00:05:06.128,306128,ja er is een een bol aan de bovenkant
+141142,1.4_ref,1,4,7,ref,14,A,A,boven op het kopje,00:05:06.265,306265,00:05:07.594,307594,boven op het kopje
+141142,1.4_ref,1,4,7,ref,14,A,A,en er staat voor het kopje um ietsjes naar de rechterkant van uh van ons gezien,00:05:07.932,307932,00:05:14.150,314150,en er staat voor het kopje um ietsjes naar de rechterkant van uh van ons gezien
+141142,1.4_ref,1,4,7,ref,14,A,A,staat een uh ja een uh recht] uh rechthoekige *breath* uh ding zeg maar,00:05:14.447,314447,00:05:21.497,321497,staat een uh ja een uh uh rechthoekige uh ding zeg maar
+141142,1.4_ref,1,4,7,ref,14,A,A,en het is hij heeft een soort van soort van armen zeg maar aan de zijkant uh zitten,00:05:21.774,321774,00:05:27.576,327576,en het is hij heeft een soort van soort van armen zeg maar aan de zijkant uh zitten
+141142,1.4_ref,1,4,7,ref,14,A,B,is het #D#?,00:05:27.464,327464,00:05:28.412,328412,is het
+141142,1.4_ref,1,4,7,ref,14,A,A,zou kunnen,00:05:29.912,329912,00:05:30.870,330870,zou kunnen
+141142,1.4_ref,1,4,7,ref,14,A,B,ja bij mij heet die #D# dus uh,00:05:31.018,331018,00:05:32.988,332988,ja bij mij heet die dus uh
+141142,1.4_loc,1,4,8,loc,14,A,A,um *smack one's lips* ja en qua locatie staat die ietsjes links van het midden,00:05:35.037,335037,00:05:41.372,341372,um ja en qua locatie staat die ietsjes links van het midden
+141142,1.4_loc,1,4,8,loc,14,A,A,en uh helemaal onderaan het uh aan het scherm,00:05:41.900,341900,00:05:45.619,345619,en uh helemaal onderaan het uh aan het scherm
+141142,1.4_loc,1,4,8,loc,14,A,B,ja bij mij ook,00:05:45.248,345248,00:05:46.437,346437,ja bij mij ook
+141142,1.5_ref,1,5,9,ref,13,B,B,nou ja het is een kopje en hij staat op een uh vierkantje,00:05:49.000,349000,00:05:53.346,353346,nou ja het is een kopje en hij staat op een uh vierkantje
+141142,1.5_ref,1,5,9,ref,13,B,B,er zitten allemaal ruitjes aan de zijkanten,00:05:54.107,354107,00:05:56.613,356613,er zitten allemaal ruitjes aan de zijkanten
+141142,1.5_ref,1,5,9,ref,13,B,B,heb je hem?,00:05:58.232,358232,00:05:58.933,358933,heb je hem
+141142,1.5_ref,1,5,9,ref,13,B,A,ja ja ik heb hem wel ja die is heel duidelijk,00:05:58.375,358375,00:06:00.857,360857,ja ja ik heb hem wel ja die is heel duidelijk
+141142,1.5_ref,1,5,9,ref,13,B,A,dat is nummer #vijf# voor mij,00:06:00.907,360907,00:06:02.553,362553,dat is nummer voor mij
+141142,1.5_ref,1,5,9,ref,13,B,A,nummer #vijf#,00:06:02.686,362686,00:06:03.563,363563,nummer
+141142,1.5_loc,1,5,10,loc,13,B,B,oh en hij staat bij mij aan de linkerkant,00:06:05.361,365361,00:06:09.023,369023,oh en hij staat bij mij aan de linkerkant
+141142,1.5_loc,1,5,10,loc,13,B,B,uh niet helemaal links,00:06:09.801,369801,00:06:11.692,371692,uh niet helemaal links
+141142,1.5_loc,1,5,10,loc,13,B,B,als je een beetje het midden hebt staat die een beetje in het midden van de linkerkant,00:06:11.795,371795,00:06:16.086,376086,als je een beetje het midden hebt staat die een beetje in het midden van de linkerkant
+141142,1.5_loc,1,5,10,loc,13,B,B,bij jou ook?,00:06:16.588,376588,00:06:17.467,377467,bij jou ook
+141142,1.5_loc,1,5,10,loc,13,B,B,en een beetje en net boven de onderste,00:06:18.866,378866,00:06:21.583,381583,en een beetje en net boven de onderste
+141142,1.5_loc,1,5,10,loc,13,B,A,uh net boven de onderste oh bij mij staat die echt in het midden van het scherm qua hoogte,00:06:22.620,382620,00:06:30.266,390266,uh net boven de onderste oh bij mij staat die echt in het midden van het scherm qua hoogte
+141142,1.5_loc,1,5,10,loc,13,B,B,staat er nog eentje onder of zijn het er meer die eronder staan?,00:06:33.058,393058,00:06:36.120,396120,staat er nog eentje onder of zijn het er meer die eronder staan
+141142,1.5_loc,1,5,10,loc,13,B,A,er staan er bij mij meer onder,00:06:35.409,395409,00:06:37.447,397447,er staan er bij mij meer onder
+141142,1.5_loc,1,5,10,loc,13,B,B,oké nee dan dan klopt die niet,00:06:37.274,397274,00:06:39.061,399061,oké nee dan dan klopt die niet
+141142,1.5_loc,1,5,10,loc,13,B,A,dus dan is het een andere locatie,00:06:39.910,399910,00:06:42.103,402103,dus dan is het een andere locatie
+141142,1.6_ref,1,6,11,ref,16,A,A,ja uh twee kegels die er redelijk hetzelfde uitzien eentje aan de bovenkant erop en eentje aan de linkerkant,00:06:48.145,408145,00:06:56.237,416237,ja uh twee kegels die er redelijk hetzelfde uitzien eentje aan de bovenkant erop en eentje aan de linkerkant
+141142,1.6_ref,1,6,11,ref,16,A,A,um en er is ook een ja een soort van kubus die zeg maar um,00:06:57.176,417176,00:07:04.038,424038,um en er is ook een ja een soort van kubus die zeg maar um
+141142,1.6_ref,1,6,11,ref,16,A,A,die uh ja je hebt een grotere kubus en dan een iets kleinere kubus die eraan zit en nog iets kleiner dat zit aan de rechterkant eraan,00:07:04.038,424038,00:07:12.682,432682,die uh ja je hebt een grotere kubus en dan een iets kleinere kubus die eraan zit en nog iets kleiner dat zit aan de rechterkant eraan
+141142,1.6_ref,1,6,11,ref,16,A,A,um en aan de linkerkant uh zie je boven die boven die kegel zie je ook nog een klein uitstulpinkje,00:07:13.761,433761,00:07:23.698,443698,um en aan de linkerkant uh zie je boven die boven die kegel zie je ook nog een klein uitstulpinkje
+141142,1.6_ref,1,6,11,ref,16,A,A,wat niet per se een duidelijke vorm heeft maar,00:07:24.032,444032,00:07:27.747,447747,wat niet per se een duidelijke vorm heeft maar
+141142,1.6_ref,1,6,11,ref,16,A,B,zit er ook een ruitvorm in of um?,00:07:27.836,447836,00:07:30.651,450651,zit er ook een ruitvorm in of um
+141142,1.6_ref,1,6,11,ref,16,A,A,er zit niet er zit geen ruitvorm in,00:07:31.259,451259,00:07:35.543,455543,er zit niet er zit geen ruitvorm in
+141142,1.6_ref,1,6,11,ref,16,A,B,ik kan hem nu even niet zo snel vinden,00:07:35.963,455963,00:07:38.194,458194,ik kan hem nu even niet zo snel vinden
+141142,1.6_ref,1,6,11,ref,16,A,B,maar het zijn kegels die dezelfde hoogte hebben zelfde vorm,00:07:38.317,458317,00:07:41.754,461754,maar het zijn kegels die dezelfde hoogte hebben zelfde vorm
+141142,1.6_ref,1,6,11,ref,16,A,A,uh ja in ieder geval zelfde vorm zelfde hoogte kan je niet echt zien want de ene staat *breath* zeg maar rechtop,00:07:42.302,462302,00:07:49.537,469537,uh ja in ieder geval zelfde vorm zelfde hoogte kan je niet echt zien want de ene staat zeg maar rechtop
+141142,1.6_ref,1,6,11,ref,16,A,A,aan de bovenkant en de ander steekt aan de linkerkant eruit naar links toe,00:07:49.537,469537,00:07:53.916,473916,aan de bovenkant en de ander steekt aan de linkerkant eruit naar links toe
+141142,1.6_ref,1,6,11,ref,16,A,B,*searching sound*,00:07:55.129,475129,00:07:56.422,476422,
+141142,1.6_ref,1,6,11,ref,16,A,B,lijkt het een bee] lijkt de vorm een beetje op een glaasje?,00:07:57.805,477805,00:08:00.226,480226,lijkt het een lijkt de vorm een beetje op een glaasje
+141142,1.6_ref,1,6,11,ref,16,A,A,um *smack one's lips* *breath* nee dat zou ik niet zeggen,00:08:01.262,481262,00:08:07.568,487568,um nee dat zou ik niet zeggen
+141142,1.6_ref,1,6,11,ref,16,A,B,ook niet,00:08:06.174,486174,00:08:07.148,487148,ook niet
+141142,1.6_ref,1,6,11,ref,16,A,A,ik zou eerder zeggen het lijkt heel erg a] als je zeg maar een het roer hebt van een groot schip weet je wel? een piratenschip of zo,00:08:07.617,487617,00:08:14.645,494645,ik zou eerder zeggen het lijkt heel erg als je zeg maar een het roer hebt van een groot schip weet je wel een piratenschip of zo
+141142,1.6_ref,1,6,11,ref,16,A,A,dan heb je altijd van die uitsteeksels aan de zijkanten,00:08:14.855,494855,00:08:17.619,497619,dan heb je altijd van die uitsteeksels aan de zijkanten
+141142,1.6_ref,1,6,11,ref,16,A,A,daar lijkt het op,00:08:17.677,497677,00:08:18.607,498607,daar lijkt het op
+141142,1.6_ref,1,6,11,ref,16,A,B,is het #K#?,00:08:18.135,498135,00:08:19.261,499261,is het
+141142,1.6_ref,1,6,11,ref,16,A,B,ja het is geloof ik #K# ja,00:08:19.562,499562,00:08:21.178,501178,ja het is geloof ik ja
+141142,1.6_ref,1,6,11,ref,16,A,A,en die heeft ook aan de rechterkant een rare,00:08:21.673,501673,00:08:24.308,504308,en die heeft ook aan de rechterkant een rare
+141142,1.6_ref,1,6,11,ref,16,A,A,ja oké dan is dat de goede,00:08:24.319,504319,00:08:26.170,506170,ja oké dan is dat de goede
+141142,1.6_ref,1,6,11,ref,16,A,B,ik zie hem,00:08:24.512,504512,00:08:25.274,505274,ik zie hem
+141142,1.6_ref,1,6,11,ref,16,A,A,ja dus dan moet jij inderdaad uh drukken als je,00:08:27.607,507607,00:08:30.303,510303,ja dus dan moet jij inderdaad uh drukken als je
+141142,1.6_loc,1,6,12,loc,16,A,A,en uh qua locatie staat die uh in het midden van het scherm qua hoogte,00:08:31.844,511844,00:08:37.383,517383,en uh qua locatie staat die uh in het midden van het scherm qua hoogte
+141142,1.6_loc,1,6,12,loc,16,A,A,en um ja wel aan de rechterkant,00:08:37.996,517996,00:08:42.300,522300,en um ja wel aan de rechterkant
+141142,1.6_loc,1,6,12,loc,16,A,B,bij mij staat die juist links dus die klopt niet,00:08:43.783,523783,00:08:45.870,525870,bij mij staat die juist links dus die klopt niet
+141142,1.7_ref,1,7,13,ref,11,B,B,nou dit is weer zo'n kopje met een soort van bolletje eraan in het midden van het kopje,00:08:47.405,527405,00:08:52.958,532958,nou dit is weer zon kopje met een soort van bolletje eraan in het midden van het kopje
+141142,1.7_ref,1,7,13,ref,11,B,B,staan twee kegeltjes op die beide een andere vorm hebben,00:08:53.389,533389,00:08:57.094,537094,staan twee kegeltjes op die beide een andere vorm hebben
+141142,1.7_ref,1,7,13,ref,11,B,B,en een uitstulpsel uitsteeksel aan de linkerkant van het uh kopje,00:08:57.674,537674,00:09:01.834,541834,en een uitstulpsel uitsteeksel aan de linkerkant van het uh kopje
+141142,1.7_ref,1,7,13,ref,11,B,A,um ja dan uh dan heb ik hem dat is uh #veertien# voor mij dan,00:09:02.265,542265,00:09:08.048,548048,um ja dan uh dan heb ik hem dat is uh voor mij dan
+141142,1.7_loc,1,7,14,loc,11,B,B,nou ja en hij staat bij mij in het *breath* r] r] rechts van het midden,00:09:11.413,551413,00:09:16.409,556409,nou ja en hij staat bij mij in het rechts van het midden
+141142,1.7_loc,1,7,14,loc,11,B,B,en een ja *breath* ook een beetje onder uh ja onder het midden als het gaat om uh ja,00:09:17.609,557609,00:09:25.030,565030,en een ja ook een beetje onder uh ja onder het midden als het gaat om uh ja
+141142,1.7_loc,1,7,14,loc,11,B,B,onder het midden rechtsonder in het midden,00:09:26.316,566316,00:09:28.431,568431,onder het midden rechtsonder in het midden
+141142,1.7_loc,1,7,14,loc,11,B,A,ja oké dat is dezelfde locatie voor mij *click of the computer*,00:09:28.923,568923,00:09:31.795,571795,ja oké dat is dezelfde locatie voor mij
+141142,1.8_ref,1,8,15,ref,8,A,A,um nou deze heeft *breath* een hele aparte vorm aan de bovenkant zitten,00:09:33.890,573890,00:09:41.448,581448,um nou deze heeft een hele aparte vorm aan de bovenkant zitten
+141142,1.8_ref,1,8,15,ref,8,A,A,het is een soort van um *breath* *smack one's lips* ja wacht aan de onderkant zit in ieder geval een een uh soort een gebogen,00:09:41.780,581780,00:09:50.740,590740,het is een soort van um ja wacht aan de onderkant zit in ieder geval een een uh soort een gebogen
+141142,1.8_ref,1,8,15,ref,8,A,A,een gebogen vorm,00:09:50.740,590740,00:09:52.493,592493,een gebogen vorm
+141142,1.8_ref,1,8,15,ref,8,A,B,is het?,00:09:52.375,592375,00:09:53.271,593271,is het
+141142,1.8_ref,1,8,15,ref,8,A,A,die zeg maar naar naar ons toe buigt,00:09:52.649,592649,00:09:56.051,596051,die zeg maar naar naar ons toe buigt
+141142,1.8_ref,1,8,15,ref,8,A,A,aan de linkerkant uh um of er zit aan de voorkant zit een soort van *breath* uh ja een cilinder die uitsteekt of een soort van neus of zo,00:09:56.467,596467,00:10:05.724,605724,aan de linkerkant uh um of er zit aan de voorkant zit een soort van uh ja een cilinder die uitsteekt of een soort van neus of zo
+141142,1.8_ref,1,8,15,ref,8,A,A,en aan de linkerkant ook een gebogen arm,00:10:05.847,605847,00:10:08.267,608267,en aan de linkerkant ook een gebogen arm
+141142,1.8_ref,1,8,15,ref,8,A,A,en ja ik zou het bijna omschrijven als een strikje of zo wat achterop boven op het hoofd zit,00:10:08.512,608512,00:10:14.719,614719,en ja ik zou het bijna omschrijven als een strikje of zo wat achterop boven op het hoofd zit
+141142,1.8_ref,1,8,15,ref,8,A,A,m] m],00:10:17.469,617469,00:10:18.796,618796,
+141142,1.8_ref,1,8,15,ref,8,A,B,oh ja dat is m] die met de ruit,00:10:17.539,617539,00:10:19.023,619023,oh ja dat is die met de ruit
+141142,1.8_ref,1,8,15,ref,8,A,A,ja ja het is inderdaad een ruit uh twee ruiten eigenlijk die tegen mekaar aan zitten zo,00:10:19.762,619762,00:10:25.506,625506,ja ja het is inderdaad een ruit uh twee ruiten eigenlijk die tegen mekaar aan zitten zo
+141142,1.8_ref,1,8,15,ref,8,A,B,met met de ruitvorm,00:10:19.832,619832,00:10:21.131,621131,met met de ruitvorm
+141142,1.8_ref,1,8,15,ref,8,A,B,is het #M#?,00:10:24.256,624256,00:10:25.121,625121,is het
+141142,1.8_loc,1,8,16,loc,8,A,A,uh ja en qua locatie zit die um uh aan de linkerkant,00:10:29.050,629050,00:10:34.968,634968,uh ja en qua locatie zit die um uh aan de linkerkant
+141142,1.8_loc,1,8,16,loc,8,A,B,bij mij ook,00:10:35.216,635216,00:10:36.047,636047,bij mij ook
+141142,1.8_loc,1,8,16,loc,8,A,A,uh ongeveer in het midden,00:10:35.247,635247,00:10:36.884,636884,uh ongeveer in het midden
+141142,1.8_loc,1,8,16,loc,8,A,A,en dan qua hoogte iets onder het midden,00:10:37.082,637082,00:10:40.064,640064,en dan qua hoogte iets onder het midden
+141142,1.8_loc,1,8,16,loc,8,A,B,iets onder het midden bij mij dan net niet,00:10:39.990,639990,00:10:42.284,642284,iets onder het midden bij mij dan net niet
+141142,1.9_ref,1,9,17,ref,3,B,B,nou ja het is een beetje een uh een vorm van een glaasje en dan zitten er twee blokjes op,00:10:44.421,644421,00:10:48.993,648993,nou ja het is een beetje een uh een vorm van een glaasje en dan zitten er twee blokjes op
+141142,1.9_ref,1,9,17,ref,3,B,B,en een soort van L-vormig uitsteeksel,00:10:49.148,649148,00:10:51.557,651557,en een soort van lvormig uitsteeksel
+141142,1.9_ref,1,9,17,ref,3,B,A,uh twee blokjes erop,00:10:53.100,653100,00:10:55.403,655403,uh twee blokjes erop
+141142,1.9_ref,1,9,17,ref,3,B,B,een g] een glas met een voetje,00:10:54.308,654308,00:10:55.836,655836,een een glas met een voetje
+141142,1.9_ref,1,9,17,ref,3,B,B,met twee blokjes erop,00:10:55.996,655996,00:10:57.302,657302,met twee blokjes erop
+141142,1.9_ref,1,9,17,ref,3,B,A,um ja ik zie er eentje met twee blokjes erop hee] heeft zeg maar de onderkant een soort van draai erin zitten?,00:10:58.264,658264,00:11:07.990,667990,um ja ik zie er eentje met twee blokjes erop heeft zeg maar de onderkant een soort van draai erin zitten
+141142,1.9_ref,1,9,17,ref,3,B,A,en dan inderdaad een een driehoek die er onderin zit,00:11:09.013,669013,00:11:11.608,671608,en dan inderdaad een een driehoek die er onderin zit
+141142,1.9_ref,1,9,17,ref,3,B,A,oké dat is #vier# voor mij dan,00:11:11.616,671616,00:11:13.835,673835,oké dat is voor mij dan
+141142,1.9_ref,1,9,17,ref,3,B,B,#C#,00:11:14.080,674080,00:11:14.760,674760,
+141142,1.9_loc,1,9,18,loc,3,B,B,uh hij staat bij mij in de meest uh in de meest rechtsbovenhoek,00:11:15.649,675649,00:11:20.150,680150,uh hij staat bij mij in de meest uh in de meest rechtsbovenhoek
+141142,1.9_loc,1,9,18,loc,3,B,B,bij jou ook?,00:11:20.943,680943,00:11:21.840,681840,bij jou ook
+141142,1.9_loc,1,9,18,loc,3,B,A,um nou bij mij staat die niet helemaal rechtsboven in de hoek want daar staat iets anders bij mij zit die meer naar het midden toe,00:11:22.000,682000,00:11:29.591,689591,um nou bij mij staat die niet helemaal rechtsboven in de hoek want daar staat iets anders bij mij zit die meer naar het midden toe
+141142,1.9_loc,1,9,18,loc,3,B,B,nee dan uh is die hier niet gelijk,00:11:29.205,689205,00:11:31.311,691311,nee dan uh is die hier niet gelijk
+141142,1.9_loc,1,9,18,loc,3,B,A,dus dat klopt niet helemaal *click of the computer*,00:11:29.959,689959,00:11:31.559,691559,dus dat klopt niet helemaal
+141142,1.10_ref,1,10,19,ref,10,A,A,oké um deze heeft um uh ja zeg maar aan de,00:11:33.049,693049,00:11:41.424,701424,oké um deze heeft um uh ja zeg maar aan de
+141142,1.10_ref,1,10,19,ref,10,A,A,rechter- en linkerkant onderaan het kopje steken zeg maar *breath* um twee uh,00:11:41.424,701424,00:11:48.755,708755,rechter en linkerkant onderaan het kopje steken zeg maar um twee uh
+141142,1.10_ref,1,10,19,ref,10,A,A,dikke cilinders uit met aan de uh aan de aan de uiteindes van die cilinders *breath* uh een soort van bollen eraan,00:11:48.755,708755,00:11:57.226,717226,dikke cilinders uit met aan de uh aan de aan de uiteindes van die cilinders uh een soort van bollen eraan
+141142,1.10_ref,1,10,19,ref,10,A,A,uh en aan de achterkant uh *breath* ja ik kan het niet heel goed zien maar ja aan de achterkant zit een beetje aan de linkerkant,00:11:57.875,717875,00:12:07.142,727142,uh en aan de achterkant uh ja ik kan het niet heel goed zien maar ja aan de achterkant zit een beetje aan de linkerkant
+141142,1.10_ref,1,10,19,ref,10,A,A,daarachter een soort van vierkant met nog iets anders,00:12:07.142,727142,00:12:11.323,731323,daarachter een soort van vierkant met nog iets anders
+141142,1.10_ref,1,10,19,ref,10,A,B,zit er ook een s] zit er ook een kegelvorm op de het uh kopje,00:12:12.320,732320,00:12:16.844,736844,zit er ook een zit er ook een kegelvorm op de het uh kopje
+141142,1.10_ref,1,10,19,ref,10,A,A,ja dat vind ik lastig om te omschrijven maar,00:12:12.410,732410,00:12:14.765,734765,ja dat vind ik lastig om te omschrijven maar
+141142,1.10_ref,1,10,19,ref,10,A,A,er zit geen kegelvorm op het kopje,00:12:16.394,736394,00:12:18.916,738916,er zit geen kegelvorm op het kopje
+141142,1.10_ref,1,10,19,ref,10,A,B,uh dus er zit niks op het kopje zelf,00:12:18.965,738965,00:12:21.275,741275,uh dus er zit niks op het kopje zelf
+141142,1.10_ref,1,10,19,ref,10,A,A,nee het lijkt in ieder geval alsof *stutter* het er het erachter zit echt uh dat vierkant,00:12:22.178,742178,00:12:28.114,748114,nee het lijkt in ieder geval alsof het er het erachter zit echt uh dat vierkant
+141142,1.10_ref,1,10,19,ref,10,A,B,het vierkant *searching sound*,00:12:28.865,748865,00:12:31.402,751402,het vierkant
+141142,1.10_ref,1,10,19,ref,10,A,A,ja of een ja het is meer het is niet echt een vierkant want het hoe heet dat nou ook weer?,00:12:30.662,750662,00:12:36.696,756696,ja of een ja het is meer het is niet echt een vierkant want het hoe heet dat nou ook weer
+141142,1.10_ref,1,10,19,ref,10,A,A,want hij staat zeg maar schuin een soort van,00:12:36.842,756842,00:12:39.309,759309,want hij staat zeg maar schuin een soort van
+141142,1.10_ref,1,10,19,ref,10,A,B,uh is het meer een soort van pylonvormig ding uh dat er zo uit steekt?,00:12:39.290,759290,00:12:43.403,763403,uh is het meer een soort van pylonvormig ding uh dat er zo uit steekt
+141142,1.10_ref,1,10,19,ref,10,A,A,um *breath* *smack one's lips* nee nee dat ook niet,00:12:43.636,763636,00:12:46.962,766962,um nee nee dat ook niet
+141142,1.10_ref,1,10,19,ref,10,A,B,welke hebben we dan? *breath* *stutter* staat er een soort van lampenkap op um?,00:12:47.503,767503,00:12:51.310,771310,welke hebben we dan staat er een soort van lampenkap op um
+141142,1.10_ref,1,10,19,ref,10,A,B,op het kopje,00:12:53.426,773426,00:12:54.420,774420,op het kopje
+141142,1.10_ref,1,10,19,ref,10,A,A,nee en en maar het is dus uh nee die uh die uitsteeksels uh ,00:12:54.535,774535,00:13:00.495,780495,nee en en maar het is dus uh nee die uh die uitsteeksels uh
+141142,1.10_ref,1,10,19,ref,10,A,A,die uitsteeksels aan beide kanten die zijn denk ik het uh waar je het het duidelijkste aan kan herkennen,00:13:00.495,780495,00:13:06.264,786264,die uitsteeksels aan beide kanten die zijn denk ik het uh waar je het het duidelijkste aan kan herkennen
+141142,1.10_ref,1,10,19,ref,10,A,A,omdat dat volgens mij de enige is die zeg maar aan de linkerkant is dat uitsteeksel korter dan aan de rechterkant,00:13:06.398,786398,00:13:14.652,794652,omdat dat volgens mij de enige is die zeg maar aan de linkerkant is dat uitsteeksel korter dan aan de rechterkant
+141142,1.10_ref,1,10,19,ref,10,A,B,is het een soort van plank met uh twee van die um of een of een bankje een beetje die vorm?,00:13:14.834,794834,00:13:19.646,799646,is het een soort van plank met uh twee van die um of een of een bankje een beetje die vorm
+141142,1.10_ref,1,10,19,ref,10,A,B,en een soort van omgekeerde lampenkap erop,00:13:20.445,800445,00:13:22.493,802493,en een soort van omgekeerde lampenkap erop
+141142,1.10_ref,1,10,19,ref,10,A,B,en dan het kopje eraan,00:13:24.294,804294,00:13:25.524,805524,en dan het kopje eraan
+141142,1.10_ref,1,10,19,ref,10,A,B,is dat hem?,00:13:25.957,805957,00:13:26.800,806800,is dat hem
+141142,1.10_ref,1,10,19,ref,10,A,A,oh ik zie ik zie denk ik welke je bedoelde dat is hem niet,00:13:32.019,812019,00:13:35.337,815337,oh ik zie ik zie denk ik welke je bedoelde dat is hem niet
+141142,1.10_ref,1,10,19,ref,10,A,A,um *smack one's lips* *breath* ja het is lastig om *breath* um,00:13:35.402,815402,00:13:40.728,820728,um ja het is lastig om um
+141142,1.10_ref,1,10,19,ref,10,A,B,en voor de rest geen uh hij het uh oppervlakte van het kopje is leeg dus,00:13:41.704,821704,00:13:45.872,825872,en voor de rest geen uh hij het uh oppervlakte van het kopje is leeg dus
+141142,1.10_ref,1,10,19,ref,10,A,A,uh er staat niks op ja klopt,00:13:46.649,826649,00:13:49.009,829009,uh er staat niks op ja klopt
+141142,1.10_ref,1,10,19,ref,10,A,B,niks op niks op,00:13:47.783,827783,00:13:48.793,828793,niks op niks op
+141142,1.10_ref,1,10,19,ref,10,A,B,alleen maar uitsteeksels,00:13:48.845,828845,00:13:50.141,830141,alleen maar uitsteeksels
+141142,1.10_ref,1,10,19,ref,10,A,A,en ja en die en die uitsteeksels aan de zijkant die zitten een beetje beetje aan de onderkant zeg maar,00:13:49.421,829421,00:13:56.443,836443,en ja en die en die uitsteeksels aan de zijkant die zitten een beetje beetje aan de onderkant zeg maar
+141142,1.10_ref,1,10,19,ref,10,A,A,maar die lijken ook soort van niet uit het kopje te komen maar van achter het kopje daaruit te steken,00:13:57.188,837188,00:14:04.237,844237,maar die lijken ook soort van niet uit het kopje te komen maar van achter het kopje daaruit te steken
+141142,1.10_ref,1,10,19,ref,10,A,B,van achter het kopje,00:14:02.753,842753,00:14:04.056,844056,van achter het kopje
+141142,1.10_ref,1,10,19,ref,10,A,B,*searching sound*,00:14:05.640,845640,00:14:06.706,846706,
+141142,1.10_ref,1,10,19,ref,10,A,A,qua perspectief,00:14:06.287,846287,00:14:07.585,847585,qua perspectief
+141142,1.10_ref,1,10,19,ref,10,A,B,is het #K#?,00:14:06.749,846749,00:14:07.525,847525,is het
+141142,1.10_ref,1,10,19,ref,10,A,A,um kun je?,00:14:08.945,848945,00:14:10.970,850970,um kun je
+141142,1.10_ref,1,10,19,ref,10,A,B,is het een soort van springplankachtig?,00:14:09.676,849676,00:14:11.823,851823,is het een soort van springplankachtig
+141142,1.10_ref,1,10,19,ref,10,A,A,um en die die springplank waar? die zit dan,00:14:12.886,852886,00:14:18.322,858322,um en die die springplank waar die zit dan
+141142,1.10_ref,1,10,19,ref,10,A,B,lijkt wel,00:14:14.366,854366,00:14:15.301,855301,lijkt wel
+141142,1.10_ref,1,10,19,ref,10,A,B,die zit achter het kopje,00:14:17.477,857477,00:14:19.030,859030,die zit achter het kopje
+141142,1.10_ref,1,10,19,ref,10,A,A,ja die zit achter het kopje,00:14:18.630,858630,00:14:20.398,860398,ja die zit achter het kopje
+141142,1.10_ref,1,10,19,ref,10,A,A,en dan heb je inderdaad die twee uitsteeksels met bollen aan de het uiteinde,00:14:20.534,860534,00:14:23.954,863954,en dan heb je inderdaad die twee uitsteeksels met bollen aan de het uiteinde
+141142,1.10_ref,1,10,19,ref,10,A,B,ja ik zie hem,00:14:23.111,863111,00:14:24.034,864034,ja ik zie hem
+141142,1.10_ref,1,10,19,ref,10,A,B,ik zie hem,00:14:24.086,864086,00:14:24.782,864782,ik zie hem
+141142,1.10_ref,1,10,19,ref,10,A,A,dat is hem,00:14:24.553,864553,00:14:25.331,865331,dat is hem
+141142,1.10_loc,1,10,20,loc,10,A,A,um *smack one's lips* *breath* en uh ja qua locatie zit die uh links uh links uh ongeveer in het midden,00:14:27.320,867320,00:14:37.090,877090,um en uh ja qua locatie zit die uh links uh links uh ongeveer in het midden
+141142,1.10_loc,1,10,20,loc,10,A,A,um het of hoe zeg je dat? zeg maar *breath* als je de bovenkant van het scherm hebt dan in het midden,00:14:37.194,877194,00:14:43.278,883278,um het of hoe zeg je dat zeg maar als je de bovenkant van het scherm hebt dan in het midden
+141142,1.10_loc,1,10,20,loc,10,A,B,oké bij bij mij uh is die het meest uiterst uh linksboven dus dat is hem sowieso niet,00:14:43.411,883411,00:14:49.022,889022,oké bij bij mij uh is die het meest uiterst uh linksboven dus dat is hem sowieso niet
+141142,1.11_ref,1,11,21,ref,5,B,B,nou ja dit is een um een kopje er ligt een een balk op,00:14:49.999,889999,00:14:54.916,894916,nou ja dit is een um een kopje er ligt een een balk op
+141142,1.11_ref,1,11,21,ref,5,B,B,en er s] zitten twee lampenkapvormige uitsteeksels aan,00:14:55.571,895571,00:14:59.549,899549,en er zitten twee lampenkapvormige uitsteeksels aan
+141142,1.11_ref,1,11,21,ref,5,B,B,nog nog een um *breath* driehoekige tobleronereep die zich uh er die er ook uit steekt en daar zit nog een s] minicilindertje op,00:15:00.059,900059,00:15:09.185,909185,nog nog een um driehoekige tobleronereep die zich uh er die er ook uit steekt en daar zit nog een minicilindertje op
+141142,1.11_ref,1,11,21,ref,5,B,B,maar hij is het meest herkenbaar aan de aan de balk erop,00:15:09.602,909602,00:15:12.274,912274,maar hij is het meest herkenbaar aan de aan de balk erop
+141142,1.11_ref,1,11,21,ref,5,B,A,ja ik denk dat ik hem zie dus die balk en dan inderdaad aan de aan de zijkant aan de linkerkant heb je een soort van *breath* vorm die naarmate die naar beneden gaat,00:15:12.682,912682,00:15:22.028,922028,ja ik denk dat ik hem zie dus die balk en dan inderdaad aan de aan de zijkant aan de linkerkant heb je een soort van vorm die naarmate die naar beneden gaat
+141142,1.11_ref,1,11,21,ref,5,B,A,meer uitsteekt zeg maar,00:15:22.028,922028,00:15:23.533,923533,meer uitsteekt zeg maar
+141142,1.11_ref,1,11,21,ref,5,B,A,ja oké dat is #acht# voor mij,00:15:23.780,923780,00:15:25.765,925765,ja oké dat is voor mij
+141142,1.11_loc,1,11,22,loc,5,B,B,hij zit in het midden,00:15:27.977,927977,00:15:29.989,929989,hij zit in het midden
+141142,1.11_loc,1,11,22,loc,5,B,B,bij mij,00:15:30.118,930118,00:15:30.964,930964,bij mij
+141142,1.11_loc,1,11,22,loc,5,B,B,een beetje naar links,00:15:31.264,931264,00:15:33.311,933311,een beetje naar links
+141142,1.11_loc,1,11,22,loc,5,B,B,maar vooral in het midden,00:15:33.424,933424,00:15:35.587,935587,maar vooral in het midden
+141142,1.11_loc,1,11,22,loc,5,B,A,ja en naar links maar echt een heel klein beetje f],00:15:35.638,935638,00:15:38.439,938439,ja en naar links maar echt een heel klein beetje
+141142,1.11_loc,1,11,22,loc,5,B,A,ja dus dan is het dezelfde locatie ja,00:15:39.679,939679,00:15:42.307,942307,ja dus dan is het dezelfde locatie ja
+141142,1.11_loc,1,11,22,loc,5,B,B,en in het midden ja,00:15:40.051,940051,00:15:41.288,941288,en in het midden ja
+141142,1.12_ref,1,12,23,ref,4,A,A,oké um deze heeft aan de zijkant um twee uh rechthoekige uitstulpingen die iets van mekaar af staan,00:15:43.474,943474,00:15:53.342,953342,oké um deze heeft aan de zijkant um twee uh rechthoekige uitstulpingen die iets van mekaar af staan
+141142,1.12_ref,1,12,23,ref,4,A,A,aan de bovenkant inderdaad een soort van lampenkap,00:15:53.464,953464,00:15:56.243,956243,aan de bovenkant inderdaad een soort van lampenkap
+141142,1.12_ref,1,12,23,ref,4,A,A,erop en aan de linkerkant zit onderaan een een uitsteeksel en in het midden ongeveer ook nog een *breath* een uh klein uitsteeksel,00:15:56.360,956360,00:16:04.291,964291,erop en aan de linkerkant zit onderaan een een uitsteeksel en in het midden ongeveer ook nog een een uh klein uitsteeksel
+141142,1.12_ref,1,12,23,ref,4,A,B,ik zie het het is #I#,00:16:04.068,964068,00:16:05.596,965596,ik zie het het is
+141142,1.12_ref,1,12,23,ref,4,A,B,ik heb hem,00:16:05.719,965719,00:16:06.500,966500,ik heb hem
+141142,1.12_ref,1,12,23,ref,4,A,A,dan moet je nog even op het uh knopje drukken,00:16:07.418,967418,00:16:09.914,969914,dan moet je nog even op het uh knopje drukken
+141142,1.12_loc,1,12,24,loc,4,A,A,en dan uh um zit die *breath* uh ja stukje naar links van het midden,00:16:10.166,970166,00:16:16.826,976826,en dan uh um zit die uh ja stukje naar links van het midden
+141142,1.12_loc,1,12,24,loc,4,A,A,en um ja uh ook weer ongeveer aan de bovenkant van het scherm in het midden,00:16:17.189,977189,00:16:23.607,983607,en um ja uh ook weer ongeveer aan de bovenkant van het scherm in het midden
+141142,1.12_loc,1,12,24,loc,4,A,B,bij mij ook *click of the computer*,00:16:24.629,984629,00:16:25.378,985378,bij mij ook
+141142,1.13_ref,1,13,25,ref,7,B,B,nou het dit is een kopje er zit een soort van plank aan met een omgekeerde lampenkap erop,00:16:26.678,986678,00:16:31.896,991896,nou het dit is een kopje er zit een soort van plank aan met een omgekeerde lampenkap erop
+141142,1.13_ref,1,13,25,ref,7,B,A,en aan die uh plank zitten steken ook twee dingen naar muk] naar beneden uit alsof het een soort van tafel is dat is #zestien# voor mij,00:16:33.231,993231,00:16:41.142,1001142,en aan die uh plank zitten steken ook twee dingen naar naar beneden uit alsof het een soort van tafel is dat is voor mij
+141142,1.13_loc,1,13,26,loc,7,B,B,en bij mij zit die ja rechts van het midden,00:16:42.818,1002818,00:16:46.155,1006155,en bij mij zit die ja rechts van het midden
+141142,1.13_loc,1,13,26,loc,7,B,B,en dan een beetje *breath* ook in het midden van uh,00:16:46.294,1006294,00:16:50.483,1010483,en dan een beetje ook in het midden van uh
+141142,1.13_loc,1,13,26,loc,7,B,A,uh nee bij mij zit die best wel aan de bovenkant dus dat klopt dan niet *click of the computer*,00:16:50.177,1010177,00:16:54.649,1014649,uh nee bij mij zit die best wel aan de bovenkant dus dat klopt dan niet
+141142,1.13_loc,1,13,26,loc,7,B,B,dat is niet zo,00:16:53.776,1013776,00:16:54.866,1014866,dat is niet zo
+141142,1.14_ref,1,14,27,ref,2,A,A,oké um deze heeft een uh een *smack one's lips* um zeg maar een soort van piramide aan de bovenkant staan,00:16:56.084,1016084,00:17:04.609,1024609,oké um deze heeft een uh een um zeg maar een soort van piramide aan de bovenkant staan
+141142,1.14_ref,1,14,27,ref,2,A,A,aan de rechterkant uh ja steekt een best wel groot hoekig voorwerp uit,00:17:04.984,1024984,00:17:11.697,1031697,aan de rechterkant uh ja steekt een best wel groot hoekig voorwerp uit
+141142,1.14_ref,1,14,27,ref,2,A,A,aan de linkerkant uh *breath* ja steekt ook iets uit wat zeg maar groter wordt naarmate het verder weg is van het ding,00:17:11.816,1031816,00:17:19.155,1039155,aan de linkerkant uh ja steekt ook iets uit wat zeg maar groter wordt naarmate het verder weg is van het ding
+141142,1.14_ref,1,14,27,ref,2,A,A,en aan de linkerkant onder zit ook een soort van cirkeltje eronder,00:17:19.296,1039296,00:17:23.444,1043444,en aan de linkerkant onder zit ook een soort van cirkeltje eronder
+141142,1.14_ref,1,14,27,ref,2,A,B,ik zie hem het is #J#,00:17:23.339,1043339,00:17:24.610,1044610,ik zie hem het is
+141142,1.14_loc,1,14,28,loc,2,A,A,uh ja en qua locatie zit die um um aan de rechterkant van het scherm ongeveer in het midden,00:17:26.229,1046229,00:17:33.950,1053950,uh ja en qua locatie zit die um um aan de rechterkant van het scherm ongeveer in het midden
+141142,1.14_loc,1,14,28,loc,2,A,A,en dan onderaan helemaal,00:17:34.499,1054499,00:17:36.343,1056343,en dan onderaan helemaal
+141142,1.14_loc,1,14,28,loc,2,A,B,oh ja ja ja inderdaad helemaal wel onderaan rechtsmidden onderaan,00:17:36.467,1056467,00:17:39.532,1059532,oh ja ja ja inderdaad helemaal wel onderaan rechtsmidden onderaan
+141142,1.15_ref,1,15,29,ref,1,B,B,nou dit is een kopje daar is komt een komen een soort v] komen twee blokkentorentjes uit,00:17:41.649,1061649,00:17:47.870,1067870,nou dit is een kopje daar is komt een komen een soort komen twee blokkentorentjes uit
+141142,1.15_ref,1,15,29,ref,1,B,B,zit een s] soort van spijkertje op en een vierkant ertegenaan geplakt,00:17:48.402,1068402,00:17:53.620,1073620,zit een soort van spijkertje op en een vierkant ertegenaan geplakt
+141142,1.15_ref,1,15,29,ref,1,B,A,even kijken,00:17:58.792,1078792,00:17:59.912,1079912,even kijken
+141142,1.15_ref,1,15,29,ref,1,B,A,kan je het nog een keer uh,00:18:01.075,1081075,00:18:03.057,1083057,kan je het nog een keer uh
+141142,1.15_ref,1,15,29,ref,1,B,B,nou ja je hebt dus het kopje,00:18:02.494,1082494,00:18:03.959,1083959,nou ja je hebt dus het kopje
+141142,1.15_ref,1,15,29,ref,1,B,B,er zit een vierkant tegenaan geplakt,00:18:04.244,1084244,00:18:06.448,1086448,er zit een vierkant tegenaan geplakt
+141142,1.15_ref,1,15,29,ref,1,B,B,en een spijkertje,00:18:07.284,1087284,00:18:08.479,1088479,en een spijkertje
+141142,1.15_ref,1,15,29,ref,1,B,B,bovenop,00:18:08.642,1088642,00:18:09.404,1089404,bovenop
+141142,1.15_ref,1,15,29,ref,1,B,A,en dan inderdaad aan de linkerkant die twee uh blokkentorens dat zie ik nu,00:18:09.184,1089184,00:18:12.861,1092861,en dan inderdaad aan de linkerkant die twee uh blokkentorens dat zie ik nu
+141142,1.15_ref,1,15,29,ref,1,B,B,blokkentorens ja,00:18:12.040,1092040,00:18:13.057,1093057,blokkentorens ja
+141142,1.15_loc,1,15,30,loc,1,B,B,en bij mij zit die (inderdaad) links van het midden en helemaal onderin,00:18:15.828,1095828,00:18:19.891,1099891,en bij mij zit die links van het midden en helemaal onderin
+141142,1.15_loc,1,15,30,loc,1,B,A,ja bij mij als in zit die links van het midden bij jou vlak naast het midden of?,00:18:23.084,1103084,00:18:27.770,1107770,ja bij mij als in zit die links van het midden bij jou vlak naast het midden of
+141142,1.15_loc,1,15,30,loc,1,B,B,hij zit meer hij zit dichter bij het midden dan dat die bij de linkerkant zit,00:18:27.923,1107923,00:18:32.573,1112573,hij zit meer hij zit dichter bij het midden dan dat die bij de linkerkant zit
+141142,1.15_loc,1,15,30,loc,1,B,A,oké bij mij zit die echt helemaal links dus dat uh *breath* uh dus *click of the computer* niet klopt niet locatie,00:18:32.136,1112136,00:18:38.675,1118675,oké bij mij zit die echt helemaal links dus dat uh uh dus niet klopt niet locatie
+141142,1.16_ref,1,16,31,ref,12,A,A,um oké deze heeft um aan de linkerkant *breath* um,00:18:39.144,1119144,00:18:46.917,1126917,um oké deze heeft um aan de linkerkant um
+141142,1.16_ref,1,16,31,ref,12,A,A,ja um misschien z] je zou het kunnen zien als een soort van bank of zo die net een beetje naar voren gekanteld is,00:18:46.917,1126917,00:18:54.742,1134742,ja um misschien je zou het kunnen zien als een soort van bank of zo die net een beetje naar voren gekanteld is
+141142,1.16_ref,1,16,31,ref,12,A,A,met een *breath* uh ja g] een soort van een grote nagel zeg maar een spijker die ertegenaan zit,00:18:55.024,1135024,00:19:03.297,1143297,met een uh ja een soort van een grote nagel zeg maar een spijker die ertegenaan zit
+141142,1.16_ref,1,16,31,ref,12,A,A,en aan de linkerkant heb je een soort van uh *breath* uh ja een cirkel uh die die die ja,00:19:03.453,1143453,00:19:11.659,1151659,en aan de linkerkant heb je een soort van uh uh ja een cirkel uh die die die ja
+141142,1.16_ref,1,16,31,ref,12,A,B,ik zie het het is #L#,00:19:12.291,1152291,00:19:13.759,1153759,ik zie het het is
+141142,1.16_loc,1,16,32,loc,12,A,B,en waar zit #L#?,00:19:14.879,1154879,00:19:16.008,1156008,en waar zit
+141142,1.16_loc,1,16,32,loc,12,A,B,dat die zit bij mij aan de linkerkant,00:19:16.086,1156086,00:19:18.598,1158598,dat die zit bij mij aan de linkerkant
+141142,1.16_loc,1,16,32,loc,12,A,B,ja net onder het midden,00:19:19.087,1159087,00:19:21.085,1161085,ja net onder het midden
+141142,1.16_loc,1,16,32,loc,12,A,B,en van alle dingen het meest links,00:19:21.842,1161842,00:19:24.426,1164426,en van alle dingen het meest links
+141142,1.16_loc,1,16,32,loc,12,A,A,oké nee bij mij zit die aan de linkerkant in het midden dus dat uh,00:19:24.611,1164611,00:19:29.093,1169093,oké nee bij mij zit die aan de linkerkant in het midden dus dat uh
+141142,1.16_loc,1,16,32,loc,12,A,A,en helemaal onderaan dus oh ja die moest jij klikken,00:19:29.550,1169550,00:19:32.100,1172100,en helemaal onderaan dus oh ja die moest jij klikken
+141142,2.1_ref,2,1,33,ref,14,B,B,nu hebben we weer uh een kopje,00:19:35.297,1175297,00:19:37.808,1177808,nu hebben we weer uh een kopje
+141142,2.1_ref,2,1,33,ref,14,B,B,h] h] het balletje zat erbovenop,00:19:37.990,1177990,00:19:39.952,1179952,het balletje zat erbovenop
+141142,2.1_ref,2,1,33,ref,14,B,B,met die twee armpjes die eruit staken en die balk ervoor,00:19:40.154,1180154,00:19:43.455,1183455,met die twee armpjes die eruit staken en die balk ervoor
+141142,2.1_ref,2,1,33,ref,14,B,A,um *breath* even kijken,00:19:44.610,1184610,00:19:48.703,1188703,um even kijken
+141142,2.1_ref,2,1,33,ref,14,B,A,oh dat die hadden we al eerder met dat ballu],00:19:49.345,1189345,00:19:52.288,1192288,oh dat die hadden we al eerder met dat
+141142,2.1_ref,2,1,33,ref,14,B,B,met het balletje erop,00:19:50.786,1190786,00:19:51.669,1191669,met het balletje erop
+141142,2.1_ref,2,1,33,ref,14,B,A,ja oké dat is #vijftien# voor mij,00:19:52.312,1192312,00:19:54.445,1194445,ja oké dat is voor mij
+141142,2.1_loc,2,1,34,loc,14,B,B,en bij mij staat die helemaal rechts onderin,00:19:55.803,1195803,00:19:58.914,1198914,en bij mij staat die helemaal rechts onderin
+141142,2.1_loc,2,1,34,loc,14,B,A,uh oké bij mij staat die wel helemaal onderin maar ongeveer in het midden van de rechterkant,00:19:59.737,1199737,00:20:04.961,1204961,uh oké bij mij staat die wel helemaal onderin maar ongeveer in het midden van de rechterkant
+141142,2.1_loc,2,1,34,loc,14,B,B,oké dan uh klopt het niet,00:20:04.758,1204758,00:20:06.843,1206843,oké dan uh klopt het niet
+141142,2.1_loc,2,1,34,loc,14,B,A,dus dat klopt niet hè?,00:20:05.013,1205013,00:20:06.446,1206446,dus dat klopt niet hè
+141142,2.2_ref,2,2,35,ref,9,A,A,um nou deze heeft aan de linkerkant een cilinder er eraan zitten,00:20:08.382,1208382,00:20:16.068,1216068,um nou deze heeft aan de linkerkant een cilinder er eraan zitten
+141142,2.2_ref,2,2,35,ref,9,A,A,aan de aan de onderkant uh zit een soort f] een f] nou ja er zit een cirkel achter oh deze hadden we inderdaad eerder al,00:20:16.630,1216630,00:20:24.955,1224955,aan de aan de onderkant uh zit een soort een nou ja er zit een cirkel achter oh deze hadden we inderdaad eerder al
+141142,2.2_ref,2,2,35,ref,9,A,B,ja met het uh kegeltje erop,00:20:24.703,1224703,00:20:26.565,1226565,ja met het uh kegeltje erop
+141142,2.2_ref,2,2,35,ref,9,A,A,waar we vorige keer zoveel moeite mee hadden,00:20:27.441,1227441,00:20:29.508,1229508,waar we vorige keer zoveel moeite mee hadden
+141142,2.2_ref,2,2,35,ref,9,A,A,en hij staat voor mij uh net rechts van het midden,00:20:29.884,1229884,00:20:33.708,1233708,en hij staat voor mij uh net rechts van het midden
+141142,2.2_loc,2,2,36,loc,9,A,A,en uh net iets boven het midden,00:20:34.401,1234401,00:20:37.492,1237492,en uh net iets boven het midden
+141142,2.2_loc,2,2,36,loc,9,A,B,bij mij ook,00:20:34.413,1234413,00:20:35.184,1235184,bij mij ook
+141142,2.2_loc,2,2,36,loc,9,A,B,bij mij net onder dus uh *click of the computer* die klopt niet,00:20:36.937,1236937,00:20:39.819,1239819,bij mij net onder dus uh die klopt niet
+141142,2.3_ref,2,3,37,ref,16,B,B,nou het is uh weer die ene met die roervormige uitsteeksels,00:20:40.604,1240604,00:20:44.176,1244176,nou het is uh weer die ene met die roervormige uitsteeksels
+141142,2.3_ref,2,3,37,ref,16,B,B,het kopje,00:20:45.725,1245725,00:20:46.520,1246520,het kopje
+141142,2.3_ref,2,3,37,ref,16,B,B,en de blokkentoren eraan,00:20:47.951,1247951,00:20:49.489,1249489,en de blokkentoren eraan
+141142,2.3_ref,2,3,37,ref,16,B,A,ja precies dat is #elf# voor mij,00:20:48.797,1248797,00:20:51.242,1251242,ja precies dat is voor mij
+141142,2.3_loc,2,3,38,loc,16,B,B,en bij m] bij mij staat die *breath* l] net links van het midden en net boven um *breath* en ook net boven het midden,00:20:52.746,1252746,00:21:00.942,1260942,en bij bij mij staat die net links van het midden en net boven um en ook net boven het midden
+141142,2.3_loc,2,3,38,loc,16,B,A,ja oké dat klopt uh ook *click of the computer* voor mij,00:21:00.585,1260585,00:21:04.285,1264285,ja oké dat klopt uh ook voor mij
+141142,2.4_ref,2,4,39,ref,3,A,A,uh deze heeft een gedraaide onderkant en de driehoek uh eronder,00:21:04.783,1264783,00:21:09.830,1269830,uh deze heeft een gedraaide onderkant en de driehoek uh eronder
+141142,2.4_ref,2,4,39,ref,3,A,A,en die twee blokjes,00:21:10.675,1270675,00:21:11.948,1271948,en die twee blokjes
+141142,2.4_loc,2,4,40,loc,3,A,A,en bij mij staat die ongeveer in het midden van de linkerkant,00:21:12.754,1272754,00:21:16.428,1276428,en bij mij staat die ongeveer in het midden van de linkerkant
+141142,2.4_loc,2,4,40,loc,3,A,B,ja bij mij ook,00:21:16.132,1276132,00:21:17.331,1277331,ja bij mij ook
+141142,2.4_loc,2,4,40,loc,3,A,A,en net iets onder het midden,00:21:16.662,1276662,00:21:18.607,1278607,en net iets onder het midden
+141142,2.4_loc,2,4,40,loc,3,A,B,nou en bij mij net iets boven dus uh *click of the computer*,00:21:18.792,1278792,00:21:21.049,1281049,nou en bij mij net iets boven dus uh
+141142,2.5_ref,2,5,41,ref,10,B,B,nou dit is weer het uh bekertje met die rare spling met de rare springplank en die twee *breath* uitsteeksels met die bollen erop,00:21:22.227,1282227,00:21:30.358,1290358,nou dit is weer het uh bekertje met die rare spling met de rare springplank en die twee uitsteeksels met die bollen erop
+141142,2.5_ref,2,5,41,ref,10,B,A,mmm even kijken,00:21:31.257,1291257,00:21:33.910,1293910,mmm even kijken
+141142,2.5_ref,2,5,41,ref,10,B,B,de springplank,00:21:32.382,1292382,00:21:33.450,1293450,de springplank
+141142,2.5_ref,2,5,41,ref,10,B,A,ja oh ja precies ja #negen# is dat,00:21:34.361,1294361,00:21:36.669,1296669,ja oh ja precies ja is dat
+141142,2.5_ref,2,5,41,ref,10,B,A,#negen#,00:21:36.701,1296701,00:21:37.419,1297419,
+141142,2.5_loc,2,5,42,loc,10,B,B,en bij mij staat die dan *breath* rechts um rechtsboven een beetje in (inderdaad) rechts f] ja uh rechts,00:21:38.746,1298746,00:21:46.527,1306527,en bij mij staat die dan rechts um rechtsboven een beetje in rechts ja uh rechts
+141142,2.5_loc,2,5,42,loc,10,B,B,maar wel in het midden van uh van rechts,00:21:46.824,1306824,00:21:49.729,1309729,maar wel in het midden van uh van rechts
+141142,2.5_loc,2,5,42,loc,10,B,B,en er zit nog eentje boven,00:21:50.301,1310301,00:21:51.782,1311782,en er zit nog eentje boven
+141142,2.5_loc,2,5,42,loc,10,B,A,dus hij is en hij staat net iets boven het midden zeg maar uh,00:21:52.916,1312916,00:21:56.571,1316571,dus hij is en hij staat net iets boven het midden zeg maar uh
+141142,2.5_loc,2,5,42,loc,10,B,B,ja net iets boven het midden ja,00:21:55.729,1315729,00:21:57.344,1317344,ja net iets boven het midden ja
+141142,2.5_loc,2,5,42,loc,10,B,A,ja oké dat uh *breath* dat klopt dan,00:21:56.796,1316796,00:22:00.394,1320394,ja oké dat uh dat klopt dan
+141142,2.6_ref,2,6,43,ref,11,A,A,oké um deze heeft twee kegeltjes aan de bovenkant die er net wat anders uitzien,00:22:02.184,1322184,00:22:07.830,1327830,oké um deze heeft twee kegeltjes aan de bovenkant die er net wat anders uitzien
+141142,2.6_ref,2,6,43,ref,11,A,A,aan de rechterkant een bol,00:22:07.869,1327869,00:22:09.368,1329368,aan de rechterkant een bol
+141142,2.6_ref,2,6,43,ref,11,A,A,en aan de linkerkant een ui] ook nog een uitsteeksel,00:22:10.014,1330014,00:22:13.612,1333612,en aan de linkerkant een ook nog een uitsteeksel
+141142,2.6_ref,2,6,43,ref,11,A,B,het is #N#,00:22:12.912,1332912,00:22:14.046,1334046,het is
+141142,2.6_loc,2,6,44,loc,11,A,A,en hij staat bij mij helemaal aan de linkerkant,00:22:15.118,1335118,00:22:17.889,1337889,en hij staat bij mij helemaal aan de linkerkant
+141142,2.6_loc,2,6,44,loc,11,A,A,net iets boven het midden,00:22:18.034,1338034,00:22:19.404,1339404,net iets boven het midden
+141142,2.6_loc,2,6,44,loc,11,A,B,ja bij mij is dat niet zo,00:22:19.240,1339240,00:22:21.003,1341003,ja bij mij is dat niet zo
+141142,2.7_ref,2,7,45,ref,12,B,B,nou het is weer uh het bekertje met die omgekeerde bank en die nagel erin,00:22:22.915,1342915,00:22:27.844,1347844,nou het is weer uh het bekertje met die omgekeerde bank en die nagel erin
+141142,2.7_ref,2,7,45,ref,12,B,A,um *breath* welke was dat ook alweer? even kijken waar die staat,00:22:28.834,1348834,00:22:32.793,1352793,um welke was dat ook alweer even kijken waar die staat
+141142,2.7_ref,2,7,45,ref,12,B,A,dus dat is #zeven# voor mij,00:22:37.749,1357749,00:22:39.527,1359527,dus dat is voor mij
+141142,2.7_loc,2,7,46,loc,12,B,A,en ja,00:22:40.678,1360678,00:22:41.961,1361961,en ja
+141142,2.7_loc,2,7,46,loc,12,B,B,hij staat bij mij links van het midden en best wel hoog,00:22:41.428,1361428,00:22:45.645,1365645,hij staat bij mij links van het midden en best wel hoog
+141142,2.7_loc,2,7,46,loc,12,B,B,het is de één-na-hoogst geplaatste,00:22:45.760,1365760,00:22:47.479,1367479,het is de éénnahoogst geplaatste
+141142,2.7_loc,2,7,46,loc,12,B,A,uh *breath* oké um is dat is dat wel want bij mij is dat alsnog wel net iets boven het midden,00:22:47.509,1367509,00:22:56.232,1376232,uh oké um is dat is dat wel want bij mij is dat alsnog wel net iets boven het midden
+141142,2.7_loc,2,7,46,loc,12,B,B,ja bij mij ook,00:22:56.171,1376171,00:22:57.540,1377540,ja bij mij ook
+141142,2.7_loc,2,7,46,loc,12,B,A,um ja want bij mij zijn er wel twee die n] net iets hoger staan,00:22:57.399,1377399,00:23:04.465,1384465,um ja want bij mij zijn er wel twee die net iets hoger staan
+141142,2.7_loc,2,7,46,loc,12,B,B,oké nee dan dan dan zit die niet op de goede plek,00:23:03.592,1383592,00:23:06.558,1386558,oké nee dan dan dan zit die niet op de goede plek
+141142,2.7_loc,2,7,46,loc,12,B,A,ja bij deze vind ik het wel lastig want hij om te bepaa] nee ja nee ik denk dat dat dat dat dan niet klopt,00:23:09.300,1389300,00:23:16.642,1396642,ja bij deze vind ik het wel lastig want hij om te nee ja nee ik denk dat dat dat dat dan niet klopt
+141142,2.8_ref,2,8,47,ref,7,A,A,um oké deze heeft uh de *breath* het dienblad voor zich met de poten aan de onderkant,00:23:17.134,1397134,00:23:24.778,1404778,um oké deze heeft uh de het dienblad voor zich met de poten aan de onderkant
+141142,2.8_ref,2,8,47,ref,7,A,A,en uh en de *breath* en de o] omgekeerde lampenkap erop zeg maar uh,00:23:25.049,1405049,00:23:30.217,1410217,en uh en de en de omgekeerde lampenkap erop zeg maar uh
+141142,2.8_loc,2,8,48,loc,7,A,A,en hij staat um uh ongeveer in het midden qua hoogte misschien net iets eronder,00:23:32.015,1412015,00:23:39.702,1419702,en hij staat um uh ongeveer in het midden qua hoogte misschien net iets eronder
+141142,2.8_loc,2,8,48,loc,7,A,A,en ongeveer in het midden van de rechterkant,00:23:39.848,1419848,00:23:42.687,1422687,en ongeveer in het midden van de rechterkant
+141142,2.8_loc,2,8,48,loc,7,A,B,ja bij mij ook,00:23:42.636,1422636,00:23:44.024,1424024,ja bij mij ook
+141142,2.9_ref,2,9,49,ref,6,B,B,oh het is weer het um *breath* het uh kopje met het uh bolletje,00:23:45.815,1425815,00:23:50.983,1430983,oh het is weer het um het uh kopje met het uh bolletje
+141142,2.9_ref,2,9,49,ref,6,B,B,en er steekt dan één door dat bolletje steekt dan een balk,00:23:51.061,1431061,00:23:54.145,1434145,en er steekt dan één door dat bolletje steekt dan een balk
+141142,2.9_ref,2,9,49,ref,6,B,B,met een ja het is een beetje een spijker zo,00:23:54.289,1434289,00:23:56.384,1436384,met een ja het is een beetje een spijker zo
+141142,2.9_ref,2,9,49,ref,6,B,A,en dan dat sprietje aan de bovenkant uh,00:23:54.985,1434985,00:23:57.316,1437316,en dan dat sprietje aan de bovenkant uh
+141142,2.9_ref,2,9,49,ref,6,B,B,sprietje aan de bovenkant,00:23:56.510,1436510,00:23:57.884,1437884,sprietje aan de bovenkant
+141142,2.9_ref,2,9,49,ref,6,B,A,ja oké dat is dus #vijf# voor mij,00:23:57.455,1437455,00:23:59.945,1439945,ja oké dat is dus voor mij
+141142,2.9_loc,2,9,50,loc,6,B,B,en uh *breath* ja bij mij staat die dan *breath* een beetje in het midden van links,00:24:01.059,1441059,00:24:06.725,1446725,en uh ja bij mij staat die dan een beetje in het midden van links
+141142,2.9_loc,2,9,50,loc,6,B,B,en dan ja net iets boven um ja *breath* boven het midden,00:24:08.926,1448926,00:24:15.144,1455144,en dan ja net iets boven um ja boven het midden
+141142,2.9_loc,2,9,50,loc,6,B,A,oké bij mij staat die wel best wel dicht bij het midden veel dichter bij het midden dan dat die bij de linkerkant staat,00:24:15.119,1455119,00:24:23.476,1463476,oké bij mij staat die wel best wel dicht bij het midden veel dichter bij het midden dan dat die bij de linkerkant staat
+141142,2.9_loc,2,9,50,loc,6,B,B,ja bij mij eigenlijk ook wel nu ik er zo over nadenk,00:24:22.723,1462723,00:24:24.931,1464931,ja bij mij eigenlijk ook wel nu ik er zo over nadenk
+141142,2.9_loc,2,9,50,loc,6,B,A,um en dan net iets b] boven het midden qua hoogte of meer? bij mij staat die wel echt *breath* in het m],00:24:27.014,1467014,00:24:34.675,1474675,um en dan net iets boven het midden qua hoogte of meer bij mij staat die wel echt in het
+141142,2.9_loc,2,9,50,loc,6,B,A,midden van de bovenkant van het scherm zeg maar,00:24:34.675,1474675,00:24:37.673,1477673,midden van de bovenkant van het scherm zeg maar
+141142,2.9_loc,2,9,50,loc,6,B,B,mmm mij net niet,00:24:37.365,1477365,00:24:40.903,1480903,mmm mij net niet
+141142,2.9_loc,2,9,50,loc,6,B,A,um ja nee dan klopt dat niet *click of the computer*,00:24:44.080,1484080,00:24:49.558,1489558,um ja nee dan klopt dat niet
+141142,2.10_ref,2,10,51,ref,13,A,A,oké um deze heeft uh de de ruiten aan de zijkant zitten drie ruitjes links drie ruitjes rechts,00:24:50.594,1490594,00:24:59.386,1499386,oké um deze heeft uh de de ruiten aan de zijkant zitten drie ruitjes links drie ruitjes rechts
+141142,2.10_ref,2,10,51,ref,13,A,B,oh ja het het kopje dat is #J#,00:24:58.389,1498389,00:25:00.658,1500658,oh ja het het kopje dat is
+141142,2.10_ref,2,10,51,ref,13,A,A,en en het rondje aan de voorkant,00:24:59.768,1499768,00:25:02.514,1502514,en en het rondje aan de voorkant
+141142,2.10_ref,2,10,51,ref,13,A,B,#J#,00:25:02.650,1502650,00:25:03.365,1503365,
+141142,2.10_ref,2,10,51,ref,13,A,A,en dan op een dienblad,00:25:02.764,1502764,00:25:04.245,1504245,en dan op een dienblad
+141142,2.10_loc,2,10,52,loc,13,A,A,en hij staat helemaal rechtsonder uh in de hoek,00:25:04.932,1504932,00:25:09.171,1509171,en hij staat helemaal rechtsonder uh in de hoek
+141142,2.10_loc,2,10,52,loc,13,A,B,ja bij mij net niet,00:25:08.225,1508225,00:25:09.867,1509867,ja bij mij net niet
+141142,2.10_loc,2,10,52,loc,13,A,A,niet oké,00:25:10.117,1510117,00:25:11.145,1511145,niet oké
+141142,2.10_loc,2,10,52,loc,13,A,B,er zit er nog net eentje voor dus uh,00:25:10.962,1510962,00:25:13.134,1513134,er zit er nog net eentje voor dus uh
+141142,2.11_ref,2,11,53,ref,2,B,B,dit is weer de ene met de piramide met uh het kopje met de piramide erop,00:25:14.821,1514821,00:25:19.238,1519238,dit is weer de ene met de piramide met uh het kopje met de piramide erop
+141142,2.11_ref,2,11,53,ref,2,B,B,en dan dat ene verrekijkerachtige uitst] uitsteekseltje uitsteekseltje links,00:25:19.813,1519813,00:25:25.520,1525520,en dan dat ene verrekijkerachtige uitsteekseltje uitsteekseltje links
+141142,2.11_ref,2,11,53,ref,2,B,B,en nog een gr] groot blok ervoor,00:25:26.225,1526225,00:25:27.942,1527942,en nog een groot blok ervoor
+141142,2.11_ref,2,11,53,ref,2,B,B,of iets wat ervoor door moet gaan,00:25:28.138,1528138,00:25:29.826,1529826,of iets wat ervoor door moet gaan
+141142,2.11_ref,2,11,53,ref,2,B,A,ja precies dat is #zes# voor mij *click of the computer*,00:25:28.248,1528248,00:25:30.846,1530846,ja precies dat is voor mij
+141142,2.11_loc,2,11,54,loc,2,B,B,en bij mij staat die in het midden van rechts,00:25:31.714,1531714,00:25:34.661,1534661,en bij mij staat die in het midden van rechts
+141142,2.11_loc,2,11,54,loc,2,B,B,net één rijtje boven de laa] de laagst geplaatsten,00:25:35.099,1535099,00:25:39.633,1539633,net één rijtje boven de de laagst geplaatsten
+141142,2.11_loc,2,11,54,loc,2,B,A,ja oké dat is dezelfde locatie,00:25:39.745,1539745,00:25:42.507,1542507,ja oké dat is dezelfde locatie
+141142,2.12_ref,2,12,55,ref,15,A,A,um oké deze heeft twee hele kleine cilindertjes bovenaan staan,00:25:43.070,1543070,00:25:48.253,1548253,um oké deze heeft twee hele kleine cilindertjes bovenaan staan
+141142,2.12_ref,2,12,55,ref,15,A,A,um en een um *smack one's lips* en een vierkant zeg maar horizontaal dwars door het kopje heen,00:25:48.584,1548584,00:25:55.948,1555948,um en een um en een vierkant zeg maar horizontaal dwars door het kopje heen
+141142,2.12_ref,2,12,55,ref,15,A,A,en inderdaad aan de linkerkant zit een uh *breath* zit een L-vormig uh ding,00:25:56.310,1556310,00:26:01.474,1561474,en inderdaad aan de linkerkant zit een uh zit een lvormig uh ding
+141142,2.12_ref,2,12,55,ref,15,A,B,#C#,00:26:01.844,1561844,00:26:02.506,1562506,
+141142,2.12_loc,2,12,56,loc,15,A,A,uh en hij zit ongeveer in het midden van de rechterkant van het scherm,00:26:03.973,1563973,00:26:08.883,1568883,uh en hij zit ongeveer in het midden van de rechterkant van het scherm
+141142,2.12_loc,2,12,56,loc,15,A,A,en dan helemaal bovenaan,00:26:09.092,1569092,00:26:10.850,1570850,en dan helemaal bovenaan
+141142,2.12_loc,2,12,56,loc,15,A,B,ja bij mij ook,00:26:10.269,1570269,00:26:11.587,1571587,ja bij mij ook
+141142,2.13_ref,2,13,57,ref,8,B,B,uh dit is weer die ene met de r] met die ruitjes die strik aan de achterkant,00:26:12.834,1572834,00:26:18.019,1578019,uh dit is weer die ene met de met die ruitjes die strik aan de achterkant
+141142,2.13_ref,2,13,57,ref,8,B,B,en dan uh met die twee armpjes,00:26:18.404,1578404,00:26:20.662,1580662,en dan uh met die twee armpjes
+141142,2.13_ref,2,13,57,ref,8,B,B,en die L en dat L-vormige uitsteeksel aan de onderkant,00:26:21.743,1581743,00:26:24.935,1584935,en die l en dat lvormige uitsteeksel aan de onderkant
+141142,2.13_ref,2,13,57,ref,8,B,A,uh even kijken twee twee armpjes zeg je of?,00:26:25.244,1585244,00:26:29.092,1589092,uh even kijken twee twee armpjes zeg je of
+141142,2.13_ref,2,13,57,ref,8,B,B,(hij doet) een beetje dit,00:26:28.699,1588699,00:26:29.867,1589867,een beetje dit
+141142,2.13_ref,2,13,57,ref,8,B,B,zo interpreteerde ik het een beetje,00:26:31.837,1591837,00:26:33.534,1593534,zo interpreteerde ik het een beetje
+141142,2.13_ref,2,13,57,ref,8,B,B,maar de de strik om het zo te zeggen,00:26:33.806,1593806,00:26:35.591,1595591,maar de de strik om het zo te zeggen
+141142,2.13_ref,2,13,57,ref,8,B,A,ja oké dit is de de strik ja dat is wel uh dus dat is #negen# voor mij *click of the computer*,00:26:35.711,1595711,00:26:41.405,1601405,ja oké dit is de de strik ja dat is wel uh dus dat is voor mij
+141142,2.13_ref,2,13,57,ref,8,B,B,de ruit,00:26:36.537,1596537,00:26:37.469,1597469,de ruit
+141142,2.13_loc,2,13,58,loc,8,B,B,en hij staat bij mij helemaal onderin in de laagste rij,00:26:42.245,1602245,00:26:45.568,1605568,en hij staat bij mij helemaal onderin in de laagste rij
+141142,2.13_loc,2,13,58,loc,8,B,B,beetje dicht bij het midden,00:26:46.080,1606080,00:26:47.311,1607311,beetje dicht bij het midden
+141142,2.13_loc,2,13,58,loc,8,B,B,maar wel in uh d] de linkerhoek nog,00:26:47.543,1607543,00:26:49.845,1609845,maar wel in uh de linkerhoek nog
+141142,2.13_loc,2,13,58,loc,8,B,A,linkerkant ja,00:26:50.500,1610500,00:26:51.584,1611584,linkerkant ja
+141142,2.13_loc,2,13,58,loc,8,B,A,ja oké zelfde plek,00:26:51.623,1611623,00:26:53.285,1613285,ja oké zelfde plek
+141142,2.14_ref,2,14,59,ref,1,A,A,oké dit is die met een vierkant uh ervoor,00:26:53.900,1613900,00:26:57.882,1617882,oké dit is die met een vierkant uh ervoor
+141142,2.14_ref,2,14,59,ref,1,A,A,uh en aan de linkerkant die b] twee blokkentorens die ertegenaan staan en die spijker erbovenop,00:26:58.245,1618245,00:27:05.345,1625345,uh en aan de linkerkant die twee blokkentorens die ertegenaan staan en die spijker erbovenop
+141142,2.14_ref,2,14,59,ref,1,A,B,dat is #G#,00:27:05.100,1625100,00:27:06.018,1626018,dat is
+141142,2.14_loc,2,14,60,loc,1,A,A,en hij staat bij mij echt net ietsjes links van het midden,00:27:07.466,1627466,00:27:11.395,1631395,en hij staat bij mij echt net ietsjes links van het midden
+141142,2.14_loc,2,14,60,loc,1,A,A,en net ietsjes onder uh onder de onder het midden zeg maar,00:27:11.692,1631692,00:27:16.289,1636289,en net ietsjes onder uh onder de onder het midden zeg maar
+141142,2.14_loc,2,14,60,loc,1,A,B,bij mij ook,00:27:15.614,1635614,00:27:16.523,1636523,bij mij ook
+141142,2.15_ref,2,15,61,ref,4,B,B,nou ja dit is weer die ene met de lampenkap erop en die twee uh *breath* cilinders die eruit steken aan de rechterkant,00:27:18.342,1638342,00:27:25.828,1645828,nou ja dit is weer die ene met de lampenkap erop en die twee uh cilinders die eruit steken aan de rechterkant
+141142,2.15_ref,2,15,61,ref,4,B,A,uh cilinders of rechthoeken?,00:27:26.818,1646818,00:27:29.067,1649067,uh cilinders of rechthoeken
+141142,2.15_ref,2,15,61,ref,4,B,B,rechthoeken correctie,00:27:28.960,1648960,00:27:30.271,1650271,rechthoeken correctie
+141142,2.15_ref,2,15,61,ref,4,B,A,ja oké en aan de linkerkant steken ook nog twee dingen uit,00:27:29.948,1649948,00:27:32.987,1652987,ja oké en aan de linkerkant steken ook nog twee dingen uit
+141142,2.15_ref,2,15,61,ref,4,B,A,ja oké dat is #twee# voor mij,00:27:33.064,1653064,00:27:35.153,1655153,ja oké dat is voor mij
+141142,2.15_loc,2,15,62,loc,4,B,B,hij staat bij mij links onderin,00:27:36.344,1656344,00:27:39.045,1659045,hij staat bij mij links onderin
+141142,2.15_loc,2,15,62,loc,4,B,B,maar niet helemaal links van het midden,00:27:39.542,1659542,00:27:42.691,1662691,maar niet helemaal links van het midden
+141142,2.15_loc,2,15,62,loc,4,B,B,dus een beetje ja links,00:27:42.830,1662830,00:27:44.997,1664997,dus een beetje ja links
+141142,2.15_loc,2,15,62,loc,4,B,B,en dan ook in het midden van um tussen de middellijn en het um het onderste,00:27:45.269,1665269,00:27:50.357,1670357,en dan ook in het midden van um tussen de middellijn en het um het onderste
+141142,2.16_ref,2,16,63,ref,5,A,A,um deze heeft uh de balk aan de bovenkant erop,00:27:55.909,1675909,00:27:59.978,1679978,um deze heeft uh de balk aan de bovenkant erop
+141142,2.16_ref,2,16,63,ref,5,A,A,en aan de voorkant inderdaad dat uh *breath* dat uitstekende driehoek met het cilindertje erop,00:28:00.499,1680499,00:28:06.331,1686331,en aan de voorkant inderdaad dat uh dat uitstekende driehoek met het cilindertje erop
+141142,2.16_loc,2,16,64,loc,5,A,A,um ja en qua locatie staat die *breath* iets aan de rechterkant,00:28:08.876,1688876,00:28:13.536,1693536,um ja en qua locatie staat die iets aan de rechterkant
+141142,2.16_loc,2,16,64,loc,5,A,A,van het midden,00:28:13.681,1693681,00:28:14.740,1694740,van het midden
+141142,2.16_loc,2,16,64,loc,5,A,A,en net iets onder het midden,00:28:14.873,1694873,00:28:16.731,1696731,en net iets onder het midden
+141142,2.16_loc,2,16,64,loc,5,A,B,oh bij mij dat dan weer net niet staat die erboven,00:28:16.585,1696585,00:28:19.294,1699294,oh bij mij dat dan weer net niet staat die erboven
+141142,3.1_ref,3,1,65,ref,9,B,B,ja dit is dan weer um de het uh kopje met uh de kegel en de cirkel ertegenaan geplakt,00:28:20.853,1700853,00:28:27.682,1707682,ja dit is dan weer um de het uh kopje met uh de kegel en de cirkel ertegenaan geplakt
+141142,3.1_ref,3,1,65,ref,9,B,A,uh ja de cirkel daarachter zeg maar,00:28:27.893,1707893,00:28:29.969,1709969,uh ja de cirkel daarachter zeg maar
+141142,3.1_ref,3,1,65,ref,9,B,A,en dan aan de linkerkant nog die cilinder,00:28:31.023,1711023,00:28:33.073,1713073,en dan aan de linkerkant nog die cilinder
+141142,3.1_ref,3,1,65,ref,9,B,A,dat is #acht# voor mij,00:28:33.099,1713099,00:28:34.369,1714369,dat is voor mij
+141142,3.1_loc,3,1,66,loc,9,B,B,hij staat bij mij helemaal um *breath* uh rechtsboven,00:28:35.111,1715111,00:28:39.267,1719267,hij staat bij mij helemaal um uh rechtsboven
+141142,3.1_loc,3,1,66,loc,9,B,B,helemaal afgezonderd van de rest,00:28:41.051,1721051,00:28:42.819,1722819,helemaal afgezonderd van de rest
+141142,3.2_ref,3,2,67,ref,10,A,A,uh oké dit is diegene weer met de springplank zeg maar erachter,00:28:47.686,1727686,00:28:52.344,1732344,uh oké dit is diegene weer met de springplank zeg maar erachter
+141142,3.2_ref,3,2,67,ref,10,A,A,en die uh twee uitsteeksels met de bollen eraan uh aan de aan de zijkanten,00:28:52.414,1732414,00:28:57.339,1737339,en die uh twee uitsteeksels met de bollen eraan uh aan de aan de zijkanten
+141142,3.2_ref,3,2,67,ref,10,A,B,*searching sound* staat die dit keer?,00:28:57.028,1737028,00:28:59.193,1739193,staat die dit keer
+141142,3.2_ref,3,2,67,ref,10,A,B,even speuren,00:29:00.554,1740554,00:29:01.743,1741743,even speuren
+141142,3.2_ref,3,2,67,ref,10,A,B,#F#,00:29:02.236,1742236,00:29:02.848,1742848,
+141142,3.2_loc,3,2,68,loc,10,A,A,en hij staat um *breath* redelijk in het midden van de linkerkant van het scherm en net iets onder de middellijn,00:29:04.667,1744667,00:29:12.911,1752911,en hij staat um redelijk in het midden van de linkerkant van het scherm en net iets onder de middellijn
+141142,3.2_loc,3,2,68,loc,10,A,B,ah bij met net iets boven,00:29:13.176,1753176,00:29:14.930,1754930,ah bij met net iets boven
+141142,3.3_ref,3,3,69,ref,15,B,B,nou dit is weer het uh kopje met het L-vormige uitsteeksel en het uh vierkantje in het midden,00:29:15.781,1755781,00:29:21.777,1761777,nou dit is weer het uh kopje met het lvormige uitsteeksel en het uh vierkantje in het midden
+141142,3.3_ref,3,3,69,ref,15,B,B,waar die doorheen gaat die twee uh cilindervormige uitsteekseltjes,00:29:22.459,1762459,00:29:26.278,1766278,waar die doorheen gaat die twee uh cilindervormige uitsteekseltjes
+141142,3.3_ref,3,3,69,ref,15,B,A,mmm even kijken,00:29:26.701,1766701,00:29:28.974,1768974,mmm even kijken
+141142,3.3_ref,3,3,69,ref,15,B,A,oh en die de dat vierkant wat er dwars uh doorheen gaat zeg maar,00:29:29.119,1769119,00:29:33.064,1773064,oh en die de dat vierkant wat er dwars uh doorheen gaat zeg maar
+141142,3.3_loc,3,3,70,loc,15,B,B,en bij mij staat die helemaal in de *breath* linksboo] uh helemaal linksboven,00:29:35.252,1775252,00:29:40.047,1780047,en bij mij staat die helemaal in de uh helemaal linksboven
+141142,3.3_loc,3,3,70,loc,15,B,A,helemaal linksboven oké bij mij staat die echt *breath* in het midden aan de linkerkant dus dat uh is dan niet geel dus rood *laugh*,00:29:39.964,1779964,00:29:48.000,1788000,helemaal linksboven oké bij mij staat die echt in het midden aan de linkerkant dus dat uh is dan niet geel dus rood
+141142,3.3_loc,3,3,70,loc,15,B,A,dank u,00:29:48.393,1788393,00:29:48.959,1788959,dank u
+141142,3.4_ref,3,4,71,ref,12,A,A,uh ja oké um deze heeft die uh die gekantelde bank met de met de spijker ertegenaan,00:29:50.103,1790103,00:29:57.676,1797676,uh ja oké um deze heeft die uh die gekantelde bank met de met de spijker ertegenaan
+141142,3.4_ref,3,4,71,ref,12,A,B,#C#,00:29:57.649,1797649,00:29:58.521,1798521,
+141142,3.4_ref,3,4,71,ref,12,A,A,en de en die cirkel aan de rechterkant,00:29:58.311,1798311,00:30:00.916,1800916,en de en die cirkel aan de rechterkant
+141142,3.4_ref,3,4,71,ref,12,A,B,#C# *click of the computer*,00:30:01.357,1801357,00:30:02.156,1802156,
+141142,3.4_loc,3,4,72,loc,12,A,A,en hij staat redelijk in het midden echt net ietsjes rechts daarvan,00:30:02.605,1802605,00:30:07.348,1807348,en hij staat redelijk in het midden echt net ietsjes rechts daarvan
+141142,3.4_loc,3,4,72,loc,12,A,A,en dan uh ja ongeveer in het midden van de bovenkant van het scherm,00:30:07.750,1807750,00:30:12.838,1812838,en dan uh ja ongeveer in het midden van de bovenkant van het scherm
+141142,3.4_loc,3,4,72,loc,12,A,B,bij mij niet,00:30:13.507,1813507,00:30:14.601,1814601,bij mij niet
+141142,3.5_ref,3,5,73,ref,1,B,B,het is weer die ene met uh het spijkertje erop en het uh vierkantje ertegenaan geplakt,00:30:15.357,1815357,00:30:21.187,1821187,het is weer die ene met uh het spijkertje erop en het uh vierkantje ertegenaan geplakt
+141142,3.5_ref,3,5,73,ref,1,B,B,en de blokkentorens,00:30:21.524,1821524,00:30:22.778,1822778,en de blokkentorens
+141142,3.5_loc,3,5,74,loc,1,B,B,en hij staat bij mij um *breath* net onder de middellijn,00:30:25.812,1825812,00:30:30.168,1830168,en hij staat bij mij um net onder de middellijn
+141142,3.5_loc,3,5,74,loc,1,B,B,en dan iets *breath* ook van de middellijn iets net iets naar links,00:30:30.266,1830266,00:30:35.001,1835001,en dan iets ook van de middellijn iets net iets naar links
+141142,3.5_loc,3,5,74,loc,1,B,A,oké en een um *breath* zeg maar er staat net nog één uh één dingetje één kopje eronder zeg maar,00:30:35.051,1835051,00:30:43.650,1843650,oké en een um zeg maar er staat net nog één uh één dingetje één kopje eronder zeg maar
+141142,3.5_loc,3,5,74,loc,1,B,A,ja oké dan klopt dat wel,00:30:44.107,1844107,00:30:45.899,1845899,ja oké dan klopt dat wel
+141142,3.6_ref,3,6,75,ref,4,A,A,oké deze heeft de omgekeerde lampenkap erbovenop en de *breath* de rechthoeken aan de twee rechthoeken aan de rechterkant,00:30:48.682,1848682,00:30:57.377,1857377,oké deze heeft de omgekeerde lampenkap erbovenop en de de rechthoeken aan de twee rechthoeken aan de rechterkant
+141142,3.6_ref,3,6,75,ref,4,A,A,en die twee andere dingen links,00:30:57.883,1857883,00:30:59.931,1859931,en die twee andere dingen links
+141142,3.6_loc,3,6,76,loc,4,A,A,en um ja hij zit best wel ver naar de linkerkant,00:31:01.853,1861853,00:31:06.891,1866891,en um ja hij zit best wel ver naar de linkerkant
+141142,3.6_loc,3,6,76,loc,4,A,A,um en ook eigenlijk wel er past geen kopje meer onder zeg maar,00:31:07.384,1867384,00:31:12.935,1872935,um en ook eigenlijk wel er past geen kopje meer onder zeg maar
+141142,3.6_loc,3,6,76,loc,4,A,B,helemaal links onderin bij jou?,00:31:13.808,1873808,00:31:15.745,1875745,helemaal links onderin bij jou
+141142,3.6_loc,3,6,76,loc,4,A,B,oké ja bij mij ook,00:31:15.920,1875920,00:31:17.481,1877481,oké ja bij mij ook
+141142,3.7_ref,3,7,77,ref,7,B,B,het is weer die ene met de plank met de lampenkap,00:31:18.328,1878328,00:31:20.929,1880929,het is weer die ene met de plank met de lampenkap
+141142,3.7_ref,3,7,77,ref,7,B,A,uh even kijken waar staat die? ja met de twee poten eronder,00:31:21.691,1881691,00:31:26.555,1886555,uh even kijken waar staat die ja met de twee poten eronder
+141142,3.7_loc,3,7,78,loc,7,B,B,en dan heeft die ook nog uh ja hij staat helemaal onderaan bij mij,00:31:29.901,1889901,00:31:33.815,1893815,en dan heeft die ook nog uh ja hij staat helemaal onderaan bij mij
+141142,3.7_loc,3,7,78,loc,7,B,B,en in het midden,00:31:33.866,1893866,00:31:34.594,1894594,en in het midden
+141142,3.7_loc,3,7,78,loc,7,B,A,j] net iets links van het midden nog,00:31:34.817,1894817,00:31:37.544,1897544,net iets links van het midden nog
+141142,3.7_loc,3,7,78,loc,7,B,B,net iets mid] net iets links ja,00:31:36.419,1896419,00:31:38.331,1898331,net iets net iets links ja
+141142,3.8_ref,3,8,79,ref,16,A,A,uh oké dit is die met uh met die um kegels van het roer zeg maar,00:31:40.581,1900581,00:31:46.560,1906560,uh oké dit is die met uh met die um kegels van het roer zeg maar
+141142,3.8_ref,3,8,79,ref,16,A,A,en de blokkentoren aan de rechterkant,00:31:46.889,1906889,00:31:49.203,1909203,en de blokkentoren aan de rechterkant
+141142,3.8_loc,3,8,80,loc,16,A,A,en hij staat bij mij um in het midden qua hoogte,00:31:51.080,1911080,00:31:55.390,1915390,en hij staat bij mij um in het midden qua hoogte
+141142,3.8_loc,3,8,80,loc,16,A,A,en ongeveer in het midden aan de rechterkant zeg maar,00:31:55.751,1915751,00:31:59.178,1919178,en ongeveer in het midden aan de rechterkant zeg maar
+141142,3.8_loc,3,8,80,loc,16,A,A,in het m],00:31:59.674,1919674,00:32:00.442,1920442,in het
+141142,3.8_loc,3,8,80,loc,16,A,B,ja bij mij staat die net iets hoger *click of the computer*,00:31:59.765,1919765,00:32:01.643,1921643,ja bij mij staat die net iets hoger
+141142,3.9_ref,3,9,81,ref,13,B,B,nou ja we hebben weer het um *breath* het kopje op het uh vierkantje,00:32:05.140,1925140,00:32:09.950,1929950,nou ja we hebben weer het um het kopje op het uh vierkantje
+141142,3.9_ref,3,9,81,ref,13,B,B,met de diamantjes eraan,00:32:10.359,1930359,00:32:11.731,1931731,met de diamantjes eraan
+141142,3.9_loc,3,9,82,loc,13,B,B,en bij mij staat die op het midden,00:32:15.017,1935017,00:32:18.267,1938267,en bij mij staat die op het midden
+141142,3.9_loc,3,9,82,loc,13,B,B,maar wel links als je dan links hebt in het midden van links,00:32:18.438,1938438,00:32:22.243,1942243,maar wel links als je dan links hebt in het midden van links
+141142,3.9_loc,3,9,82,loc,13,B,A,uh echt in het midden van de linkerkant? bij mij staat die wel meer net zeg maar links van het midden,00:32:23.036,1943036,00:32:31.552,1951552,uh echt in het midden van de linkerkant bij mij staat die wel meer net zeg maar links van het midden
+141142,3.9_loc,3,9,82,loc,13,B,B,ja l] nee bij mij dan net iets rechtsiger dus uh waarschijnlijk is het niet zo,00:32:31.726,1951726,00:32:36.387,1956387,ja nee bij mij dan net iets rechtsiger dus uh waarschijnlijk is het niet zo
+141142,3.9_loc,3,9,82,loc,13,B,B,ja *stutter* uh komen de plaatjes niet overeen,00:32:36.710,1956710,00:32:39.408,1959408,ja uh komen de plaatjes niet overeen
+141142,3.10_ref,3,10,83,ref,2,A,A,um oké deze heeft de piramide aan de bovenkant,00:32:44.023,1964023,00:32:47.684,1967684,um oké deze heeft de piramide aan de bovenkant
+141142,3.10_ref,3,10,83,ref,2,A,A,uh rechts heeft die uh *breath* uh dat grote blok en links inderdaad uh hoe noem je dat? dat kijk uh,00:32:48.036,1968036,00:32:55.573,1975573,uh rechts heeft die uh uh dat grote blok en links inderdaad uh hoe noem je dat dat kijk uh
+141142,3.10_ref,3,10,83,ref,2,A,B,ja dat uh verrekijkertje,00:32:55.576,1975576,00:32:56.936,1976936,ja dat uh verrekijkertje
+141142,3.10_ref,3,10,83,ref,2,A,A,een verrekijkertje dat is het,00:32:56.367,1976367,00:32:58.324,1978324,een verrekijkertje dat is het
+141142,3.10_loc,3,10,84,loc,2,A,A,en um hij staat een stukje rechts van het midden,00:33:00.093,1980093,00:33:03.909,1983909,en um hij staat een stukje rechts van het midden
+141142,3.10_loc,3,10,84,loc,2,A,A,en um en uh hoe heet het? uh onder het midden zeg maar,00:33:04.191,1984191,00:33:10.453,1990453,en um en uh hoe heet het uh onder het midden zeg maar
+141142,3.10_loc,3,10,84,loc,2,A,B,onder het midden,00:33:09.947,1989947,00:33:10.945,1990945,onder het midden
+141142,3.10_loc,3,10,84,loc,2,A,B,in het midden van rechts?,00:33:11.114,1991114,00:33:12.546,1992546,in het midden van rechts
+141142,3.10_loc,3,10,84,loc,2,A,A,uh nee nee echt *stutter* een stukje net stukje aan de rechterkant,00:33:12.891,1992891,00:33:17.783,1997783,uh nee nee echt een stukje net stukje aan de rechterkant
+141142,3.11_ref,3,11,85,ref,11,B,B,het is weer het um kopje met de met de bol in het midden en de twee (ui]),00:33:18.156,1998156,00:33:23.633,2003633,het is weer het um kopje met de met de bol in het midden en de twee
+141142,3.11_ref,3,11,85,ref,11,B,B,de twee kegelvormige uitsteeksels waarvan de één een kegel is en de ander een cilinder,00:33:23.633,2003633,00:33:27.787,2007787,de twee kegelvormige uitsteeksels waarvan de één een kegel is en de ander een cilinder
+141142,3.11_ref,3,11,85,ref,11,B,B,en de ander een blok bedoel ik,00:33:27.798,2007798,00:33:29.383,2009383,en de ander een blok bedoel ik
+141142,3.11_ref,3,11,85,ref,11,B,A,um uh ja dus inderdaad die die uh die twee kegels boven,00:33:30.268,2010268,00:33:38.234,2018234,um uh ja dus inderdaad die die uh die twee kegels boven
+141142,3.11_loc,3,11,86,loc,11,B,B,en hij staat bij mij net iets boven het midden,00:33:41.120,2021120,00:33:45.199,2025199,en hij staat bij mij net iets boven het midden
+141142,3.11_loc,3,11,86,loc,11,B,B,aan de meest linkerkant,00:33:46.117,2026117,00:33:47.905,2027905,aan de meest linkerkant
+141142,3.11_loc,3,11,86,loc,11,B,A,oké bij mij staat die wel echt helemaal bovenaan uh dus dat klopt niet,00:33:48.234,2028234,00:33:52.779,2032779,oké bij mij staat die wel echt helemaal bovenaan uh dus dat klopt niet
+141142,3.11_loc,3,11,86,loc,11,B,B,oké dus klopt niet,00:33:51.264,2031264,00:33:52.905,2032905,oké dus klopt niet
+141142,3.12_ref,3,12,87,ref,6,A,A,uh oké dit is weer die ene met uh met het sprietje aan de bovenkant en de bol met uh met het ding erdoorheen,00:33:53.724,2033724,00:34:01.959,2041959,uh oké dit is weer die ene met uh met het sprietje aan de bovenkant en de bol met uh met het ding erdoorheen
+141142,3.12_loc,3,12,88,loc,6,A,A,uh en hij staat *breath* ongeveer in het midden van de rechterkant van het scherm,00:34:05.055,2045055,00:34:10.075,2050075,uh en hij staat ongeveer in het midden van de rechterkant van het scherm
+141142,3.12_loc,3,12,88,loc,6,A,A,en ongeveer in het midden van de onderkant van het scherm,00:34:10.220,2050220,00:34:13.209,2053209,en ongeveer in het midden van de onderkant van het scherm
+141142,3.12_loc,3,12,88,loc,6,A,B,uh dus bedoel je hij staat rechtsonder voor jou,00:34:15.282,2055282,00:34:17.478,2057478,uh dus bedoel je hij staat rechtsonder voor jou
+141142,3.12_loc,3,12,88,loc,6,A,B,oké ja bij mij dan net niet,00:34:19.274,2059274,00:34:20.978,2060978,oké ja bij mij dan net niet
+141142,3.13_ref,3,13,89,ref,5,B,B,het is weer de ene met uh het uh blok op uh op het uh ding,00:34:22.757,2062757,00:34:27.084,2067084,het is weer de ene met uh het uh blok op uh op het uh ding
+141142,3.13_ref,3,13,89,ref,5,B,B,de twee lampenkappen en de *breath* cilinder op de toblerone,00:34:27.235,2067235,00:34:32.054,2072054,de twee lampenkappen en de cilinder op de toblerone
+141142,3.13_ref,3,13,89,ref,5,B,A,ja oké dat is #één# voor mij,00:34:31.838,2071838,00:34:34.279,2074279,ja oké dat is voor mij
+141142,3.13_loc,3,13,90,loc,5,B,B,en die staat net iets van het uh links van het midden,00:34:35.598,2075598,00:34:39.867,2079867,en die staat net iets van het uh links van het midden
+141142,3.13_loc,3,13,90,loc,5,B,B,en dan helemaal bovenin,00:34:40.016,2080016,00:34:41.367,2081367,en dan helemaal bovenin
+141142,3.14_ref,3,14,91,ref,8,A,A,um oké uh dit is die ene met de strik weer,00:34:43.578,2083578,00:34:47.931,2087931,um oké uh dit is die ene met de strik weer
+141142,3.14_ref,3,14,91,ref,8,A,A,en de ja,00:34:48.525,2088525,00:34:49.776,2089776,en de ja
+141142,3.14_loc,3,14,92,loc,8,A,A,uh ja en hij staat um *smack one's lips* *breath* uh ja ongeveer in het midden van de linkerkant van het scherm,00:34:52.502,2092502,00:34:59.636,2099636,uh ja en hij staat um uh ja ongeveer in het midden van de linkerkant van het scherm
+141142,3.14_loc,3,14,92,loc,8,A,A,en *smack one's lips* um *breath* ja inderdaad ongeveer uh in ieder geval aan de bovenkant uh,00:35:00.369,2100369,00:35:10.148,2110148,en um ja inderdaad ongeveer uh in ieder geval aan de bovenkant uh
+141142,3.14_loc,3,14,92,loc,8,A,A,ja ongeveer in het midden van de bovenkant,00:35:10.314,2110314,00:35:12.500,2112500,ja ongeveer in het midden van de bovenkant
+141142,3.14_loc,3,14,92,loc,8,A,B,staat die van uh linksboven ook ergens in het midden als je dan de linksbovenhoek hebt?,00:35:10.479,2110479,00:35:15.945,2115945,staat die van uh linksboven ook ergens in het midden als je dan de linksbovenhoek hebt
+141142,3.14_loc,3,14,92,loc,8,A,A,uh sorry ik snap niet wat je bedoelt,00:35:16.808,2116808,00:35:19.766,2119766,uh sorry ik snap niet wat je bedoelt
+141142,3.14_loc,3,14,92,loc,8,A,B,als je dan linksboven hebt,00:35:18.549,2118549,00:35:20.636,2120636,als je dan linksboven hebt
+141142,3.14_loc,3,14,92,loc,8,A,B,staat die daarvan in het midden?,00:35:20.812,2120812,00:35:22.559,2122559,staat die daarvan in het midden
+141142,3.14_loc,3,14,92,loc,8,A,A,oh als je zeg maar het h] het stuk van het scherm linksboven hebt,00:35:23.861,2123861,00:35:27.622,2127622,oh als je zeg maar het het stuk van het scherm linksboven hebt
+141142,3.14_loc,3,14,92,loc,8,A,A,ja daar staat die ongeveer in het midden inderdaad ja,00:35:27.648,2127648,00:35:30.123,2130123,ja daar staat die ongeveer in het midden inderdaad ja
+141142,3.14_loc,3,14,92,loc,8,A,B,ja bij mij ook *click of the computer*,00:35:29.090,2129090,00:35:30.367,2130367,ja bij mij ook
+141142,3.15_ref,3,15,93,ref,3,B,B,het is weer die ene in de vorm van het glaasje,00:35:31.679,2131679,00:35:34.142,2134142,het is weer die ene in de vorm van het glaasje
+141142,3.15_ref,3,15,93,ref,3,B,B,met uh d] de blokjes erop,00:35:35.056,2135056,00:35:36.689,2136689,met uh de blokjes erop
+141142,3.15_ref,3,15,93,ref,3,B,B,de driehoekige standaard,00:35:36.819,2136819,00:35:38.455,2138455,de driehoekige standaard
+141142,3.15_ref,3,15,93,ref,3,B,A,oh ja en de en de gedraaide,00:35:41.472,2141472,00:35:43.779,2143779,oh ja en de en de gedraaide
+141142,3.15_ref,3,15,93,ref,3,B,B,gedraaide ja,00:35:43.166,2143166,00:35:44.564,2144564,gedraaide ja
+141142,3.15_ref,3,15,93,ref,3,B,A,ja gedraaide ding oké dat is #tien# *click of the computer*,00:35:43.865,2143865,00:35:46.308,2146308,ja gedraaide ding oké dat is
+141142,3.15_loc,3,15,94,loc,3,B,B,en bij mij staat die onderin,00:35:47.660,2147660,00:35:50.266,2150266,en bij mij staat die onderin
+141142,3.15_loc,3,15,94,loc,3,B,B,links onderin,00:35:50.430,2150430,00:35:51.710,2151710,links onderin
+141142,3.15_loc,3,15,94,loc,3,B,B,in het midden van links,00:35:51.879,2151879,00:35:53.623,2153623,in het midden van links
+141142,3.15_loc,3,15,94,loc,3,B,B,bij jou ook?,00:35:53.864,2153864,00:35:54.659,2154659,bij jou ook
+141142,3.16_ref,3,16,95,ref,14,A,A,uh dit is die met de bol erop,00:35:57.316,2157316,00:36:00.283,2160283,uh dit is die met de bol erop
+141142,3.16_ref,3,16,95,ref,14,A,A,en dat um dat uh die rechthoek ervoor en die twee armpjes,00:36:00.394,2160394,00:36:06.566,2166566,en dat um dat uh die rechthoek ervoor en die twee armpjes
+141142,3.16_loc,3,16,96,loc,14,A,A,uh en hij staat um *breath* een stukje links van de van het midden,00:36:08.988,2168988,00:36:15.198,2175198,uh en hij staat um een stukje links van de van het midden
+141142,3.16_loc,3,16,96,loc,14,A,A,um en ook weer ongeveer in het midden van de bovenkant van het scherm,00:36:15.522,2175522,00:36:20.700,2180700,um en ook weer ongeveer in het midden van de bovenkant van het scherm
+141142,3.16_loc,3,16,96,loc,14,A,A,ongeveer,00:36:21.631,2181631,00:36:22.488,2182488,ongeveer
+141142,3.16_loc,3,16,96,loc,14,A,B,inderdaad bij mij ook *click of the computer*,00:36:22.569,2182569,00:36:23.936,2183936,inderdaad bij mij ook
+141142,4.1_ref,4,1,97,ref,10,B,B,het is weer die ene met de springplank en de bolletjes uh,00:36:24.938,2184938,00:36:28.861,2188861,het is weer die ene met de springplank en de bolletjes uh
+141142,4.1_ref,4,1,97,ref,10,B,B,en de ui] het uitsteeksel met de bolletjes,00:36:29.558,2189558,00:36:31.702,2191702,en de het uitsteeksel met de bolletjes
+141142,4.1_loc,4,1,98,loc,10,B,B,bij mij staat die um is is die helemaal onderin te vinden,00:36:33.484,2193484,00:36:37.205,2197205,bij mij staat die um is is die helemaal onderin te vinden
+141142,4.1_loc,4,1,98,loc,10,B,B,net p] aan aan de linkerkant um links van het midden,00:36:37.770,2197770,00:36:42.210,2202210,net aan aan de linkerkant um links van het midden
+141142,4.1_loc,4,1,98,loc,10,B,A,ja zeg maar als je de linkerkant van het scherm hebt daarvan het midden,00:36:43.014,2203014,00:36:46.893,2206893,ja zeg maar als je de linkerkant van het scherm hebt daarvan het midden
+141142,4.1_loc,4,1,98,loc,10,B,A,dan net iets links daarvan,00:36:46.961,2206961,00:36:48.397,2208397,dan net iets links daarvan
+141142,4.2_ref,4,2,99,ref,15,A,A,um oké dit is die ene met de L-vormige ding aan de zijkant en de en het vierkant er dwars doorheen,00:36:51.313,2211313,00:37:00.412,2220412,um oké dit is die ene met de lvormige ding aan de zijkant en de en het vierkant er dwars doorheen
+141142,4.2_ref,4,2,99,ref,15,A,A,en die twee uh cilindertjes erbovenop,00:37:01.564,2221564,00:37:04.268,2224268,en die twee uh cilindertjes erbovenop
+141142,4.2_loc,4,2,100,loc,15,A,A,uh en hij staat echt net ietsjes recht] rechts van het midden ,00:37:07.609,2227609,00:37:12.106,2232106,uh en hij staat echt net ietsjes rechts van het midden
+141142,4.2_loc,4,2,100,loc,15,A,A,en um ja helemaal onderaan,00:37:12.440,2232440,00:37:15.722,2235722,en um ja helemaal onderaan
+141142,4.2_loc,4,2,100,loc,15,A,B,ja bij mij ook *click of the computer*,00:37:15.263,2235263,00:37:16.563,2236563,ja bij mij ook
+141142,4.3_ref,4,3,101,ref,6,B,B,nou uh dit is dan weer de m] die ene met uh *breath* de spijker door de bol,00:37:19.314,2239314,00:37:24.014,2244014,nou uh dit is dan weer de die ene met uh de spijker door de bol
+141142,4.3_ref,4,3,101,ref,6,B,B,en het flupje bovenop,00:37:25.075,2245075,00:37:26.666,2246666,en het flupje bovenop
+141142,4.3_loc,4,3,102,loc,6,B,B,en bij mij staat die um *breath* net iets boven het midden,00:37:28.910,2248910,00:37:32.873,2252873,en bij mij staat die um net iets boven het midden
+141142,4.3_loc,4,3,102,loc,6,B,B,en iets van het midden van rechts,00:37:33.114,2253114,00:37:35.963,2255963,en iets van het midden van rechts
+141142,4.3_loc,4,3,102,loc,6,B,A,ja ja hij staat bij mij wel ja dat uh dat klopt ja *click of the computer*,00:37:40.551,2260551,00:37:46.839,2266839,ja ja hij staat bij mij wel ja dat uh dat klopt ja
+141142,4.4_ref,4,4,103,ref,1,A,A,uh oké dit is die met het vierkant aan de voorkant,00:37:48.298,2268298,00:37:52.038,2272038,uh oké dit is die met het vierkant aan de voorkant
+141142,4.4_ref,4,4,103,ref,1,A,A,de twee blokkentorens links en die spijker,00:37:52.129,2272129,00:37:54.675,2274675,de twee blokkentorens links en die spijker
+141142,4.4_ref,4,4,103,ref,1,A,B,#D#,00:37:54.721,2274721,00:37:55.379,2275379,
+141142,4.4_loc,4,4,104,loc,1,A,A,en staat net ietsjes links van het midden,00:37:56.876,2276876,00:38:00.140,2280140,en staat net ietsjes links van het midden
+141142,4.4_loc,4,4,104,loc,1,A,A,en net ietsjes boven uh boven het midden,00:38:00.688,2280688,00:38:04.480,2284480,en net ietsjes boven uh boven het midden
+141142,4.4_loc,4,4,104,loc,1,A,B,ja bij mij ook,00:38:04.389,2284389,00:38:05.220,2285220,ja bij mij ook
+141142,4.5_ref,4,5,105,ref,16,B,B,is de het het anker weer uh,00:38:06.330,2286330,00:38:08.489,2288489,is de het het anker weer uh
+141142,4.5_ref,4,5,105,ref,16,B,B,het roer correctie roer,00:38:08.544,2288544,00:38:10.121,2290121,het roer correctie roer
+141142,4.5_ref,4,5,105,ref,16,B,A,uh even kijken waar staat die? daar zo ja,00:38:10.906,2290906,00:38:15.150,2295150,uh even kijken waar staat die daar zo ja
+141142,4.5_ref,4,5,105,ref,16,B,B,en de blokkentoren eraan,00:38:11.008,2291008,00:38:12.467,2292467,en de blokkentoren eraan
+141142,4.5_loc,4,5,106,loc,16,B,B,en bij mij staat die in de staat die *breath* het meest staat die rechtsonder,00:38:17.578,2297578,00:38:23.764,2303764,en bij mij staat die in de staat die het meest staat die rechtsonder
+141142,4.5_loc,4,5,106,loc,16,B,A,rechtsonder oké,00:38:23.841,2303841,00:38:25.666,2305666,rechtsonder oké
+141142,4.5_loc,4,5,106,loc,16,B,B,maar dan wel in de ja net iets onder het midden,00:38:24.719,2304719,00:38:27.574,2307574,maar dan wel in de ja net iets onder het midden
+141142,4.5_loc,4,5,106,loc,16,B,A,ja nee bij mij sta,00:38:25.890,2305890,00:38:27.404,2307404,ja nee bij mij sta
+141142,4.5_loc,4,5,106,loc,16,B,A,ja nee bij mij staat die wel boven het midden dus dat uh *breath* uh klopt niet,00:38:27.977,2307977,00:38:32.842,2312842,ja nee bij mij staat die wel boven het midden dus dat uh uh klopt niet
+141142,4.5_loc,4,5,106,loc,16,B,B,maar wel het meest r] heel rechts,00:38:28.083,2308083,00:38:29.659,2309659,maar wel het meest heel rechts
+141142,4.6_ref,4,6,107,ref,13,A,A,uh oké dit is weer met die diamantjes aan de aan de zijkant en,00:38:33.624,2313624,00:38:37.750,2317750,uh oké dit is weer met die diamantjes aan de aan de zijkant en
+141142,4.6_ref,4,6,107,ref,13,A,B,#P#,00:38:37.258,2317258,00:38:37.945,2317945,
+141142,4.6_loc,4,6,108,loc,13,A,A,en die staat net iets rechts van het midden,00:38:39.077,2319077,00:38:41.806,2321806,en die staat net iets rechts van het midden
+141142,4.6_loc,4,6,108,loc,13,A,A,en ongeveer in het midden van de bovenkant van het scherm,00:38:42.414,2322414,00:38:46.121,2326121,en ongeveer in het midden van de bovenkant van het scherm
+141142,4.6_loc,4,6,108,loc,13,A,B,midden van de bovenkant,00:38:45.785,2325785,00:38:47.422,2327422,midden van de bovenkant
+141142,4.6_loc,4,6,108,loc,13,A,A,ongeveer,00:38:48.756,2328756,00:38:49.907,2329907,ongeveer
+141142,4.6_loc,4,6,108,loc,13,A,B,nee bij mij net niet,00:38:49.891,2329891,00:38:52.848,2332848,nee bij mij net niet
+141142,4.7_ref,4,7,109,ref,12,B,B,het is de de de s] de spijkerbank weer,00:38:54.571,2334571,00:38:57.727,2337727,het is de de de de spijkerbank weer
+141142,4.7_loc,4,7,110,loc,12,B,B,en hij staat *breath* ja uh links,00:39:04.297,2344297,00:39:07.968,2347968,en hij staat ja uh links
+141142,4.7_loc,4,7,110,loc,12,B,B,best wel lin] best wel aan de linkerkant,00:39:08.214,2348214,00:39:10.331,2350331,best wel best wel aan de linkerkant
+141142,4.7_loc,4,7,110,loc,12,B,B,en dan net onder het uh net iets onder het midden,00:39:10.435,2350435,00:39:12.899,2352899,en dan net onder het uh net iets onder het midden
+141142,4.8_ref,4,8,111,ref,7,A,A,oké dit is weer uh het dienblad met de omgekeerde lampenkap erop,00:39:15.184,2355184,00:39:20.297,2360297,oké dit is weer uh het dienblad met de omgekeerde lampenkap erop
+141142,4.8_ref,4,8,111,ref,7,A,A,en de pootjes onder het dienblad,00:39:20.634,2360634,00:39:23.015,2363015,en de pootjes onder het dienblad
+141142,4.8_ref,4,8,111,ref,7,A,B,*searching sound*,00:39:20.934,2360934,00:39:22.042,2362042,
+141142,4.8_ref,4,8,111,ref,7,A,B,#N#,00:39:24.185,2364185,00:39:24.688,2364688,
+141142,4.8_loc,4,8,112,loc,7,A,A,en um hij staat ongeveer in het midden van de linkerkant van het scherm en net iets boven het midden,00:39:26.273,2366273,00:39:32.586,2372586,en um hij staat ongeveer in het midden van de linkerkant van het scherm en net iets boven het midden
+141142,4.8_loc,4,8,112,loc,7,A,B,ja bij mij ook *click of the computer*,00:39:31.990,2371990,00:39:33.315,2373315,ja bij mij ook
+141142,4.9_ref,4,9,113,ref,2,B,B,het is uh dus die ene met de cilinder en de verrekijker,00:39:34.465,2374465,00:39:38.272,2378272,het is uh dus die ene met de cilinder en de verrekijker
+141142,4.9_ref,4,9,113,ref,2,B,A,uh even kijken waar staat die?,00:39:38.976,2378976,00:39:41.707,2381707,uh even kijken waar staat die
+141142,4.9_ref,4,9,113,ref,2,B,A,ja met de piramide zeg maar,00:39:41.826,2381826,00:39:43.566,2383566,ja met de piramide zeg maar
+141142,4.9_loc,4,9,114,loc,2,B,B,en bij mij staat die *breath* helemaal links uh onder,00:39:46.132,2386132,00:39:50.337,2390337,en bij mij staat die helemaal links uh onder
+141142,4.9_loc,4,9,114,loc,2,B,A,uh helemaal links uh bij mij staat die meer in het midden van de linkerkant van het scherm,00:39:50.781,2390781,00:39:56.701,2396701,uh helemaal links uh bij mij staat die meer in het midden van de linkerkant van het scherm
+141142,4.9_loc,4,9,114,loc,2,B,B,maar wel helemaal onderaan?,00:39:56.016,2396016,00:39:57.471,2397471,maar wel helemaal onderaan
+141142,4.9_loc,4,9,114,loc,2,B,A,ja wel helemaal onderaan,00:39:57.306,2397306,00:39:59.026,2399026,ja wel helemaal onderaan
+141142,4.9_loc,4,9,114,loc,2,B,B,en wel linksmidden helemaal onderaan,00:39:58.947,2398947,00:40:01.289,2401289,en wel linksmidden helemaal onderaan
+141142,4.9_loc,4,9,114,loc,2,B,B,ja dan is die eigenlijk wel goed ja,00:40:01.426,2401426,00:40:03.070,2403070,ja dan is die eigenlijk wel goed ja
+141142,4.9_loc,4,9,114,loc,2,B,A,ja dus aan de,00:40:03.278,2403278,00:40:04.347,2404347,ja dus aan de
+141142,4.9_loc,4,9,114,loc,2,B,B,er zit niks meer f] is niks meer tussen,00:40:03.496,2403496,00:40:05.524,2405524,er zit niks meer is niks meer tussen
+141142,4.9_loc,4,9,114,loc,2,B,A,aan de onderkant of?,00:40:05.973,2405973,00:40:07.519,2407519,aan de onderkant of
+141142,4.9_loc,4,9,114,loc,2,B,B,aan de aan de zijkant bedoel ik,00:40:07.475,2407475,00:40:09.302,2409302,aan de aan de zijkant bedoel ik
+141142,4.9_loc,4,9,114,loc,2,B,A,aan de zijkant uh passen er bij mij zouden er bij mij nog twee kopjes tussen passen,00:40:09.331,2409331,00:40:15.107,2415107,aan de zijkant uh passen er bij mij zouden er bij mij nog twee kopjes tussen passen
+141142,4.9_loc,4,9,114,loc,2,B,B,van uh,00:40:11.308,2411308,00:40:12.410,2412410,van uh
+141142,4.9_loc,4,9,114,loc,2,B,B,oké nee dan is het niet uh nee,00:40:13.952,2413952,00:40:16.321,2416321,oké nee dan is het niet uh nee
+141142,4.9_loc,4,9,114,loc,2,B,A,oké dan klopt het niet,00:40:15.971,2415971,00:40:17.672,2417672,oké dan klopt het niet
+141142,4.10_ref,4,10,115,ref,9,A,A,um *smack one's lips* ja deze heeft uh die cirkel daarachter en de en uh en de cilinder aan de linkerkant,00:40:19.145,2419145,00:40:28.828,2428828,um ja deze heeft uh die cirkel daarachter en de en uh en de cilinder aan de linkerkant
+141142,4.10_ref,4,10,115,ref,9,A,B,#C#,00:40:29.402,2429402,00:40:30.132,2430132,
+141142,4.10_loc,4,10,116,loc,9,A,A,en um hij staat uh ongeveer in het midden van de bovenkant van het scherm,00:40:32.275,2432275,00:40:40.229,2440229,en um hij staat uh ongeveer in het midden van de bovenkant van het scherm
+141142,4.10_loc,4,10,116,loc,9,A,A,en ongeveer in het midden van de rechterkant van het scherm,00:40:40.399,2440399,00:40:43.790,2443790,en ongeveer in het midden van de rechterkant van het scherm
+141142,4.10_loc,4,10,116,loc,9,A,B,ja bij mij zit die iets meer tegen het midden aan dus dat is niet zo,00:40:44.333,2444333,00:40:47.284,2447284,ja bij mij zit die iets meer tegen het midden aan dus dat is niet zo
+141142,4.11_ref,4,11,117,ref,14,B,B,het is weer um het bolletje aan de bovenkant,00:40:48.058,2448058,00:40:51.152,2451152,het is weer um het bolletje aan de bovenkant
+141142,4.11_ref,4,11,117,ref,14,B,B,r] met de twee armpjes en de balk ervoor,00:40:51.195,2451195,00:40:54.760,2454760,met de twee armpjes en de balk ervoor
+141142,4.11_loc,4,11,118,loc,14,B,B,en hij staat bij mij ongeveer op het midden,00:41:01.456,2461456,00:41:04.439,2464439,en hij staat bij mij ongeveer op het midden
+141142,4.11_loc,4,11,118,loc,14,B,B,en dan in het midden van uh rechts,00:41:05.125,2465125,00:41:07.927,2467927,en dan in het midden van uh rechts
+141142,4.11_loc,4,11,118,loc,14,B,A,oké nee bij mij zit die wel duidelijk onder de onder het midden,00:41:07.880,2467880,00:41:13.010,2473010,oké nee bij mij zit die wel duidelijk onder de onder het midden
+141142,4.11_loc,4,11,118,loc,14,B,A,d] k] dus dat klopt niet,00:41:13.222,2473222,00:41:14.757,2474757,dus dat klopt niet
+141142,4.12_ref,4,12,119,ref,5,A,A,um oké um *breath* met die balk erop,00:41:15.792,2475792,00:41:19.521,2479521,um oké um met die balk erop
+141142,4.12_ref,4,12,119,ref,5,A,A,en uh en het uitsteeksel met de cilinder en met het cilindertje erop,00:41:19.612,2479612,00:41:23.763,2483763,en uh en het uitsteeksel met de cilinder en met het cilindertje erop
+141142,4.12_ref,4,12,119,ref,5,A,B,is #E# *click of the computer,00:41:22.909,2482909,00:41:24.122,2484122,is click of the computer
+141142,4.12_loc,4,12,120,loc,5,A,A,en hij staat uh iets onder het midden,00:41:25.401,2485401,00:41:29.065,2489065,en hij staat uh iets onder het midden
+141142,4.12_loc,4,12,120,loc,5,A,A,en ongeveer in het midden van de linkerkant van het scherm,00:41:29.214,2489214,00:41:34.123,2494123,en ongeveer in het midden van de linkerkant van het scherm
+141142,4.12_loc,4,12,120,loc,5,A,B,bij mij ook *click of the computer*,00:41:33.991,2493991,00:41:34.915,2494915,bij mij ook
+141142,4.13_ref,4,13,121,ref,8,B,B,het is de strik,00:41:37.705,2497705,00:41:38.961,2498961,het is de strik
+141142,4.13_loc,4,13,122,loc,8,B,B,en hij staat bij mij ja linksboven,00:41:43.524,2503524,00:41:47.285,2507285,en hij staat bij mij ja linksboven
+141142,4.13_loc,4,13,122,loc,8,B,B,in het wel in het midden van links dat wel,00:41:47.431,2507431,00:41:49.415,2509415,in het wel in het midden van links dat wel
+141142,4.13_loc,4,13,122,loc,8,B,A,uh ja dus van de linkerkant van het van de linkerbovenkant van het scherm ongeveer in het midden zeg maar,00:41:51.209,2511209,00:41:58.831,2518831,uh ja dus van de linkerkant van het van de linkerbovenkant van het scherm ongeveer in het midden zeg maar
+141142,4.14_ref,4,14,123,ref,11,A,A,um dit is die met de bol rechts en de twee um uh twee kegels aan de bovenkant die er anders uitzien,00:42:01.056,2521056,00:42:10.328,2530328,um dit is die met de bol rechts en de twee um uh twee kegels aan de bovenkant die er anders uitzien
+141142,4.14_loc,4,14,124,loc,11,A,A,en um net iets links van het midden,00:42:12.064,2532064,00:42:14.799,2534799,en um net iets links van het midden
+141142,4.14_loc,4,14,124,loc,11,A,A,stukje onder het midden,00:42:14.933,2534933,00:42:16.564,2536564,stukje onder het midden
+141142,4.14_loc,4,14,124,loc,11,A,B,ja bij mij ook *click of the computer*,00:42:16.090,2536090,00:42:17.327,2537327,ja bij mij ook
+141142,4.15_ref,4,15,125,ref,4,B,B,uh dit is de lampenkap met de twee uh balken eruit,00:42:19.846,2539846,00:42:22.976,2542976,uh dit is de lampenkap met de twee uh balken eruit
+141142,4.15_ref,4,15,125,ref,4,B,A,uh even kijken,00:42:23.584,2543584,00:42:25.278,2545278,uh even kijken
+141142,4.15_ref,4,15,125,ref,4,B,A,um *smack one's lips* de even kijken hoor,00:42:25.964,2545964,00:42:31.975,2551975,um de even kijken hoor
+141142,4.15_ref,4,15,125,ref,4,B,A,oh ja en dan links ook die uh dingen,00:42:32.588,2552588,00:42:34.934,2554934,oh ja en dan links ook die uh dingen
+141142,4.15_ref,4,15,125,ref,4,B,A,ik moest hem even zoeken waar die stond,00:42:36.207,2556207,00:42:37.890,2557890,ik moest hem even zoeken waar die stond
+141142,4.15_loc,4,15,126,loc,4,B,B,maar wel langs het midden van li] rechts van het midden van links,00:42:42.080,2562080,00:42:46.185,2566185,maar wel langs het midden van rechts van het midden van links
+141142,4.16_ref,4,16,127,ref,3,A,A,dat klopt,00:42:48.808,2568808,00:42:49.730,2569730,dat klopt
+141142,4.16_ref,4,16,127,ref,3,A,A,uh oké dit is weer de gedraaide onderkant met de driehoek eronder,00:42:50.055,2570055,00:42:54.415,2574415,uh oké dit is weer de gedraaide onderkant met de driehoek eronder
+141142,4.16_ref,4,16,127,ref,3,A,B,#L# *click of the computer*,00:42:53.680,2573680,00:42:54.508,2574508,
+141142,4.16_loc,4,16,128,loc,3,A,A,en staat um *smack one's lips* ja echt uh *breath* helemaal rechts,00:42:55.602,2575602,00:43:01.283,2581283,en staat um ja echt uh helemaal rechts
+141142,4.16_loc,4,16,128,loc,3,A,A,en ongeveer in het midden van de bovenkant,00:43:01.361,2581361,00:43:05.287,2585287,en ongeveer in het midden van de bovenkant
+141142,4.16_loc,4,16,128,loc,3,A,B,is het het uh meest is die bij jou de meest rechtsboven uh geplaatst,00:43:05.871,2585871,00:43:10.401,2590401,is het het uh meest is die bij jou de meest rechtsboven uh geplaatst
+141142,4.16_loc,4,16,128,loc,3,A,B,oké bij mij ook *click of the computer*,00:43:10.534,2590534,00:43:11.599,2591599,oké bij mij ook
+141142,5.1_ref,5,1,129,ref,7,B,B,en uh ja het is weer de plank met de lampenkap,00:43:13.226,2593226,00:43:15.696,2595696,en uh ja het is weer de plank met de lampenkap
+141142,5.1_ref,5,1,129,ref,7,B,B,en de twee uh balken eruit,00:43:15.817,2595817,00:43:17.252,2597252,en de twee uh balken eruit
+141142,5.1_ref,5,1,129,ref,7,B,A,dat is #tien#,00:43:18.093,2598093,00:43:19.472,2599472,dat is
+141142,5.1_loc,5,1,130,loc,7,B,B,bij mij staat die in het midden,00:43:19.897,2599897,00:43:22.459,2602459,bij mij staat die in het midden
+141142,5.1_loc,5,1,130,loc,7,B,B,en dan iets iets erboven,00:43:22.618,2602618,00:43:25.624,2605624,en dan iets iets erboven
+141142,5.1_loc,5,1,130,loc,7,B,A,um ja bij mij staat die wel echt,00:43:26.599,2606599,00:43:29.352,2609352,um ja bij mij staat die wel echt
+141142,5.1_loc,5,1,130,loc,7,B,A,best wel best wel uh *breath* hoog aan de bovenkant uh als in de (p]) er zou net niet nog een kopje tussen passen,00:43:29.352,2609352,00:43:37.338,2617338,best wel best wel uh hoog aan de bovenkant uh als in de er zou net niet nog een kopje tussen passen
+141142,5.1_loc,5,1,130,loc,7,B,B,oké dan dan klopt die niet,00:43:33.254,2613254,00:43:34.854,2614854,oké dan dan klopt die niet
+141142,5.2_ref,5,2,131,ref,6,A,A,oké dit is weer het bolletje met het ding erdoorheen en het sprietje,00:43:40.260,2620260,00:43:44.847,2624847,oké dit is weer het bolletje met het ding erdoorheen en het sprietje
+141142,5.2_loc,5,2,132,loc,6,A,A,en hij staat echt net ietsjes rechts van het midden maar echt heel klein beetje,00:43:46.742,2626742,00:43:53.127,2633127,en hij staat echt net ietsjes rechts van het midden maar echt heel klein beetje
+141142,5.2_loc,5,2,132,loc,6,A,A,en uh ja ongeveer in het midden van de onderkant van het scherm,00:43:53.249,2633249,00:43:57.962,2637962,en uh ja ongeveer in het midden van de onderkant van het scherm
+141142,5.2_loc,5,2,132,loc,6,A,B,ja bij mij ook *click of the computer*,00:43:56.981,2636981,00:43:58.068,2638068,ja bij mij ook
+141142,5.3_ref,5,3,133,ref,11,B,B,het is uh die ene weer met die twee kegels erop en die bol aan de rechterkant,00:43:59.469,2639469,00:44:04.018,2644018,het is uh die ene weer met die twee kegels erop en die bol aan de rechterkant
+141142,5.3_ref,5,3,133,ref,11,B,B,en het uh tobleronetje li] aan de linkerkant,00:44:04.326,2644326,00:44:07.306,2647306,en het uh tobleronetje aan de linkerkant
+141142,5.3_loc,5,3,134,loc,11,B,B,en hij staat bij mij aan de r] rechts van het midden,00:44:10.373,2650373,00:44:14.575,2654575,en hij staat bij mij aan de rechts van het midden
+141142,5.3_loc,5,3,134,loc,11,B,B,en boven het midden,00:44:14.721,2654721,00:44:16.165,2656165,en boven het midden
+141142,5.3_loc,5,3,134,loc,11,B,B,dicht bij de m] het midden van rechts,00:44:16.403,2656403,00:44:18.956,2658956,dicht bij de het midden van rechts
+141142,5.3_loc,5,3,134,loc,11,B,B,links van het midden van rechts,00:44:18.995,2658995,00:44:20.307,2660307,links van het midden van rechts
+141142,5.3_loc,5,3,134,loc,11,B,A,um oké nog een keer dus hij staat uh als je de rechterkant van het scherm hebt,00:44:21.245,2661245,00:44:27.109,2667109,um oké nog een keer dus hij staat uh als je de rechterkant van het scherm hebt
+141142,5.3_loc,5,3,134,loc,11,B,A,staa] als je daarvan dan weer het midden neemt staat die net iets naar rechts,00:44:27.612,2667612,00:44:32.307,2672307,als je daarvan dan weer het midden neemt staat die net iets naar rechts
+141142,5.3_loc,5,3,134,loc,11,B,B,iets naar links,00:44:32.499,2672499,00:44:33.490,2673490,iets naar links
+141142,5.3_loc,5,3,134,loc,11,B,A,oh iets naar links oké dan klopt het niet want bij mij staat die *breath* best wel ver naar rechts,00:44:33.398,2673398,00:44:38.531,2678531,oh iets naar links oké dan klopt het niet want bij mij staat die best wel ver naar rechts
+141142,5.4_ref,5,4,135,ref,10,A,A,oké uh dit is weer de springplank en de,00:44:39.325,2679325,00:44:42.922,2682922,oké uh dit is weer de springplank en de
+141142,5.4_ref,5,4,135,ref,10,A,B,springplank *searching sound*,00:44:41.983,2681983,00:44:44.284,2684284,springplank
+141142,5.4_ref,5,4,135,ref,10,A,B,#L#,00:44:44.453,2684453,00:44:44.973,2684973,
+141142,5.4_loc,5,4,136,loc,10,A,A,en hij staat iets rechts van het midden,00:44:45.974,2685974,00:44:48.346,2688346,en hij staat iets rechts van het midden
+141142,5.4_loc,5,4,136,loc,10,A,B,ja bij mij niet hij staat wel wat rechtser,00:44:48.778,2688778,00:44:50.939,2690939,ja bij mij niet hij staat wel wat rechtser
+141142,5.5_ref,5,5,137,ref,9,B,B,um *breath* um d] dus die ene met met de met de met de kegel erop en de cirkel aan de zijkant,00:44:53.095,2693095,00:44:59.425,2699425,um um dus die ene met met de met de met de kegel erop en de cirkel aan de zijkant
+141142,5.5_ref,5,5,137,ref,9,B,A,um die twee kegels erop of?,00:45:00.490,2700490,00:45:04.306,2704306,um die twee kegels erop of
+141142,5.5_ref,5,5,137,ref,9,B,B,eentje,00:45:03.850,2703850,00:45:04.337,2704337,eentje
+141142,5.5_ref,5,5,137,ref,9,B,B,nee eentje maar,00:45:04.367,2704367,00:45:05.133,2705133,nee eentje maar
+141142,5.5_ref,5,5,137,ref,9,B,A,uh even kijken,00:45:05.787,2705787,00:45:08.448,2708448,uh even kijken
+141142,5.5_ref,5,5,137,ref,9,B,A,en dan de cirkel erachter of?,00:45:10.384,2710384,00:45:14.183,2714183,en dan de cirkel erachter of
+141142,5.5_ref,5,5,137,ref,9,B,B,cirkel erachter ja,00:45:13.524,2713524,00:45:14.584,2714584,cirkel erachter ja
+141142,5.5_ref,5,5,137,ref,9,B,A,ja precies en dan links ook nog een cilinder,00:45:14.766,2714766,00:45:17.326,2717326,ja precies en dan links ook nog een cilinder
+141142,5.5_loc,5,5,138,loc,9,B,B,en hij staat bij mij links onderin,00:45:20.262,2720262,00:45:23.821,2723821,en hij staat bij mij links onderin
+141142,5.5_loc,5,5,138,loc,9,B,B,en dan iet] en dan iets uh best wel onderin er staat er eentje nog naast,00:45:24.188,2724188,00:45:30.742,2730742,en dan en dan iets uh best wel onderin er staat er eentje nog naast
+141142,5.5_loc,5,5,138,loc,9,B,B,en dan iets van de en dan rechts van de middellijn van links,00:45:30.925,2730925,00:45:35.851,2735851,en dan iets van de en dan rechts van de middellijn van links
+141142,5.5_loc,5,5,138,loc,9,B,A,nee bij mij staat er kan er niks meer links van staan dus dat uh klopt niet,00:45:38.816,2738816,00:45:43.627,2743627,nee bij mij staat er kan er niks meer links van staan dus dat uh klopt niet
+141142,5.6_ref,5,6,139,ref,4,A,A,oké um omgekeerde lampenkap erop,00:45:43.951,2743951,00:45:47.572,2747572,oké um omgekeerde lampenkap erop
+141142,5.6_ref,5,6,139,ref,4,A,A,met de met de twee rechthoeken rechts en de twee dingetjes,00:45:47.759,2747759,00:45:52.621,2752621,met de met de twee rechthoeken rechts en de twee dingetjes
+141142,5.6_ref,5,6,139,ref,4,A,B,#F#,00:45:50.840,2750840,00:45:51.430,2751430,
+141142,5.6_loc,5,6,140,loc,4,A,A,en hij staat een stukje rechts van het midden,00:45:53.063,2753063,00:45:56.885,2756885,en hij staat een stukje rechts van het midden
+141142,5.6_loc,5,6,140,loc,4,A,A,en um ja uh redelijk onderaan,00:45:57.701,2757701,00:46:02.719,2762719,en um ja uh redelijk onderaan
+141142,5.6_loc,5,6,140,loc,4,A,B,zit zit hij tussen twee andere dingen in?,00:46:03.310,2763310,00:46:06.265,2766265,zit zit hij tussen twee andere dingen in
+141142,5.6_loc,5,6,140,loc,4,A,B,ja bij mij ook *click of the computer*,00:46:08.668,2768668,00:46:09.688,2769688,ja bij mij ook
+141142,5.7_ref,5,7,141,ref,13,B,B,het is het uh kopje met de diamantjes aan de zijkant,00:46:10.957,2770957,00:46:13.629,2773629,het is het uh kopje met de diamantjes aan de zijkant
+141142,5.7_loc,5,7,142,loc,13,B,B,en hij staat uh *breath* in het midden en dan best wel bovenaan,00:46:16.853,2776853,00:46:21.350,2781350,en hij staat uh in het midden en dan best wel bovenaan
+141142,5.7_loc,5,7,142,loc,13,B,A,um oh nee bij mij staat die echt net iets boven het midden dus dat uh klopt niet,00:46:22.539,2782539,00:46:29.915,2789915,um oh nee bij mij staat die echt net iets boven het midden dus dat uh klopt niet
+141142,5.8_ref,5,8,143,ref,12,A,A,um *breath* even kijken dit is weer die uh omgu die um die gekantelde bank met de spijker erop,00:46:31.583,2791583,00:46:41.542,2801542,um even kijken dit is weer die uh omgu die um die gekantelde bank met de spijker erop
+141142,5.8_ref,5,8,143,ref,12,A,A,en de cirkel,00:46:41.646,2801646,00:46:42.659,2802659,en de cirkel
+141142,5.8_loc,5,8,144,loc,12,A,A,en staat in het midden van de linkerkant,00:46:43.966,2803966,00:46:47.646,2807646,en staat in het midden van de linkerkant
+141142,5.8_loc,5,8,144,loc,12,A,A,en in het midden qua hoogte,00:46:47.737,2807737,00:46:49.910,2809910,en in het midden qua hoogte
+141142,5.8_loc,5,8,144,loc,12,A,B,ja bij mij ook *click of the computer*,00:46:49.505,2809505,00:46:50.636,2810636,ja bij mij ook
+141142,5.9_ref,5,9,145,ref,1,B,B,het is weer de de spijker het vie] het platte vierkant en de blokkentorens,00:46:51.746,2811746,00:46:56.781,2816781,het is weer de de spijker het het platte vierkant en de blokkentorens
+141142,5.9_ref,5,9,145,ref,1,B,A,dat is #één# *click of the computer*,00:47:01.197,2821197,00:47:02.352,2822352,dat is
+141142,5.9_loc,5,9,146,loc,1,B,B,en hij staat net iets r] rechts van het midden,00:47:03.267,2823267,00:47:08.003,2828003,en hij staat net iets rechts van het midden
+141142,5.9_loc,5,9,146,loc,1,B,B,en dan ook ja t] qua hoogte ook in het midden,00:47:08.081,2828081,00:47:10.936,2830936,en dan ook ja qua hoogte ook in het midden
+141142,5.9_loc,5,9,146,loc,1,B,A,um ja bij mij staat die wel be] ook best redelijk dicht bij het midden van de rechterkant,00:47:12.070,2832070,00:47:21.238,2841238,um ja bij mij staat die wel ook best redelijk dicht bij het midden van de rechterkant
+141142,5.9_loc,5,9,146,loc,1,B,A,ja nee dan klopt dat wel *click of the computer*,00:47:22.748,2842748,00:47:24.234,2844234,ja nee dan klopt dat wel
+141142,5.10_ref,5,10,147,ref,8,A,A,um de dit is de strik weer,00:47:25.351,2845351,00:47:28.797,2848797,um de dit is de strik weer
+141142,5.10_ref,5,10,147,ref,8,A,B,de strik,00:47:28.700,2848700,00:47:29.417,2849417,de strik
+141142,5.10_ref,5,10,147,ref,8,A,B,en die staat #D#,00:47:29.453,2849453,00:47:30.887,2850887,en die staat
+141142,5.10_loc,5,10,148,loc,8,A,A,en uh inderdaad ongeveer aan de in het midden van de linkerkant,00:47:32.471,2852471,00:47:38.015,2858015,en uh inderdaad ongeveer aan de in het midden van de linkerkant
+141142,5.10_loc,5,10,148,loc,8,A,B,ja bij mij zit die f] zit die uh helemaal de linksonder dus dat wordt hem niet,00:47:39.293,2859293,00:47:43.386,2863386,ja bij mij zit die zit die uh helemaal de linksonder dus dat wordt hem niet
+141142,5.11_ref,5,11,149,ref,15,B,B,het is weer die ene met het ja met het um vierkantje i] *breath* in het midden,00:47:44.112,2864112,00:47:49.993,2869993,het is weer die ene met het ja met het um vierkantje in het midden
+141142,5.11_ref,5,11,149,ref,15,B,B,die i] die d] ja d] die twee cilindertjes erop en het L-vormige uitsteeksel links,00:47:50.026,2870026,00:47:54.821,2874821,die die ja die twee cilindertjes erop en het lvormige uitsteeksel links
+141142,5.11_loc,5,11,150,loc,15,B,B,mij zit die best wel rechts,00:47:57.596,2877596,00:47:59.916,2879916,mij zit die best wel rechts
+141142,5.11_loc,5,11,150,loc,15,B,B,iets boven het midden,00:48:00.383,2880383,00:48:01.666,2881666,iets boven het midden
+141142,5.11_loc,5,11,150,loc,15,B,A,iets boven het midden nee dat klopt niet,00:48:01.804,2881804,00:48:04.030,2884030,iets boven het midden nee dat klopt niet
+141142,5.11_loc,5,11,150,loc,15,B,A,bij mij zit die eronder,00:48:04.095,2884095,00:48:05.292,2885292,bij mij zit die eronder
+141142,5.12_ref,5,12,151,ref,14,A,A,oké dit is weer het bolletje erop de twee armpjes aan de zijkant en de blok ervoor,00:48:06.161,2886161,00:48:12.207,2892207,oké dit is weer het bolletje erop de twee armpjes aan de zijkant en de blok ervoor
+141142,5.12_loc,5,12,152,loc,14,A,A,en zit net uh als je de rechterkant van het scherm hebt,00:48:13.660,2893660,00:48:18.114,2898114,en zit net uh als je de rechterkant van het scherm hebt
+141142,5.12_loc,5,12,152,loc,14,A,A,net ietsjes rechts van het midden daarvan,00:48:18.309,2898309,00:48:21.200,2901200,net ietsjes rechts van het midden daarvan
+141142,5.12_loc,5,12,152,loc,14,A,A,en dan ongeveer in het midden qua hoogte net ietsjes hoger dan het midden,00:48:21.746,2901746,00:48:27.306,2907306,en dan ongeveer in het midden qua hoogte net ietsjes hoger dan het midden
+141142,5.12_loc,5,12,152,loc,14,A,B,op de middellijn?,00:48:26.346,2906346,00:48:27.352,2907352,op de middellijn
+141142,5.12_loc,5,12,152,loc,14,A,B,dus uh op de middellijn,00:48:30.699,2910699,00:48:32.381,2912381,dus uh op de middellijn
+141142,5.13_ref,5,13,153,ref,5,B,B,het is die ene weer met het blokje op de het blokje erop en de *breath* lampenkappen aan de zijkant,00:48:34.190,2914190,00:48:40.841,2920841,het is die ene weer met het blokje op de het blokje erop en de lampenkappen aan de zijkant
+141142,5.13_ref,5,13,153,ref,5,B,A,mmm even kijken,00:48:42.315,2922315,00:48:44.155,2924155,mmm even kijken
+141142,5.13_ref,5,13,153,ref,5,B,B,met balkje erop,00:48:43.970,2923970,00:48:45.242,2925242,met balkje erop
+141142,5.13_ref,5,13,153,ref,5,B,A,met die cilinder op de toblerone *laugh*,00:48:51.525,2931525,00:48:54.183,2934183,met die cilinder op de toblerone
+141142,5.13_loc,5,13,154,loc,5,B,B,hij staat best wel onderin,00:48:57.645,2937645,00:48:59.877,2939877,hij staat best wel onderin
+141142,5.13_loc,5,13,154,loc,5,B,B,links en ongeveer in het uh op het uh midden van rechts,00:49:01.128,2941128,00:49:05.921,2945921,links en ongeveer in het uh op het uh midden van rechts
+141142,5.13_loc,5,13,154,loc,5,B,A,ja aan de rechterkant van het scherm links van dat midden,00:49:06.801,2946801,00:49:10.116,2950116,ja aan de rechterkant van het scherm links van dat midden
+141142,5.13_loc,5,13,154,loc,5,B,A,dat klopt,00:49:11.692,2951692,00:49:12.290,2952290,dat klopt
+141142,5.14_ref,5,14,155,ref,16,A,A,uh oké dit is weer de de kegels van het roer en de blokkentoren aan de rechterkant,00:49:14.796,2954796,00:49:20.487,2960487,uh oké dit is weer de de kegels van het roer en de blokkentoren aan de rechterkant
+141142,5.14_loc,5,14,156,loc,16,A,A,en um als je de rechterkant van het scherm hebt,00:49:22.553,2962553,00:49:26.034,2966034,en um als je de rechterkant van het scherm hebt
+141142,5.14_loc,5,14,156,loc,16,A,A,daarvan het midden staat die net ietsjes rechts daarvan,00:49:26.073,2966073,00:49:29.204,2969204,daarvan het midden staat die net ietsjes rechts daarvan
+141142,5.14_loc,5,14,156,loc,16,A,A,en ja re] uh,00:49:30.107,2970107,00:49:32.164,2972164,en ja uh
+141142,5.14_loc,5,14,156,loc,16,A,B,bij mij staat die helemaal rechts dus uh *click of the computer* dat gaat niet op,00:49:31.241,2971241,00:49:35.572,2975572,bij mij staat die helemaal rechts dus uh dat gaat niet op
+141142,5.14_loc,5,14,156,loc,16,A,A,dat klopt niet,00:49:34.009,2974009,00:49:34.985,2974985,dat klopt niet
+141142,5.15_ref,5,15,157,ref,3,B,B,het glaasje met de gedraaide onderkant,00:49:35.928,2975928,00:49:39.966,2979966,het glaasje met de gedraaide onderkant
+141142,5.15_ref,5,15,157,ref,3,B,B,en het driehoekje aan de onderkant,00:49:40.070,2980070,00:49:41.577,2981577,en het driehoekje aan de onderkant
+141142,5.15_loc,5,15,158,loc,3,B,B,en hij staat in het midden,00:49:44.330,2984330,00:49:46.053,2986053,en hij staat in het midden
+141142,5.15_loc,5,15,158,loc,3,B,B,maar dan iets naar onder,00:49:46.594,2986594,00:49:48.802,2988802,maar dan iets naar onder
+141142,5.15_loc,5,15,158,loc,3,B,A,oké dus niet,00:49:49.376,2989376,00:49:51.110,2991110,oké dus niet
+141142,5.15_loc,5,15,158,loc,3,B,B,m] links links links van het midden en dan iets daaronder,00:49:49.584,2989584,00:49:53.042,2993042,links links links van het midden en dan iets daaronder
+141142,5.15_loc,5,15,158,loc,3,B,A,links van het midden wel,00:49:52.716,2992716,00:49:54.489,2994489,links van het midden wel
+141142,5.15_loc,5,15,158,loc,3,B,A,en dan iets daaronder ja dat klopt,00:49:55.386,2995386,00:49:57.016,2997016,en dan iets daaronder ja dat klopt
+141142,5.16_ref,5,16,159,ref,2,A,A,oké dit is weer de piramide erop,00:49:57.610,2997610,00:50:00.198,3000198,oké dit is weer de piramide erop
+141142,5.16_ref,5,16,159,ref,2,A,B,piramide,00:49:59.910,2999910,00:50:00.618,3000618,piramide
+141142,5.16_ref,5,16,159,ref,2,A,A,en de uitkijk uh f] verrekijkertje,00:50:00.339,3000339,00:50:04.634,3004634,en de uitkijk uh verrekijkertje
+141142,5.16_loc,5,16,160,loc,2,A,A,en uh hij staat helemaal linksboven eigenlijk,00:50:06.129,3006129,00:50:10.154,3010154,en uh hij staat helemaal linksboven eigenlijk
+141142,5.16_loc,5,16,160,loc,2,A,B,ja bij mij ook ,00:50:09.225,3009225,00:50:10.572,3010572,ja bij mij ook
+141142,6.1_ref,6,1,161,ref,10,B,B,het is uh de springplank weer,00:50:11.956,3011956,00:50:14.014,3014014,het is uh de springplank weer
+141142,6.1_ref,6,1,161,ref,10,B,B,met de knoppen,00:50:14.145,3014145,00:50:15.686,3015686,met de knoppen
+141142,6.1_loc,6,1,162,loc,10,B,B,en hij staat in het midden,00:50:20.200,3020200,00:50:22.668,3022668,en hij staat in het midden
+141142,6.1_loc,6,1,162,loc,10,B,B,en dan best wel onderin,00:50:23.185,3023185,00:50:26.402,3026402,en dan best wel onderin
+141142,6.1_loc,6,1,162,loc,10,B,B,net niet onderin maar wel in het midden van de de onderkant,00:50:26.925,3026925,00:50:30.692,3030692,net niet onderin maar wel in het midden van de de onderkant
+141142,6.1_loc,6,1,162,loc,10,B,A,zou er nog een kopje onder onder passen?,00:50:29.202,3029202,00:50:32.404,3032404,zou er nog een kopje onder onder passen
+141142,6.1_loc,6,1,162,loc,10,B,B,er staat nog er past nog één kopje onder ja,00:50:31.737,3031737,00:50:34.036,3034036,er staat nog er past nog één kopje onder ja
+141142,6.1_loc,6,1,162,loc,10,B,A,oké dan ja dan klopt het wel,00:50:33.840,3033840,00:50:37.050,3037050,oké dan ja dan klopt het wel
+141142,6.2_ref,6,2,163,ref,11,A,A,de bol aan de rechterkant,00:50:41.303,3041303,00:50:43.238,3043238,de bol aan de rechterkant
+141142,6.2_ref,6,2,163,ref,11,A,A,en dan die twee kegels er erbovenop,00:50:43.619,3043619,00:50:46.312,3046312,en dan die twee kegels er erbovenop
+141142,6.2_ref,6,2,163,ref,11,A,B,*searching sound*,00:50:46.503,3046503,00:50:48.059,3048059,
+141142,6.2_ref,6,2,163,ref,11,A,A,die er anders uitzien,00:50:47.483,3047483,00:50:49.065,3049065,die er anders uitzien
+141142,6.2_ref,6,2,163,ref,11,A,B,#J#,00:50:49.809,3049809,00:50:50.433,3050433,
+141142,6.2_loc,6,2,164,loc,11,A,A,en uh in het midden van de rechterkant,00:50:52.498,3052498,00:50:55.365,3055365,en uh in het midden van de rechterkant
+141142,6.2_loc,6,2,164,loc,11,A,A,en ook ongeveer in het midden van de bovenkant,00:50:55.627,3055627,00:50:59.115,3059115,en ook ongeveer in het midden van de bovenkant
+141142,6.3_ref,6,3,165,ref,8,B,B,het is een strik,00:51:04.070,3064070,00:51:05.201,3065201,het is een strik
+141142,6.3_loc,6,3,166,loc,8,B,B,hij staat in het midden en dan uiterst links,00:51:07.939,3067939,00:51:12.018,3072018,hij staat in het midden en dan uiterst links
+141142,6.3_loc,6,3,166,loc,8,B,A,nee bij mij staat die in het midden van de linkerkant van het scherm,00:51:13.654,3073654,00:51:17.676,3077676,nee bij mij staat die in het midden van de linkerkant van het scherm
+141142,6.3_loc,6,3,166,loc,8,B,A,uh dus dat klopt niet oké,00:51:18.071,3078071,00:51:19.727,3079727,uh dus dat klopt niet oké
+141142,6.4_ref,6,4,167,ref,7,A,A,um *smack one's lips* uh dit is weer het uh het dienblad met de omgekeerde uh lampenkap erop,00:51:20.349,3080349,00:51:27.846,3087846,um uh dit is weer het uh het dienblad met de omgekeerde uh lampenkap erop
+141142,6.4_ref,6,4,167,ref,7,A,A,en de pootjes aan de onderkant van het dienblad,00:51:28.002,3088002,00:51:31.129,3091129,en de pootjes aan de onderkant van het dienblad
+141142,6.4_ref,6,4,167,ref,7,A,B,#D#,00:51:30.120,3090120,00:51:30.689,3090689,
+141142,6.4_loc,6,4,168,loc,7,A,A,en dan *breath* staat die uh best wel ver naar rechts,00:51:32.138,3092138,00:51:36.935,3096935,en dan staat die uh best wel ver naar rechts
+141142,6.4_loc,6,4,168,loc,7,A,A,en um ja stukje boven boven het midden,00:51:37.383,3097383,00:51:42.078,3102078,en um ja stukje boven boven het midden
+141142,6.4_loc,6,4,168,loc,7,A,B,oké h] helemaal bovenaan?,00:51:42.292,3102292,00:51:44.120,3104120,oké helemaal bovenaan
+141142,6.4_loc,6,4,168,loc,7,A,B,of dat nog net niet?,00:51:44.389,3104389,00:51:45.551,3105551,of dat nog net niet
+141142,6.4_loc,6,4,168,loc,7,A,A,niet helemaal bovenaan er staat wel echt nog een kopje boven,00:51:44.614,3104614,00:51:48.290,3108290,niet helemaal bovenaan er staat wel echt nog een kopje boven
+141142,6.5_ref,6,5,169,ref,4,B,B,het is de lampenkap met de twee balken,00:51:49.639,3109639,00:51:52.932,3112932,het is de lampenkap met de twee balken
+141142,6.5_ref,6,5,169,ref,4,B,A,mmm *smack one's lips* even kijken,00:51:53.674,3113674,00:51:57.406,3117406,mmm even kijken
+141142,6.5_ref,6,5,169,ref,4,B,A,dat is uh dat is #zes#,00:51:59.921,3119921,00:52:02.616,3122616,dat is uh dat is
+141142,6.5_loc,6,5,170,loc,4,B,B,en hij staat *breath* ja op de middellijn,00:52:03.453,3123453,00:52:08.574,3128574,en hij staat ja op de middellijn
+141142,6.5_loc,6,5,170,loc,4,B,B,en dan f] van de middellijn iets naar links,00:52:08.715,3128715,00:52:11.711,3131711,en dan van de middellijn iets naar links
+141142,6.6_ref,6,6,171,ref,3,A,A,um *breath* deze dit is weer die met de gedraaide onderkant en de en de blokken erop,00:52:16.508,3136508,00:52:23.206,3143206,um deze dit is weer die met de gedraaide onderkant en de en de blokken erop
+141142,6.6_ref,6,6,171,ref,3,A,B,gedraaide onderkant #F# *click of the computer*,00:52:20.858,3140858,00:52:22.759,3142759,gedraaide onderkant
+141142,6.6_loc,6,6,172,loc,3,A,A,en um iets rechts van het midden,00:52:23.365,3143365,00:52:26.461,3146461,en um iets rechts van het midden
+141142,6.6_loc,6,6,172,loc,3,A,A,en een stukje boven het midden,00:52:26.584,3146584,00:52:28.636,3148636,en een stukje boven het midden
+141142,6.6_loc,6,6,172,loc,3,A,B,nee oké bij mij staat die juist aan de linkerkant,00:52:28.504,3148504,00:52:30.619,3150619,nee oké bij mij staat die juist aan de linkerkant
+141142,6.6_loc,6,6,172,loc,3,A,B,dus dat wordt hem niet,00:52:30.736,3150736,00:52:31.701,3151701,dus dat wordt hem niet
+141142,6.7_ref,6,7,173,ref,14,B,B,uh twee armpjes balletjes en de balk ervoor,00:52:32.263,3152263,00:52:35.742,3155742,uh twee armpjes balletjes en de balk ervoor
+141142,6.7_ref,6,7,173,ref,14,B,B,en het balletje erop,00:52:38.010,3158010,00:52:39.253,3159253,en het balletje erop
+141142,6.7_loc,6,7,174,loc,14,B,B,hij staat bij mij net iets onder het midden en uiterst rechts,00:52:41.322,3161322,00:52:45.134,3165134,hij staat bij mij net iets onder het midden en uiterst rechts
+141142,6.8_ref,6,8,175,ref,13,A,A,uh dit zijn weer de diamantjes aan de zijkant,00:52:47.670,3167670,00:52:50.833,3170833,uh dit zijn weer de diamantjes aan de zijkant
+141142,6.8_ref,6,8,175,ref,13,A,B,diamantjes dat is #L# *click of the computer*,00:52:49.893,3169893,00:52:51.332,3171332,diamantjes dat is
+141142,6.8_loc,6,8,176,loc,13,A,A,en dan um best wel ver bovenaan,00:52:52.052,3172052,00:52:56.038,3176038,en dan um best wel ver bovenaan
+141142,6.8_loc,6,8,176,loc,13,A,B,nee bij mij niet,00:52:56.098,3176098,00:52:57.453,3177453,nee bij mij niet
+141142,6.9_ref,6,9,177,ref,2,B,B,het is de de piramide ero] en de ui] en de verrekijker,00:53:00.378,3180378,00:53:05.026,3185026,het is de de piramide en de en de verrekijker
+141142,6.9_loc,6,9,178,loc,2,B,B,bij mij staat die net iets onder het midden,00:53:09.178,3189178,00:53:11.254,3191254,bij mij staat die net iets onder het midden
+141142,6.9_loc,6,9,178,loc,2,B,B,en aan de l] r] rechts van de van het midden van rechts,00:53:12.554,3192554,00:53:17.541,3197541,en aan de rechts van de van het midden van rechts
+141142,6.10_ref,6,10,179,ref,9,A,A,uh oké dit is weer de cirkel daarachter,00:53:19.810,3199810,00:53:23.150,3203150,uh oké dit is weer de cirkel daarachter
+141142,6.10_ref,6,10,179,ref,9,A,A,en links de cilinder,00:53:23.249,3203249,00:53:25.001,3205001,en links de cilinder
+141142,6.10_ref,6,10,179,ref,9,A,B,#C#,00:53:25.976,3205976,00:53:26.463,3206463,
+141142,6.10_loc,6,10,180,loc,9,A,A,en um helemaal bovenaan,00:53:27.974,3207974,00:53:31.012,3211012,en um helemaal bovenaan
+141142,6.10_loc,6,10,180,loc,9,A,A,um in het midden van de rechterkant net iets rechts daarvan,00:53:31.125,3211125,00:53:36.191,3216191,um in het midden van de rechterkant net iets rechts daarvan
+141142,6.11_ref,6,11,181,ref,6,B,B,uh het is die ene weer met uh de spijker door de bol,00:53:39.949,3219949,00:53:42.835,3222835,uh het is die ene weer met uh de spijker door de bol
+141142,6.11_loc,6,11,182,loc,6,B,B,en hij staat in het midden van rechts en dan ook nog in het midden van boven,00:53:49.748,3229748,00:53:58.178,3238178,en hij staat in het midden van rechts en dan ook nog in het midden van boven
+141142,6.11_loc,6,11,182,loc,6,B,A,nee bij mij staat die echt net iets boven de bovenkant of de middellijn dus *breath* klopt niet,00:53:59.109,3239109,00:54:05.466,3245466,nee bij mij staat die echt net iets boven de bovenkant of de middellijn dus klopt niet
+141142,6.12_ref,6,12,183,ref,1,A,A,um vierkant aan de voorkant de twee blokkentorens links en het spijkertje erop,00:54:06.007,3246007,00:54:12.087,3252087,um vierkant aan de voorkant de twee blokkentorens links en het spijkertje erop
+141142,6.12_ref,6,12,183,ref,1,A,B,*searching sound* even zoeken,00:54:13.259,3253259,00:54:15.446,3255446,even zoeken
+141142,6.12_ref,6,12,183,ref,1,A,B,#B#,00:54:15.775,3255775,00:54:16.564,3256564,
+141142,6.12_loc,6,12,184,loc,1,A,A,en um net iets rechts van het midden,00:54:17.915,3257915,00:54:22.332,3262332,en um net iets rechts van het midden
+141142,6.12_loc,6,12,184,loc,1,A,A,um en best wel aan de onderkant,00:54:22.935,3262935,00:54:25.984,3265984,um en best wel aan de onderkant
+141142,6.12_loc,6,12,184,loc,1,A,B,ja bij mij ook *click of the computer*,00:54:25.419,3265419,00:54:26.889,3266889,ja bij mij ook
+141142,6.13_ref,6,13,185,ref,16,B,B,het roer,00:54:28.284,3268284,00:54:29.359,3269359,het roer
+141142,6.13_loc,6,13,186,loc,16,B,B,en hij staat in de ja bij mij in de meest *breath* het meest rechts] nee linksboven linksboven,00:54:35.106,3275106,00:54:42.923,3282923,en hij staat in de ja bij mij in de meest het meest nee linksboven linksboven
+141142,6.13_loc,6,13,186,loc,16,B,A,linksboven oké,00:54:42.709,3282709,00:54:44.429,3284429,linksboven oké
+141142,6.13_loc,6,13,186,loc,16,B,A,maar zou er nog links daarvan nog net wel een kopje passen of niet?,00:54:44.558,3284558,00:54:49.589,3289589,maar zou er nog links daarvan nog net wel een kopje passen of niet
+141142,6.13_loc,6,13,186,loc,16,B,A,niet oké,00:54:49.693,3289693,00:54:50.846,3290846,niet oké
+141142,6.13_loc,6,13,186,loc,16,B,B,zit nog een ruimte tussen maar niet genoeg voor nog een kopje,00:54:49.751,3289751,00:54:52.181,3292181,zit nog een ruimte tussen maar niet genoeg voor nog een kopje
+141142,6.14_ref,6,14,187,ref,5,A,A,ja oké uh de balk erbovenop,00:55:01.584,3301584,00:55:04.084,3304084,ja oké uh de balk erbovenop
+141142,6.14_ref,6,14,187,ref,5,A,B,balk erbovenop *searching sound*,00:55:04.105,3304105,00:55:05.776,3305776,balk erbovenop
+141142,6.14_ref,6,14,187,ref,5,A,A,en de toblerone met de cilinder uh erop,00:55:04.884,3304884,00:55:08.608,3308608,en de toblerone met de cilinder uh erop
+141142,6.14_loc,6,14,188,loc,5,A,A,en um ja eigenlijk helemaal links uh links in de hoek onder,00:55:10.532,3310532,00:55:15.840,3315840,en um ja eigenlijk helemaal links uh links in de hoek onder
+141142,6.14_loc,6,14,188,loc,5,A,B,ja bij mij ook,00:55:15.597,3315597,00:55:16.862,3316862,ja bij mij ook
+141142,6.15_ref,6,15,189,ref,12,B,B,het is de bank met de met de spijker,00:55:17.634,3317634,00:55:20.077,3320077,het is de bank met de met de spijker
+141142,6.15_loc,6,15,190,loc,12,B,B,en hij staat *breath* nou ja als je dan de linksonderhoek hebt,00:55:25.658,3325658,00:55:30.614,3330614,en hij staat nou ja als je dan de linksonderhoek hebt
+141142,6.15_loc,6,15,190,loc,12,B,B,dan staat die daarvan in het midden,00:55:31.067,3331067,00:55:32.538,3332538,dan staat die daarvan in het midden
+141142,6.15_loc,6,15,190,loc,12,B,A,nee bij mij staat die helemaal links ongeveer in het midden van het scherm dus dat,00:55:32.991,3332991,00:55:37.649,3337649,nee bij mij staat die helemaal links ongeveer in het midden van het scherm dus dat
+141142,6.16_ref,6,16,191,ref,15,A,A,uh oké um dit is de L-vormige linkerkant met de met de vierkant erdoorheen,00:55:39.152,3339152,00:55:47.597,3347597,uh oké um dit is de lvormige linkerkant met de met de vierkant erdoorheen
+141142,6.16_ref,6,16,191,ref,15,A,B,L-vormig,00:55:43.754,3343754,00:55:44.935,3344935,lvormig
+141142,6.16_ref,6,16,191,ref,15,A,B,dat is #N# *click of the computer*,00:55:47.600,3347600,00:55:48.409,3348409,dat is
+141142,6.16_loc,6,16,192,loc,15,A,A,en hij staat net iets rechts,00:55:49.311,3349311,00:55:51.442,3351442,en hij staat net iets rechts
+141142,6.16_loc,6,16,192,loc,15,A,A,en helemaal bovenaan,00:55:52.087,3352087,00:55:53.809,3353809,en helemaal bovenaan
+141142,6.16_loc,6,16,192,loc,15,A,B,ja bij mij ook *click of the computer*,00:55:53.134,3353134,00:55:54.361,3354361,ja bij mij ook

@@ -1,0 +1,1382 @@
+pair,trial,round,trial_nr,trial_id,task,target,director,participant,speech,onset,onset_msec,offset,offset_msec,speech_clean
+123124,1.1_ref,1,1,1,ref,9,B,A,holy shit,00:00:55.610,55610,00:00:56.298,56298,holy shit
+123124,1.1_ref,1,1,1,ref,9,B,B,um,00:00:56.521,56521,00:00:57.536,57536,um
+123124,1.1_ref,1,1,1,ref,9,B,A,dat zijn er veel meer *laugh*,00:00:57.092,57092,00:00:58.128,58128,dat zijn er veel meer
+123124,1.1_ref,1,1,1,ref,9,B,A,jij hebt er één?,00:00:58.349,58349,00:00:58.955,58955,jij hebt er één
+123124,1.1_ref,1,1,1,ref,9,B,B,ja ik heb een uh een vierkantje,00:00:59.036,59036,00:01:01.291,61291,ja ik heb een uh een vierkantje
+123124,1.1_ref,1,1,1,ref,9,B,A,(oh),00:00:59.531,59531,00:00:59.830,59830,
+123124,1.1_ref,1,1,1,ref,9,B,B,uh hoe ga ik hem uitleggen?,00:01:01.736,61736,00:01:03.466,63466,uh hoe ga ik hem uitleggen
+123124,1.1_ref,1,1,1,ref,9,B,B,het is in ieder geval een beetje Pinokkio-style,00:01:03.500,63500,00:01:05.369,65369,het is in ieder geval een beetje pinokkiostyle
+123124,1.1_ref,1,1,1,ref,9,B,A,ja,00:01:05.601,65601,00:01:06.130,66130,ja
+123124,1.1_ref,1,1,1,ref,9,B,B,zo'n een emmertje met een cilindertje,00:01:05.615,65615,00:01:07.923,67923,zon een emmertje met een cilindertje
+123124,1.1_ref,1,1,1,ref,9,B,B,en dan daarboven nog een soort omgekeerd kegeltje,00:01:08.432,68432,00:01:11.487,71487,en dan daarboven nog een soort omgekeerd kegeltje
+123124,1.1_ref,1,1,1,ref,9,B,A,omgekeerd kegeltje,00:01:12.288,72288,00:01:13.626,73626,omgekeerd kegeltje
+123124,1.1_ref,1,1,1,ref,9,B,B,een omgekeerd kegeltje,00:01:13.352,73352,00:01:14.588,74588,een omgekeerd kegeltje
+123124,1.1_ref,1,1,1,ref,9,B,B,um en aan de achterkant zit nog een cirkel,00:01:15.006,75006,00:01:17.558,77558,um en aan de achterkant zit nog een cirkel
+123124,1.1_ref,1,1,1,ref,9,B,B,niet een 3D-cirkel zeg maar gewoon een cirkelvormig dingetje,00:01:17.625,77625,00:01:20.483,80483,niet een 3dcirkel zeg maar gewoon een cirkelvormig dingetje
+123124,1.1_ref,1,1,1,ref,9,B,A,uh *breath* ja,00:01:21.648,81648,00:01:25.574,85574,uh ja
+123124,1.1_ref,1,1,1,ref,9,B,B,ja?,00:01:25.661,85661,00:01:26.311,86311,ja
+123124,1.1_ref,1,1,1,ref,9,B,A,denk dat ik het weet,00:01:26.101,86101,00:01:27.343,87343,denk dat ik het weet
+123124,1.1_ref,1,1,1,ref,9,B,A,is het zit h] heeft die onderop een soort sik ook?,00:01:27.725,87725,00:01:30.404,90404,is het zit heeft die onderop een soort sik ook
+123124,1.1_ref,1,1,1,ref,9,B,A,of niet?,00:01:30.772,90772,00:01:31.475,91475,of niet
+123124,1.1_ref,1,1,1,ref,9,B,B,uh ja j] hij staat op een soort plateautje een dun smal plateautje,00:01:31.058,91058,00:01:34.813,94813,uh ja hij staat op een soort plateautje een dun smal plateautje
+123124,1.1_ref,1,1,1,ref,9,B,A,ja precies en aan de *breath* linkerkant steekt er iets uit,00:01:34.315,94315,00:01:38.405,98405,ja precies en aan de linkerkant steekt er iets uit
+123124,1.1_ref,1,1,1,ref,9,B,B,aan de rech] nou nee aan d] niet echt iets dat aan de zijkant uitsteekt meer omhoog alsof die een soort van *breath* sprietje op zijn hoofd heeft,00:01:39.798,99798,00:01:47.619,107619,aan de nou nee aan niet echt iets dat aan de zijkant uitsteekt meer omhoog alsof die een soort van sprietje op zijn hoofd heeft
+123124,1.1_ref,1,1,1,ref,9,B,A,alleen een sprietje op zijn hoofd?,00:01:48.730,108730,00:01:50.060,110060,alleen een sprietje op zijn hoofd
+123124,1.1_ref,1,1,1,ref,9,B,B,ja,00:01:50.300,110300,00:01:50.764,110764,ja
+123124,1.1_ref,1,1,1,ref,9,B,A,huh?,00:01:51.409,111409,00:01:51.886,111886,huh
+123124,1.1_ref,1,1,1,ref,9,B,A,echt?,00:01:53.404,113404,00:01:53.981,113981,echt
+123124,1.1_ref,1,1,1,ref,9,B,A,wacht,00:01:54.231,114231,00:01:54.753,114753,wacht
+123124,1.1_ref,1,1,1,ref,9,B,B,oké i] i] ik doe het nog een ik zal het nog een keer zeggen een emmertje,00:01:54.808,114808,00:01:57.540,117540,oké ik doe het nog een ik zal het nog een keer zeggen een emmertje
+123124,1.1_ref,1,1,1,ref,9,B,A,ja,00:01:56.163,116163,00:01:56.589,116589,ja
+123124,1.1_ref,1,1,1,ref,9,B,A,ja,00:01:57.776,117776,00:01:58.233,118233,ja
+123124,1.1_ref,1,1,1,ref,9,B,B,en aan de linkerkant uh steekt er een soort cilinder uit,00:01:57.879,117879,00:02:02.217,122217,en aan de linkerkant uh steekt er een soort cilinder uit
+123124,1.1_ref,1,1,1,ref,9,B,A,ja ja ja oké ja nee dan he] dan heb ik hem,00:02:02.058,122058,00:02:04.051,124051,ja ja ja oké ja nee dan dan heb ik hem
+123124,1.1_ref,1,1,1,ref,9,B,B,als een soort neus,00:02:02.494,122494,00:02:03.777,123777,als een soort neus
+123124,1.1_ref,1,1,1,ref,9,B,B,ja?,00:02:04.081,124081,00:02:04.673,124673,ja
+123124,1.1_ref,1,1,1,ref,9,B,A,ja,00:02:04.099,124099,00:02:04.413,124413,ja
+123124,1.1_ref,1,1,1,ref,9,B,A,ja,00:02:04.752,124752,00:02:05.029,125029,ja
+123124,1.1_ref,1,1,1,ref,9,B,A,check,00:02:05.676,125676,00:02:06.304,126304,check
+123124,1.1_ref,1,1,1,ref,9,B,B,oké,00:02:05.676,125676,00:02:06.344,126344,oké
+123124,1.1_ref,1,1,1,ref,9,B,A,en een sprietje zo en een cirkeltje achterop,00:02:06.608,126608,00:02:08.875,128875,en een sprietje zo en een cirkeltje achterop
+123124,1.1_ref,1,1,1,ref,9,B,B,ja een cirkeltje aan de achterkant,00:02:09.043,129043,00:02:10.517,130517,ja een cirkeltje aan de achterkant
+123124,1.1_ref,1,1,1,ref,9,B,A,ja,00:02:09.750,129750,00:02:10.209,130209,ja
+123124,1.1_ref,1,1,1,ref,9,B,A,#dertien#,00:02:10.816,130816,00:02:11.452,131452,
+123124,1.1_ref,1,1,1,ref,9,B,A,en dan moet ik drukken toch?,00:02:11.586,131586,00:02:12.774,132774,en dan moet ik drukken toch
+123124,1.1_ref,1,1,1,ref,9,B,B,ja dan moet jij drukken,00:02:12.730,132730,00:02:14.160,134160,ja dan moet jij drukken
+123124,1.1_loc,1,1,2,loc,9,B,A,oké,00:02:16.052,136052,00:02:16.744,136744,oké
+123124,1.1_loc,1,1,2,loc,9,B,B,uh op welke plek die staat,00:02:16.647,136647,00:02:18.470,138470,uh op welke plek die staat
+123124,1.1_loc,1,1,2,loc,9,B,A,hmhm,00:02:18.288,138288,00:02:18.808,138808,hmhm
+123124,1.1_loc,1,1,2,loc,9,B,B,um in het midden st] hij staat eigenlijk best wel in het midden,00:02:18.956,138956,00:02:21.693,141693,um in het midden hij staat eigenlijk best wel in het midden
+123124,1.1_loc,1,1,2,loc,9,B,A,hmhm,00:02:21.675,141675,00:02:22.205,142205,hmhm
+123124,1.1_loc,1,1,2,loc,9,B,B,en dan een beetje naar onder,00:02:21.721,141721,00:02:23.067,143067,en dan een beetje naar onder
+123124,1.1_loc,1,1,2,loc,9,B,B,niet helemaal op de onderste rij maar eentje daarboven,00:02:23.229,143229,00:02:26.349,146349,niet helemaal op de onderste rij maar eentje daarboven
+123124,1.1_loc,1,1,2,loc,9,B,A,ja,00:02:26.857,146857,00:02:27.350,147350,ja
+123124,1.1_loc,1,1,2,loc,9,B,B,dan in het midden,00:02:27.360,147360,00:02:28.077,148077,dan in het midden
+123124,1.1_loc,1,1,2,loc,9,B,A,dan zit die op hetzelfde,00:02:27.935,147935,00:02:29.060,149060,dan zit die op hetzelfde
+123124,1.2_ref,1,2,3,ref,6,A,B,nou vertel,00:02:31.384,151384,00:02:32.258,152258,nou vertel
+123124,1.2_ref,1,2,3,ref,6,A,A,oké *breath* uh hij heeft het is weer zo'n sprietje,00:02:32.451,152451,00:02:35.746,155746,oké uh hij heeft het is weer zon sprietje
+123124,1.2_ref,1,2,3,ref,6,A,A,um en hij heeft het een soort neus maar dan met een piercing erdoorheen zeg maar,00:02:36.053,156053,00:02:40.411,160411,um en hij heeft het een soort neus maar dan met een piercing erdoorheen zeg maar
+123124,1.2_ref,1,2,3,ref,6,A,A,een hele gekke piercing met aan één kant een,00:02:40.898,160898,00:02:44.078,164078,een hele gekke piercing met aan één kant een
+123124,1.2_ref,1,2,3,ref,6,A,B,oh ja alsof er een bloemetje doorheen zit,00:02:43.175,163175,00:02:45.460,165460,oh ja alsof er een bloemetje doorheen zit
+123124,1.2_ref,1,2,3,ref,6,A,A,ja kun je ook wel zeggen denk ik,00:02:45.464,165464,00:02:47.214,167214,ja kun je ook wel zeggen denk ik
+123124,1.2_ref,1,2,3,ref,6,A,B,ja,00:02:46.036,166036,00:02:46.494,166494,ja
+123124,1.2_ref,1,2,3,ref,6,A,B,uh dan weet ik het dan is het uh #F#,00:02:47.123,167123,00:02:49.537,169537,uh dan weet ik het dan is het uh
+123124,1.2_ref,1,2,3,ref,6,A,A,oké,00:02:50.071,170071,00:02:50.380,170380,oké
+123124,1.2_loc,1,2,4,loc,6,A,A,en hij zit zeg maar qua hoogte zit die in het midden,00:02:51.954,171954,00:02:55.616,175616,en hij zit zeg maar qua hoogte zit die in het midden
+123124,1.2_loc,1,2,4,loc,6,A,A,en hij staat meer naar rechts,00:02:56.244,176244,00:02:58.346,178346,en hij staat meer naar rechts
+123124,1.2_loc,1,2,4,loc,6,A,A,um *breath* ik zou zeggen derde rij van rechts ongeveer,00:02:58.727,178727,00:03:02.854,182854,um ik zou zeggen derde rij van rechts ongeveer
+123124,1.2_loc,1,2,4,loc,6,A,B,dus niet niet helemaal aan de rechterkant,00:03:02.735,182735,00:03:04.838,184838,dus niet niet helemaal aan de rechterkant
+123124,1.2_loc,1,2,4,loc,6,A,A,nee niet helemaal aan de rechterkant,00:03:04.445,184445,00:03:05.792,185792,nee niet helemaal aan de rechterkant
+123124,1.2_loc,1,2,4,loc,6,A,B,oké dan staat die niet op dezelfde plek dan moet ik op rood drukken toch?,00:03:05.918,185918,00:03:08.955,188955,oké dan staat die niet op dezelfde plek dan moet ik op rood drukken toch
+123124,1.2_loc,1,2,4,loc,6,A,A,nee,00:03:09.811,189811,00:03:10.341,190341,nee
+123124,1.2_loc,1,2,4,loc,6,A,A,volgens mij fuck *laugh* volgens mij niet,00:03:10.523,190523,00:03:12.768,192768,volgens mij fuck volgens mij niet
+123124,1.2_loc,1,2,4,loc,6,A,B,nee? *laugh*,00:03:11.053,191053,00:03:12.170,192170,nee
+123124,1.2_loc,1,2,4,loc,6,A,A,nee dan moet je toch op uh geel drukken,00:03:12.778,192778,00:03:14.456,194456,nee dan moet je toch op uh geel drukken
+123124,1.2_loc,1,2,4,loc,6,A,B,of moet ik dan op geel drukken?,00:03:13.938,193938,00:03:15.305,195305,of moet ik dan op geel drukken
+123124,1.2_loc,1,2,4,loc,6,A,A,dat dacht ik wel,00:03:15.286,195286,00:03:16.196,196196,dat dacht ik wel
+123124,1.2_loc,1,2,4,loc,6,A,B,oké hopelijk grijpt zij in als dat niet zo is,00:03:16.860,196860,00:03:19.271,199271,oké hopelijk grijpt zij in als dat niet zo is
+123124,1.2_loc,1,2,4,loc,6,A,A,ik heb namelijk wel net op rood geduwd namelijk,00:03:19.620,199620,00:03:21.512,201512,ik heb namelijk wel net op rood geduwd namelijk
+123124,1.2_loc,1,2,4,loc,6,A,B,oké nee dan doe ik gewoon geel doen we consequent,00:03:21.174,201174,00:03:23.150,203150,oké nee dan doe ik gewoon geel doen we consequent
+123124,1.2_loc,1,2,4,loc,6,A,A,ja,00:03:22.405,202405,00:03:22.844,202844,ja
+123124,1.2_loc,1,2,4,loc,6,A,A,precies,00:03:23.188,203188,00:03:23.668,203668,precies
+123124,1.2_loc,1,2,4,loc,6,A,B,um *breath* het ja het doet mij een bee] ja um ja het doet mij denken aan een soort olifantje maar dan weet ik natuurlijk niet of het jou daaraan doet denken,00:03:23.867,203867,00:03:32.132,212132,um het ja het doet mij een ja um ja het doet mij denken aan een soort olifantje maar dan weet ik natuurlijk niet of het jou daaraan doet denken
+123124,1.3_ref,1,3,5,ref,15,B,A,omdat twee,00:03:32.073,212073,00:03:33.326,213326,omdat twee
+123124,1.3_ref,1,3,5,ref,15,B,B,nee hij heeft uit ja uh e] echt zo'n slurf aan de voorkant,00:03:33.645,213645,00:03:37.087,217087,nee hij heeft uit ja uh echt zon slurf aan de voorkant
+123124,1.3_ref,1,3,5,ref,15,B,A,ja,00:03:37.459,217459,00:03:38.068,218068,ja
+123124,1.3_ref,1,3,5,ref,15,B,B,um en dan lijkt het net alsof die zo zeg maar een armpje op houdt,00:03:37.880,217880,00:03:41.247,221247,um en dan lijkt het net alsof die zo zeg maar een armpje op houdt
+123124,1.3_ref,1,3,5,ref,15,B,B,en dan bovenop staan nog twee hele kleine cilindertjes,00:03:42.180,222180,00:03:44.785,224785,en dan bovenop staan nog twee hele kleine cilindertjes
+123124,1.3_ref,1,3,5,ref,15,B,A,bovenop twee hele kleine cilindertjes,00:03:44.765,224765,00:03:46.900,226900,bovenop twee hele kleine cilindertjes
+123124,1.3_ref,1,3,5,ref,15,B,B,naast elkaar,00:03:47.548,227548,00:03:48.507,228507,naast elkaar
+123124,1.3_ref,1,3,5,ref,15,B,A,oh ja en is zit er ook een vierkant ding onder beetje nou niet helemaal onder maar een beetje daa],00:03:47.866,227866,00:03:54.518,234518,oh ja en is zit er ook een vierkant ding onder beetje nou niet helemaal onder maar een beetje
+123124,1.3_ref,1,3,5,ref,15,B,B,ja er zit een soort vierkant ding i],00:03:51.179,231179,00:03:53.540,233540,ja er zit een soort vierkant ding
+123124,1.3_ref,1,3,5,ref,15,B,B,ja,00:03:54.096,234096,00:03:54.464,234464,ja
+123124,1.3_ref,1,3,5,ref,15,B,A,ja erdoorheen ja oké dan weet ik welke het is,00:03:54.570,234570,00:03:56.588,236588,ja erdoorheen ja oké dan weet ik welke het is
+123124,1.3_ref,1,3,5,ref,15,B,A,het is #zes#,00:03:56.983,236983,00:03:58.073,238073,het is
+123124,1.3_loc,1,3,6,loc,15,B,B,um en dit figuurtje staat uh helemaal bovenin,00:04:00.782,240782,00:04:04.478,244478,um en dit figuurtje staat uh helemaal bovenin
+123124,1.3_loc,1,3,6,loc,15,B,A,nja,00:04:04.615,244615,00:04:05.203,245203,nja
+123124,1.3_loc,1,3,6,loc,15,B,B,en dan uh vanaf het midden *breath* naar rechts,00:04:05.104,245104,00:04:08.990,248990,en dan uh vanaf het midden naar rechts
+123124,1.3_loc,1,3,6,loc,15,B,A,beetje naar rechts,00:04:09.402,249402,00:04:10.266,250266,beetje naar rechts
+123124,1.3_loc,1,3,6,loc,15,B,B,een beetje naar rechts,00:04:09.956,249956,00:04:11.103,251103,een beetje naar rechts
+123124,1.3_loc,1,3,6,loc,15,B,A,ja dan staat die op dezelfde plek,00:04:12.159,252159,00:04:13.623,253623,ja dan staat die op dezelfde plek
+123124,1.4_ref,1,4,7,ref,14,A,A,oké um *breath* bovenop zit een bolletje,00:04:16.669,256669,00:04:20.710,260710,oké um bovenop zit een bolletje
+123124,1.4_ref,1,4,7,ref,14,A,A,en er staat een er is een nog een hele smalle maar wel lange ja,00:04:21.558,261558,00:04:28.738,268738,en er staat een er is een nog een hele smalle maar wel lange ja
+123124,1.4_ref,1,4,7,ref,14,A,A,paal een paaltje eigenlijk die ervoor staat en twee cilinders steken eigenlijk aan de s],00:04:28.738,268738,00:04:33.227,273227,paal een paaltje eigenlijk die ervoor staat en twee cilinders steken eigenlijk aan de
+123124,1.4_ref,1,4,7,ref,14,A,B,hmhm,00:04:29.771,269771,00:04:30.351,270351,hmhm
+123124,1.4_ref,1,4,7,ref,14,A,B,ja,00:04:31.962,271962,00:04:32.370,272370,ja
+123124,1.4_ref,1,4,7,ref,14,A,B,zeg maar poppetje alsof die iets gaat omhelzen,00:04:32.516,272516,00:04:34.734,274734,zeg maar poppetje alsof die iets gaat omhelzen
+123124,1.4_ref,1,4,7,ref,14,A,A,ja nou ja inderdaad,00:04:35.032,275032,00:04:36.793,276793,ja nou ja inderdaad
+123124,1.4_ref,1,4,7,ref,14,A,B,zoiets ja oké nee dan is het uh is het #D#,00:04:35.331,275331,00:04:38.006,278006,zoiets ja oké nee dan is het uh is het
+123124,1.4_ref,1,4,7,ref,14,A,A,ja,00:04:36.829,276829,00:04:37.091,277091,ja
+123124,1.4_loc,1,4,8,loc,14,A,A,oké en hij staat midden,00:04:39.551,279551,00:04:40.779,280779,oké en hij staat midden
+123124,1.4_loc,1,4,8,loc,14,A,A,um even kijken,00:04:41.368,281368,00:04:43.440,283440,um even kijken
+123124,1.4_loc,1,4,8,loc,14,A,A,en dan helemaal onderin en een beetje naar links,00:04:43.492,283492,00:04:45.779,285779,en dan helemaal onderin en een beetje naar links
+123124,1.4_loc,1,4,8,loc,14,A,B,ja,00:04:45.792,285792,00:04:46.167,286167,ja
+123124,1.4_loc,1,4,8,loc,14,A,B,dan staat die op dezelfde plek dus dat is rood,00:04:46.215,286215,00:04:48.703,288703,dan staat die op dezelfde plek dus dat is rood
+123124,1.4_loc,1,4,8,loc,14,A,A,rood ja,00:04:48.190,288190,00:04:49.104,289104,rood ja
+123124,1.4_loc,1,4,8,loc,14,A,B,ja,00:04:48.723,288723,00:04:49.003,289003,ja
+123124,1.5_ref,1,5,9,ref,13,B,A,ik hoop dat we het goed doen,00:04:50.972,290972,00:04:51.808,291808,ik hoop dat we het goed doen
+123124,1.5_ref,1,5,9,ref,13,B,B,um *breath* *smack one's lips* *breath/laugh* is aan de voorkant zit een cirkeltje er zit een soort van *breath*,00:04:51.157,291157,00:04:57.224,297224,um is aan de voorkant zit een cirkeltje er zit een soort van
+123124,1.5_ref,1,5,9,ref,13,B,B,uh aan allebei de kanten drie aan elkaar geplakte diamantjes,00:04:57.224,297224,00:05:01.378,301378,uh aan allebei de kanten drie aan elkaar geplakte diamantjes
+123124,1.5_ref,1,5,9,ref,13,B,A,ja ja ja ja,00:04:59.937,299937,00:05:00.873,300873,ja ja ja ja
+123124,1.5_ref,1,5,9,ref,13,B,A,ik weet al,00:05:01.007,301007,00:05:01.530,301530,ik weet al
+123124,1.5_ref,1,5,9,ref,13,B,B,oké,00:05:01.503,301503,00:05:02.168,302168,oké
+123124,1.5_ref,1,5,9,ref,13,B,A,#vijf#,00:05:02.214,302214,00:05:02.873,302873,
+123124,1.5_loc,1,5,10,loc,13,B,B,um vanaf het midden staat die naar links,00:05:05.969,305969,00:05:10.613,310613,um vanaf het midden staat die naar links
+123124,1.5_loc,1,5,10,loc,13,B,A,hmhm,00:05:10.683,310683,00:05:11.014,311014,hmhm
+123124,1.5_loc,1,5,10,loc,13,B,B,maar dan een beetje in het midden dus niet helemaal aan de buitenkant ook niet helemaal aan de binnenkant,00:05:10.963,310963,00:05:14.377,314377,maar dan een beetje in het midden dus niet helemaal aan de buitenkant ook niet helemaal aan de binnenkant
+123124,1.5_loc,1,5,10,loc,13,B,B,en dan iets naar onder,00:05:14.656,314656,00:05:16.208,316208,en dan iets naar onder
+123124,1.5_loc,1,5,10,loc,13,B,A,mmm nee dan staat die niet op (dezelfde) plek,00:05:16.839,316839,00:05:18.616,318616,mmm nee dan staat die niet op plek
+123124,1.5_loc,1,5,10,loc,13,B,B,oké,00:05:18.371,318371,00:05:18.960,318960,oké
+123124,1.5_loc,1,5,10,loc,13,B,A,nee,00:05:19.131,319131,00:05:19.473,319473,nee
+123124,1.6_ref,1,6,11,ref,16,A,A,oké uh hier steekt echt aan alle kanten iets uit,00:05:22.019,322019,00:05:25.001,325001,oké uh hier steekt echt aan alle kanten iets uit
+123124,1.6_ref,1,6,11,ref,16,A,A,um *smack one's lips* boven en naar links het zijn een beetje van die uh *breath* ja wat zijn het? soort joysticks of zo waar je aan kan zitten,00:05:25.230,325230,00:05:34.275,334275,um boven en naar links het zijn een beetje van die uh ja wat zijn het soort joysticks of zo waar je aan kan zitten
+123124,1.6_ref,1,6,11,ref,16,A,A,uh en naar rechts steekt één of andere ja wat is het? blokje,00:05:34.797,334797,00:05:39.690,339690,uh en naar rechts steekt één of andere ja wat is het blokje
+123124,1.6_ref,1,6,11,ref,16,A,B,(oh),00:05:36.102,336102,00:05:36.522,336522,
+123124,1.6_ref,1,6,11,ref,16,A,B,een soort blokkentoren,00:05:39.722,339722,00:05:40.936,340936,een soort blokkentoren
+123124,1.6_ref,1,6,11,ref,16,A,A,ja inderdaad een blokkentoren,00:05:40.808,340808,00:05:42.279,342279,ja inderdaad een blokkentoren
+123124,1.6_ref,1,6,11,ref,16,A,B,oké,00:05:41.235,341235,00:05:42.032,342032,oké
+123124,1.6_ref,1,6,11,ref,16,A,B,dan is het #E#,00:05:42.362,342362,00:05:43.610,343610,dan is het
+123124,1.6_loc,1,6,12,loc,16,A,A,en hij staat bij mij midden *breath* en dan rechts,00:05:46.240,346240,00:05:49.438,349438,en hij staat bij mij midden en dan rechts
+123124,1.6_loc,1,6,12,loc,16,A,A,bijna helemaal rechts,00:05:50.290,350290,00:05:51.428,351428,bijna helemaal rechts
+123124,1.6_loc,1,6,12,loc,16,A,B,niet hij staat niet een beetje omhoog,00:05:52.735,352735,00:05:54.237,354237,niet hij staat niet een beetje omhoog
+123124,1.6_loc,1,6,12,loc,16,A,A,nee,00:05:54.145,354145,00:05:54.455,354455,nee
+123124,1.6_loc,1,6,12,loc,16,A,B,oké n],00:05:54.445,354445,00:05:55.190,355190,oké
+123124,1.6_loc,1,6,12,loc,16,A,A,nnn *breath* ja wat is een beetje?,00:05:54.518,354518,00:05:57.143,357143,nnn ja wat is een beetje
+123124,1.6_loc,1,6,12,loc,16,A,B,nee niet mer] echt merkbaar,00:05:57.019,357019,00:05:59.353,359353,nee niet echt merkbaar
+123124,1.6_loc,1,6,12,loc,16,A,A,nee nee nee nee,00:05:58.832,358832,00:06:00.009,360009,nee nee nee nee
+123124,1.6_loc,1,6,12,loc,16,A,B,oké,00:05:59.612,359612,00:06:00.338,360338,oké
+123124,1.6_loc,1,6,12,loc,16,A,A,nee,00:06:00.271,360271,00:06:00.616,360616,nee
+123124,1.6_loc,1,6,12,loc,16,A,B,dan is het niet hetzelfde dus dan is het rood,00:06:00.620,360620,00:06:02.927,362927,dan is het niet hetzelfde dus dan is het rood
+123124,1.6_loc,1,6,12,loc,16,A,A,uh,00:06:03.278,363278,00:06:03.867,363867,uh
+123124,1.7_ref,1,7,13,ref,11,B,A,nnn (nee) dat is geel *breath* volgens mij,00:06:04.580,364580,00:06:07.716,367716,nnn dat is geel volgens mij
+123124,1.7_ref,1,7,13,ref,11,B,B,nee? oh,00:06:04.880,364880,00:06:06.485,366485,nee oh
+123124,1.7_ref,1,7,13,ref,11,B,B,oké um *breath* nou we gaan gewoon verder *laugh*,00:06:07.522,367522,00:06:10.590,370590,oké um nou we gaan gewoon verder
+123124,1.7_ref,1,7,13,ref,11,B,A,ja we gaan inderdaad gewoon verder,00:06:10.197,370197,00:06:11.696,371696,ja we gaan inderdaad gewoon verder
+123124,1.7_ref,1,7,13,ref,11,B,B,um *breath* uh nou dit lijkt uh echt z] uh zeg maar een poppetje met zo'n grote neus er zit zo'n voorop zo'n grote bolle cirkel,00:06:10.648,370648,00:06:19.440,379440,um uh nou dit lijkt uh echt uh zeg maar een poppetje met zon grote neus er zit zon voorop zon grote bolle cirkel
+123124,1.7_ref,1,7,13,ref,11,B,A,ja,00:06:19.586,379586,00:06:20.100,380100,ja
+123124,1.7_ref,1,7,13,ref,11,B,B,alleen dan zonder piercing erdoorheen dus boven een blo] dingetje,00:06:19.888,379888,00:06:24.134,384134,alleen dan zonder piercing erdoorheen dus boven een dingetje
+123124,1.7_ref,1,7,13,ref,11,B,A,ja,00:06:21.214,381214,00:06:21.698,381698,ja
+123124,1.7_ref,1,7,13,ref,11,B,A,ja,00:06:22.821,382821,00:06:23.242,383242,ja
+123124,1.7_ref,1,7,13,ref,11,B,A,ik heb hem al,00:06:24.008,384008,00:06:24.600,384600,ik heb hem al
+123124,1.7_ref,1,7,13,ref,11,B,A,#veertien#,00:06:24.806,384806,00:06:25.486,385486,
+123124,1.7_loc,1,7,14,loc,11,B,B,um staat in het midden,00:06:28.395,388395,00:06:31.807,391807,um staat in het midden
+123124,1.7_loc,1,7,14,loc,11,B,B,en dan een beetje naar onder,00:06:31.953,391953,00:06:33.488,393488,en dan een beetje naar onder
+123124,1.7_loc,1,7,14,loc,11,B,A,hmhm,00:06:33.393,393393,00:06:33.810,393810,hmhm
+123124,1.7_loc,1,7,14,loc,11,B,B,en dan één stapje naar rechts,00:06:33.771,393771,00:06:35.528,395528,en dan één stapje naar rechts
+123124,1.7_loc,1,7,14,loc,11,B,A,ja,00:06:36.057,396057,00:06:36.418,396418,ja
+123124,1.7_loc,1,7,14,loc,11,B,A,dat is dezelfde plek dus rood,00:06:36.581,396581,00:06:38.351,398351,dat is dezelfde plek dus rood
+123124,1.7_loc,1,7,14,loc,11,B,B,oh ja ja ja *laugh*,00:06:38.241,398241,00:06:39.725,399725,oh ja ja ja
+123124,1.8_ref,1,8,15,ref,8,A,A,oké,00:06:40.261,400261,00:06:40.724,400724,oké
+123124,1.8_ref,1,8,15,ref,8,A,A,um ,00:06:41.285,401285,00:06:43.051,403051,um
+123124,1.8_ref,1,8,15,ref,8,A,A,oeh uh ja ook een soort Pinokkio (Pinokko) Pinokkio omdat het heeft zo'n pilaartje zo steekt zo naar rechts een beetje uit,00:06:43.051,403051,00:06:51.889,411889,oeh uh ja ook een soort pinokkio pinokkio omdat het heeft zon pilaartje zo steekt zo naar rechts een beetje uit
+123124,1.8_ref,1,8,15,ref,8,A,A,uh en hij heeft één of ander heel gek hoedje,00:06:52.588,412588,00:06:54.924,414924,uh en hij heeft één of ander heel gek hoedje
+123124,1.8_ref,1,8,15,ref,8,A,A,die ja het is een soort vierkantje die echt in hem zit also] alsof het een ja,00:06:55.812,415812,00:07:01.897,421897,die ja het is een soort vierkantje die echt in hem zit alsof het een ja
+123124,1.8_ref,1,8,15,ref,8,A,B,met uh aan allebei de kanten twee blokkentorens?,00:07:01.271,421271,00:07:03.866,423866,met uh aan allebei de kanten twee blokkentorens
+123124,1.8_ref,1,8,15,ref,8,A,A,ja,00:07:02.691,422691,00:07:03.205,423205,ja
+123124,1.8_ref,1,8,15,ref,8,A,A,ja,00:07:03.478,423478,00:07:03.951,423951,ja
+123124,1.8_ref,1,8,15,ref,8,A,B,oké dan is het #M#,00:07:04.151,424151,00:07:05.465,425465,oké dan is het
+123124,1.8_loc,1,8,16,loc,8,A,A,en hij staat een heel klein beetje naar beneden en dan *breath* midden links zou ik zeggen,00:07:07.411,427411,00:07:12.869,432869,en hij staat een heel klein beetje naar beneden en dan midden links zou ik zeggen
+123124,1.8_loc,1,8,16,loc,8,A,B,uh even ruimtelijk inzicht doen,00:07:17.661,437661,00:07:19.565,439565,uh even ruimtelijk inzicht doen
+123124,1.8_loc,1,8,16,loc,8,A,B,en hij staat bij mij wel ie] ze] net iets hoger dan het midden en dan,00:07:21.212,441212,00:07:25.027,445027,en hij staat bij mij wel net iets hoger dan het midden en dan
+123124,1.8_loc,1,8,16,loc,8,A,A,nee hij staat niet hoger dan het midden dat sowieso niet,00:07:24.793,444793,00:07:26.994,446994,nee hij staat niet hoger dan het midden dat sowieso niet
+123124,1.8_loc,1,8,16,loc,8,A,B,oké nee dan is het niet goed dus dan is het geel,00:07:26.568,446568,00:07:29.287,449287,oké nee dan is het niet goed dus dan is het geel
+123124,1.8_loc,1,8,16,loc,8,A,A,ja,00:07:29.084,449084,00:07:29.623,449623,ja
+123124,1.8_loc,1,8,16,loc,8,A,B,ja oké *breath/laugh*,00:07:29.443,449443,00:07:30.383,450383,ja oké
+123124,1.9_ref,1,9,17,ref,3,B,B,um nou dit lijkt wel een beetje (zeg maar een) poppetje wat zo met de armpjes omhoog staat op een g] soort gedraaide *breath* gedraaide balk,00:07:31.599,451599,00:07:38.981,458981,um nou dit lijkt wel een beetje poppetje wat zo met de armpjes omhoog staat op een soort gedraaide gedraaide balk
+123124,1.9_ref,1,9,17,ref,3,B,A,oh ja,00:07:39.676,459676,00:07:40.788,460788,oh ja
+123124,1.9_ref,1,9,17,ref,3,B,B,het is een soort beker,00:07:39.691,459691,00:07:41.011,461011,het is een soort beker
+123124,1.9_ref,1,9,17,ref,3,B,A,een soort beker ja,00:07:40.916,460916,00:07:41.797,461797,een soort beker ja
+123124,1.9_ref,1,9,17,ref,3,B,B,ja,00:07:41.380,461380,00:07:41.750,461750,ja
+123124,1.9_ref,1,9,17,ref,3,B,A,#vier#,00:07:41.978,461978,00:07:42.434,462434,
+123124,1.9_loc,1,9,18,loc,3,B,B,uh hij staat helemaal uh rechtsboven in de hoek,00:07:44.650,464650,00:07:49.244,469244,uh hij staat helemaal uh rechtsboven in de hoek
+123124,1.9_loc,1,9,18,loc,3,B,A,helemaal rechtsboven in de hoek?,00:07:50.463,470463,00:07:51.793,471793,helemaal rechtsboven in de hoek
+123124,1.9_loc,1,9,18,loc,3,B,B,ja,00:07:52.246,472246,00:07:52.640,472640,ja
+123124,1.9_loc,1,9,18,loc,3,B,A,dan is het nee,00:07:52.362,472362,00:07:53.277,473277,dan is het nee
+123124,1.9_loc,1,9,18,loc,3,B,A,hij staat bij mij een beetje naar boven en naar rechts *sounds of the microphone*,00:07:53.363,473363,00:07:55.315,475315,hij staat bij mij een beetje naar boven en naar rechts
+123124,1.9_loc,1,9,18,loc,3,B,B,nee,00:07:55.337,475337,00:07:55.580,475580,nee
+123124,1.9_loc,1,9,18,loc,3,B,A,nee,00:07:55.342,475342,00:07:55.575,475575,nee
+123124,1.9_loc,1,9,18,loc,3,B,A,*sounds of the microphone* nee oké,00:07:55.613,475613,00:07:56.291,476291,nee oké
+123124,1.9_loc,1,9,18,loc,3,B,B,nee dat klopt niet,00:07:55.625,475625,00:07:56.536,476536,nee dat klopt niet
+123124,1.9_loc,1,9,18,loc,3,B,A,uh geel dus *click of the computer*,00:07:57.408,477408,00:07:58.845,478845,uh geel dus
+123124,1.10_ref,1,10,19,ref,10,A,A,ja,00:07:58.948,478948,00:07:59.340,479340,ja
+123124,1.10_ref,1,10,19,ref,10,A,A,oké ik vind dit een soort hamer,00:08:00.720,480720,00:08:02.448,482448,oké ik vind dit een soort hamer
+123124,1.10_ref,1,10,19,ref,10,A,A,want het heeft zo'n er loopt zo'n balk helemaal erdoorheen,00:08:03.104,483104,00:08:06.029,486029,want het heeft zon er loopt zon balk helemaal erdoorheen
+123124,1.10_ref,1,10,19,ref,10,A,A,alleen h] de hamer ligt zeg maar met de kant waarmee je slaat een beetje omhoog en er zit dan nog een gek ding achter waarvan ik geen idee heb,00:08:06.721,486721,00:08:13.952,493952,alleen de hamer ligt zeg maar met de kant waarmee je slaat een beetje omhoog en er zit dan nog een gek ding achter waarvan ik geen idee heb
+123124,1.10_ref,1,10,19,ref,10,A,B,oh dus als een soort schapje,00:08:13.301,493301,00:08:15.102,495102,oh dus als een soort schapje
+123124,1.10_ref,1,10,19,ref,10,A,B,zo met twee van die pootjes zitten er ook onder,00:08:15.610,495610,00:08:17.623,497623,zo met twee van die pootjes zitten er ook onder
+123124,1.10_ref,1,10,19,ref,10,A,A,hm,00:08:15.751,495751,00:08:16.114,496114,hm
+123124,1.10_ref,1,10,19,ref,10,A,A,uh onder?,00:08:17.833,497833,00:08:19.459,499459,uh onder
+123124,1.10_ref,1,10,19,ref,10,A,A,nee niet onder,00:08:19.574,499574,00:08:20.359,500359,nee niet onder
+123124,1.10_ref,1,10,19,ref,10,A,B,mmm,00:08:20.237,500237,00:08:21.132,501132,mmm
+123124,1.10_ref,1,10,19,ref,10,A,A,even kijken welke jij bedoelt,00:08:22.563,502563,00:08:23.983,503983,even kijken welke jij bedoelt
+123124,1.10_ref,1,10,19,ref,10,A,A,nee g],00:08:25.416,505416,00:08:26.124,506124,nee
+123124,1.10_ref,1,10,19,ref,10,A,B,of is het uh dat het ook wel lijkt d] aan de linkerkant steekt iets uit,00:08:25.622,505622,00:08:30.634,510634,of is het uh dat het ook wel lijkt aan de linkerkant steekt iets uit
+123124,1.10_ref,1,10,19,ref,10,A,A,hmhm,00:08:30.424,510424,00:08:30.890,510890,hmhm
+123124,1.10_ref,1,10,19,ref,10,A,B,lijkt een beetje alsof het zo is dichtgevouwen,00:08:31.236,511236,00:08:32.843,512843,lijkt een beetje alsof het zo is dichtgevouwen
+123124,1.10_ref,1,10,19,ref,10,A,A,nee,00:08:33.805,513805,00:08:34.279,514279,nee
+123124,1.10_ref,1,10,19,ref,10,A,B,uh,00:08:34.441,514441,00:08:35.411,515411,uh
+123124,1.10_ref,1,10,19,ref,10,A,A,nee er zit best wel een langwerpige buis lijkt het doorheen hij is rechts iets langer dan links,00:08:35.765,515765,00:08:41.418,521418,nee er zit best wel een langwerpige buis lijkt het doorheen hij is rechts iets langer dan links
+123124,1.10_ref,1,10,19,ref,10,A,B,oh,00:08:42.398,522398,00:08:43.382,523382,oh
+123124,1.10_ref,1,10,19,ref,10,A,A,en dan zit er linksachter zit er nog een soort plaatje achter en dan lijkt het wel alsof het een *breath* een kaartje is of zo van,00:08:42.444,522444,00:08:48.438,528438,en dan zit er linksachter zit er nog een soort plaatje achter en dan lijkt het wel alsof het een een kaartje is of zo van
+123124,1.10_ref,1,10,19,ref,10,A,B,ja alsof zo'n een vlak alsof het op een standaard staat,00:08:48.262,528262,00:08:51.812,531812,ja alsof zon een vlak alsof het op een standaard staat
+123124,1.10_ref,1,10,19,ref,10,A,A,ja precies,00:08:51.679,531679,00:08:52.761,532761,ja precies
+123124,1.10_ref,1,10,19,ref,10,A,B,oké,00:08:52.127,532127,00:08:52.663,532663,oké
+123124,1.10_ref,1,10,19,ref,10,A,A,ja,00:08:52.836,532836,00:08:53.180,533180,ja
+123124,1.10_ref,1,10,19,ref,10,A,B,uh dan is het #K#,00:08:53.039,533039,00:08:54.112,534112,uh dan is het
+123124,1.10_loc,1,10,20,loc,10,A,A,en hij staat een beetje hij staat stuk naar links en dan een hee] één tree naar boven laat ik het zo ze],00:08:56.581,536581,00:09:01.817,541817,en hij staat een beetje hij staat stuk naar links en dan een één tree naar boven laat ik het zo
+123124,1.10_loc,1,10,20,loc,10,A,A,zoiets,00:09:02.373,542373,00:09:02.776,542776,zoiets
+123124,1.10_loc,1,10,20,loc,10,A,A,dus niet helemaal links eentje daarvan terug,00:09:03.802,543802,00:09:06.264,546264,dus niet helemaal links eentje daarvan terug
+123124,1.10_loc,1,10,20,loc,10,A,B,(?),00:09:03.948,543948,00:09:04.723,544723,
+123124,1.10_loc,1,10,20,loc,10,A,B,ja,00:09:05.712,545712,00:09:06.197,546197,ja
+123124,1.10_loc,1,10,20,loc,10,A,A,en dan eentje omhoog,00:09:06.402,546402,00:09:07.101,547101,en dan eentje omhoog
+123124,1.10_loc,1,10,20,loc,10,A,B,staat die is het het meest bovenste plaatje van de linkerkant?,00:09:07.415,547415,00:09:11.512,551512,staat die is het het meest bovenste plaatje van de linkerkant
+123124,1.10_loc,1,10,20,loc,10,A,A,um,00:09:12.149,552149,00:09:13.308,553308,um
+123124,1.10_loc,1,10,20,loc,10,A,B,of staat die een beetje op gelijke hoogte met?,00:09:12.823,552823,00:09:14.834,554834,of staat die een beetje op gelijke hoogte met
+123124,1.10_loc,1,10,20,loc,10,A,A,ik weet niet of d] alle plaatjes (wel/bij ons) op dezelfde p] (p]) plek staan,00:09:14.137,554137,00:09:17.403,557403,ik weet niet of alle plaatjes op dezelfde plek staan
+123124,1.10_loc,1,10,20,loc,10,A,B,oh ja uh oh ja dat is een beetje moeilijk navigeren,00:09:18.285,558285,00:09:21.065,561065,oh ja uh oh ja dat is een beetje moeilijk navigeren
+123124,1.10_loc,1,10,20,loc,10,A,A,weet ik niet,00:09:18.287,558287,00:09:18.772,558772,weet ik niet
+123124,1.10_loc,1,10,20,loc,10,A,A,hij staat niet helu] *stutter* hij staat niet op de bovenste regel laat ik het zo zeggen,00:09:19.919,559919,00:09:22.875,562875,hij staat niet hij staat niet op de bovenste regel laat ik het zo zeggen
+123124,1.10_loc,1,10,20,loc,10,A,B,ja en dan naar links,00:09:22.927,562927,00:09:24.825,564825,ja en dan naar links
+123124,1.10_loc,1,10,20,loc,10,A,A,ja,00:09:24.679,564679,00:09:25.111,565111,ja
+123124,1.10_loc,1,10,20,loc,10,A,B,ja zou het dan hetzelfde zijn?,00:09:26.634,566634,00:09:28.410,568410,ja zou het dan hetzelfde zijn
+123124,1.10_loc,1,10,20,loc,10,A,A,heb jij rechts uh even kijken hoeveel hoeveel plaatjes heb jij l] uh op de onderste regel?,00:09:29.340,569340,00:09:34.637,574637,heb jij rechts uh even kijken hoeveel hoeveel plaatjes heb jij uh op de onderste regel
+123124,1.10_loc,1,10,20,loc,10,A,B,helemaal onder?,00:09:35.560,575560,00:09:36.553,576553,helemaal onder
+123124,1.10_loc,1,10,20,loc,10,A,A,ja helemaal onder,00:09:36.479,576479,00:09:37.385,577385,ja helemaal onder
+123124,1.10_loc,1,10,20,loc,10,A,B,uh drie,00:09:37.386,577386,00:09:38.301,578301,uh drie
+123124,1.10_loc,1,10,20,loc,10,A,A,oké en dan daarboven eentj] ja dan hebben we denk ik wel hetzelfde,00:09:39.027,579027,00:09:42.838,582838,oké en dan daarboven ja dan hebben we denk ik wel hetzelfde
+123124,1.10_loc,1,10,20,loc,10,A,B,zal ik dan gewoon voor rood gaan?,00:09:43.551,583551,00:09:45.968,585968,zal ik dan gewoon voor rood gaan
+123124,1.10_loc,1,10,20,loc,10,A,A,ja,00:09:45.706,585706,00:09:46.068,586068,ja
+123124,1.10_loc,1,10,20,loc,10,A,B,ja,00:09:46.008,586008,00:09:46.221,586221,ja
+123124,1.10_loc,1,10,20,loc,10,A,A,ik denk dat het goed is,00:09:46.289,586289,00:09:47.231,587231,ik denk dat het goed is
+123124,1.11_ref,1,11,21,ref,5,B,B,um *breath* dit lijkt een beetje op een soort WALL-E-robotje,00:09:48.763,588763,00:09:53.184,593184,um dit lijkt een beetje op een soort wallerobotje
+123124,1.11_ref,1,11,21,ref,5,B,B,met een uh balkje staat erbovenop,00:09:53.765,593765,00:09:56.533,596533,met een uh balkje staat erbovenop
+123124,1.11_ref,1,11,21,ref,5,B,B,en het lijkt net alsof die zo iets vasthoudt,00:09:57.222,597222,00:09:59.560,599560,en het lijkt net alsof die zo iets vasthoudt
+123124,1.11_ref,1,11,21,ref,5,B,B,met een heel lang cilindertje erop,00:09:59.862,599862,00:10:03.061,603061,met een heel lang cilindertje erop
+123124,1.11_ref,1,11,21,ref,5,B,A,oh ja ja ja ja ja,00:10:02.250,602250,00:10:04.101,604101,oh ja ja ja ja ja
+123124,1.11_ref,1,11,21,ref,5,B,A,ja,00:10:04.222,604222,00:10:04.494,604494,ja
+123124,1.11_ref,1,11,21,ref,5,B,A,#acht#,00:10:04.600,604600,00:10:05.331,605331,
+123124,1.11_loc,1,11,22,loc,5,B,B,um en deze staat ja in het midden,00:10:07.778,607778,00:10:11.545,611545,um en deze staat ja in het midden
+123124,1.11_loc,1,11,22,loc,5,B,B,en dan net iets naar links,00:10:12.302,612302,00:10:14.022,614022,en dan net iets naar links
+123124,1.11_loc,1,11,22,loc,5,B,A,ja,00:10:13.815,613815,00:10:14.159,614159,ja
+123124,1.11_loc,1,11,22,loc,5,B,A,dan is het dezelfde plek,00:10:14.292,614292,00:10:15.386,615386,dan is het dezelfde plek
+123124,1.11_loc,1,11,22,loc,5,B,A,dus rood *click of the computer*,00:10:15.433,615433,00:10:16.291,616291,dus rood
+123124,1.11_loc,1,11,22,loc,5,B,B,ja,00:10:16.016,616016,00:10:16.345,616345,ja
+123124,1.12_ref,1,12,23,ref,4,A,A,uh ik vind deze h] er heel plat uitzien omdat die rechts heeft die twee precies dezelfde ja een soort isteken is het eigenlijk,00:10:18.630,618630,00:10:27.446,627446,uh ik vind deze er heel plat uitzien omdat die rechts heeft die twee precies dezelfde ja een soort isteken is het eigenlijk
+123124,1.12_ref,1,12,23,ref,4,A,A,en bovenop is een soort k] ja espressocupje of zo of een *breath* hoedje,00:10:27.842,627842,00:10:32.558,632558,en bovenop is een soort ja espressocupje of zo of een hoedje
+123124,1.12_ref,1,12,23,ref,4,A,A,en *smack one's lips* links *breath* iets ik weet niet precies wat en links in het midden van het kopje zit nog een *breath* nog een vinnetje,00:10:33.657,633657,00:10:42.149,642149,en links iets ik weet niet precies wat en links in het midden van het kopje zit nog een nog een vinnetje
+123124,1.12_ref,1,12,23,ref,4,A,B,mmm,00:10:44.080,644080,00:10:44.765,644765,mmm
+123124,1.12_ref,1,12,23,ref,4,A,A,bovenop zit s] zo'n ja klein cupje *laugh*,00:10:49.544,649544,00:10:53.923,653923,bovenop zit zon ja klein cupje
+123124,1.12_ref,1,12,23,ref,4,A,A,dat is het enige wat bovenop zit,00:10:54.334,654334,00:10:55.648,655648,dat is het enige wat bovenop zit
+123124,1.12_ref,1,12,23,ref,4,A,B,ja een soort,00:10:54.377,654377,00:10:54.861,654861,ja een soort
+123124,1.12_ref,1,12,23,ref,4,A,B,oh en die ziet er plat uit,00:10:55.485,655485,00:10:56.955,656955,oh en die ziet er plat uit
+123124,1.12_ref,1,12,23,ref,4,A,B,en hij heeft aan de rechterkant staan twee,00:10:57.021,657021,00:10:59.945,659945,en hij heeft aan de rechterkant staan twee
+123124,1.12_ref,1,12,23,ref,4,A,A,ja,00:10:57.041,657041,00:10:57.458,657458,ja
+123124,1.12_ref,1,12,23,ref,4,A,A,ja precies dat is dat isteken,00:11:00.061,660061,00:11:01.572,661572,ja precies dat is dat isteken
+123124,1.12_ref,1,12,23,ref,4,A,B,oké oh ja ja ik vind het een soort kip maar,00:11:01.478,661478,00:11:03.672,663672,oké oh ja ja ik vind het een soort kip maar
+123124,1.12_ref,1,12,23,ref,4,A,A,een kip?,00:11:03.653,663653,00:11:04.431,664431,een kip
+123124,1.12_ref,1,12,23,ref,4,A,A,oh ja ja ja ja oké,00:11:04.581,664581,00:11:06.561,666561,oh ja ja ja ja oké
+123124,1.12_ref,1,12,23,ref,4,A,B,dan is het is het #I#,00:11:04.928,664928,00:11:06.944,666944,dan is het is het
+123124,1.12_ref,1,12,23,ref,4,A,A,oké,00:11:07.119,667119,00:11:07.545,667545,oké
+123124,1.12_loc,1,12,24,loc,4,A,A,en hij staat bij mij *breath* uh even kijken iets omhoog en dan één naar links,00:11:08.716,668716,00:11:14.858,674858,en hij staat bij mij uh even kijken iets omhoog en dan één naar links
+123124,1.12_loc,1,12,24,loc,4,A,B,ja dat is dezelfde plek dus rood,00:11:15.907,675907,00:11:19.004,679004,ja dat is dezelfde plek dus rood
+123124,1.12_loc,1,12,24,loc,4,A,B,toch?,00:11:19.821,679821,00:11:20.437,680437,toch
+123124,1.12_loc,1,12,24,loc,4,A,B,zelfde is rood ja *laugh*,00:11:20.573,680573,00:11:21.802,681802,zelfde is rood ja
+123124,1.12_loc,1,12,24,loc,4,A,A,ja ja,00:11:20.658,680658,00:11:21.343,681343,ja ja
+123124,1.12_loc,1,12,24,loc,4,A,A,zo ja,00:11:21.352,681352,00:11:22.475,682475,zo ja
+123124,1.13_ref,1,13,25,ref,7,B,B,uh nou dit is dan weer gewoon zo'n soort emmercupding en het lijkt o] alsof daarvoor een schapje *breath* is opgehangen waar de pootjes nog onder staan en daarop staat een bakje,00:11:23.451,683451,00:11:32.687,692687,uh nou dit is dan weer gewoon zon soort emmercupding en het lijkt alsof daarvoor een schapje is opgehangen waar de pootjes nog onder staan en daarop staat een bakje
+123124,1.13_ref,1,13,25,ref,7,B,A,oh ja ja ja,00:11:34.490,694490,00:11:35.560,695560,oh ja ja ja
+123124,1.13_ref,1,13,25,ref,7,B,A,inderdaad ja #zestien#,00:11:36.201,696201,00:11:37.726,697726,inderdaad ja
+123124,1.13_loc,1,13,26,loc,7,B,B,en dit plaatje staat een beetje in het midden,00:11:39.687,699687,00:11:42.944,702944,en dit plaatje staat een beetje in het midden
+123124,1.13_loc,1,13,26,loc,7,B,B,of ja in het midden,00:11:43.505,703505,00:11:44.521,704521,of ja in het midden
+123124,1.13_loc,1,13,26,loc,7,B,A,hmhm,00:11:44.333,704333,00:11:44.808,704808,hmhm
+123124,1.13_loc,1,13,26,loc,7,B,B,en dan twee stapjes naar rechts,00:11:44.813,704813,00:11:47.343,707343,en dan twee stapjes naar rechts
+123124,1.13_loc,1,13,26,loc,7,B,A,nee bij mij staat die bijna helemaal rechtsboven,00:11:47.328,707328,00:11:49.075,709075,nee bij mij staat die bijna helemaal rechtsboven
+123124,1.13_loc,1,13,26,loc,7,B,B,n] nee,00:11:49.179,709179,00:11:49.811,709811,nee
+123124,1.13_loc,1,13,26,loc,7,B,A,dus dan is het geel,00:11:49.384,709384,00:11:50.563,710563,dus dan is het geel
+123124,1.13_loc,1,13,26,loc,7,B,B,ja,00:11:50.303,710303,00:11:50.774,710774,ja
+123124,1.13_loc,1,13,26,loc,7,B,A,*click of the computer* ging bijna op rood duwen,00:11:51.037,711037,00:11:52.198,712198,ging bijna op rood duwen
+123124,1.14_ref,1,14,27,ref,2,A,A,oké deze heeft een piramide op zijn hoofd,00:11:53.144,713144,00:11:55.668,715668,oké deze heeft een piramide op zijn hoofd
+123124,1.14_ref,1,14,27,ref,2,A,B,ja,00:11:56.328,716328,00:11:56.952,716952,ja
+123124,1.14_ref,1,14,27,ref,2,A,A,um ja dat is eigenlijk het dat is het grootste ondu] onderscheid tussen al die andere dingen en dan zit er nog van alles aan hele grote,00:11:57.061,717061,00:12:05.610,725610,um ja dat is eigenlijk het dat is het grootste onderscheid tussen al die andere dingen en dan zit er nog van alles aan hele grote
+123124,1.14_ref,1,14,27,ref,2,A,B,zit daar echt zo'n heel random een soort alsof een kogeltje aan de? ja,00:12:04.864,724864,00:12:08.453,728453,zit daar echt zon heel random een soort alsof een kogeltje aan de ja
+123124,1.14_ref,1,14,27,ref,2,A,A,ja,00:12:07.594,727594,00:12:08.144,728144,ja
+123124,1.14_ref,1,14,27,ref,2,A,A,precies die uh bijna erin zit,00:12:08.270,728270,00:12:09.592,729592,precies die uh bijna erin zit
+123124,1.14_ref,1,14,27,ref,2,A,B,uh dat is #J#,00:12:09.524,729524,00:12:10.765,730765,uh dat is
+123124,1.14_loc,1,14,28,loc,2,A,A,en hij zit bij mij helemaal onder en dan *breath* niet helemaal rechts maar een stukje naar l] ja zo'n stuk naar links,00:12:12.184,732184,00:12:19.160,739160,en hij zit bij mij helemaal onder en dan niet helemaal rechts maar een stukje naar ja zon stuk naar links
+123124,1.14_loc,1,14,28,loc,2,A,B,helemaal onder en dan naar links zeg jij,00:12:20.966,740966,00:12:23.426,743426,helemaal onder en dan naar links zeg jij
+123124,1.14_loc,1,14,28,loc,2,A,A,ja,00:12:21.827,741827,00:12:22.316,742316,ja
+123124,1.14_loc,1,14,28,loc,2,A,A,sorry naar rechts,00:12:23.513,743513,00:12:24.414,744414,sorry naar rechts
+123124,1.14_loc,1,14,28,loc,2,A,B,naar rechts,00:12:24.259,744259,00:12:25.064,745064,naar rechts
+123124,1.14_loc,1,14,28,loc,2,A,A,sorry,00:12:24.443,744443,00:12:24.767,744767,sorry
+123124,1.14_loc,1,14,28,loc,2,A,B,oké ja dan staat die op dezelfde plek dus rood,00:12:25.266,745266,00:12:27.579,747579,oké ja dan staat die op dezelfde plek dus rood
+123124,1.15_ref,1,15,29,ref,1,B,B,um uh *stutter* aan de voorkant is een heel groot vierkant vlak,00:12:29.240,749240,00:12:35.051,755051,um uh aan de voorkant is een heel groot vierkant vlak
+123124,1.15_ref,1,15,29,ref,1,B,A,hmhm,00:12:35.215,755215,00:12:35.620,755620,hmhm
+123124,1.15_ref,1,15,29,ref,1,B,B,en uh aan de linkerkant twee soort f] blokkendozen die uh erin gaan,00:12:35.396,755396,00:12:39.975,759975,en uh aan de linkerkant twee soort blokkendozen die uh erin gaan
+123124,1.15_ref,1,15,29,ref,1,B,A,ja,00:12:39.314,759314,00:12:39.682,759682,ja
+123124,1.15_ref,1,15,29,ref,1,B,A,ik vind het een soort ruimteschip,00:12:40.335,760335,00:12:41.489,761489,ik vind het een soort ruimteschip
+123124,1.15_ref,1,15,29,ref,1,B,B,ja,00:12:41.294,761294,00:12:41.865,761865,ja
+123124,1.15_ref,1,15,29,ref,1,B,A,hij heeft ook nog een antenne,00:12:41.509,761509,00:12:42.468,762468,hij heeft ook nog een antenne
+123124,1.15_ref,1,15,29,ref,1,B,B,uh ja ja,00:12:42.908,762908,00:12:44.097,764097,uh ja ja
+123124,1.15_ref,1,15,29,ref,1,B,A,ja,00:12:43.708,763708,00:12:44.027,764027,ja
+123124,1.15_ref,1,15,29,ref,1,B,B,iets futuristisch,00:12:44.177,764177,00:12:45.855,765855,iets futuristisch
+123124,1.15_ref,1,15,29,ref,1,B,A,dan is het ,00:12:44.218,764218,00:12:44.885,764885,dan is het
+123124,1.15_ref,1,15,29,ref,1,B,A,ja precies dan is het #twee#,00:12:45.341,765341,00:12:46.816,766816,ja precies dan is het
+123124,1.15_loc,1,15,30,loc,1,B,B,en dit figuurtje staat um helemaal onderaan,00:12:48.214,768214,00:12:51.781,771781,en dit figuurtje staat um helemaal onderaan
+123124,1.15_loc,1,15,30,loc,1,B,B,en dan twee stapjes naar links ongeveer,00:12:52.519,772519,00:12:55.207,775207,en dan twee stapjes naar links ongeveer
+123124,1.15_loc,1,15,30,loc,1,B,A,nee hij staat bij mij beetje midden dus *breath* uh geel *click of the computer*,00:12:55.168,775168,00:12:59.094,779094,nee hij staat bij mij beetje midden dus uh geel
+123124,1.15_loc,1,15,30,loc,1,B,B,nee,00:12:56.947,776947,00:12:57.666,777666,nee
+123124,1.16_ref,1,16,31,ref,12,A,A,oké um dit is alsof het een s] beetje een serveerster is die zoiets vastheeft,00:13:01.566,781566,00:13:06.791,786791,oké um dit is alsof het een beetje een serveerster is die zoiets vastheeft
+123124,1.16_ref,1,16,31,ref,12,A,A,alleen dan voor jou zo denk ik,00:13:06.847,786847,00:13:08.647,788647,alleen dan voor jou zo denk ik
+123124,1.16_ref,1,16,31,ref,12,A,A,um en dan in de rechterarm zit een soort spijker of zo of ze heeft een fakkel vast zoiets,00:13:08.966,788966,00:13:14.908,794908,um en dan in de rechterarm zit een soort spijker of zo of ze heeft een fakkel vast zoiets
+123124,1.16_ref,1,16,31,ref,12,A,B,ja,00:13:09.154,789154,00:13:09.695,789695,ja
+123124,1.16_ref,1,16,31,ref,12,A,B,ja een soort cilindertje,00:13:14.413,794413,00:13:15.996,795996,ja een soort cilindertje
+123124,1.16_ref,1,16,31,ref,12,A,A,uh ja maar het is wel een cilinder die steeds kleiner wordt naar beneden zeg maar,00:13:16.187,796187,00:13:20.148,800148,uh ja maar het is wel een cilinder die steeds kleiner wordt naar beneden zeg maar
+123124,1.16_ref,1,16,31,ref,12,A,B,mmm,00:13:21.386,801386,00:13:22.288,802288,mmm
+123124,1.16_ref,1,16,31,ref,12,A,A,zo'n soort spijker vind ik,00:13:22.121,802121,00:13:24.227,804227,zon soort spijker vind ik
+123124,1.16_ref,1,16,31,ref,12,A,B,oh ja yes ja,00:13:25.310,805310,00:13:26.943,806943,oh ja yes ja
+123124,1.16_ref,1,16,31,ref,12,A,A,en die arm is ook ps] ja s] een beetje zo'n holle,00:13:27.175,807175,00:13:30.720,810720,en die arm is ook ja een beetje zon holle
+123124,1.16_ref,1,16,31,ref,12,A,B,zo'n uh n] naar binnen geboog] of naar binnen gevouwen,00:13:29.357,809357,00:13:32.384,812384,zon uh naar binnen of naar binnen gevouwen
+123124,1.16_ref,1,16,31,ref,12,A,A,ja,00:13:31.675,811675,00:13:32.052,812052,ja
+123124,1.16_ref,1,16,31,ref,12,A,A,ja ja ja,00:13:32.192,812192,00:13:32.771,812771,ja ja ja
+123124,1.16_ref,1,16,31,ref,12,A,B,dan is het,00:13:32.417,812417,00:13:33.311,813311,dan is het
+123124,1.16_ref,1,16,31,ref,12,A,A,een soort C zeg maar,00:13:32.837,812837,00:13:33.926,813926,een soort c zeg maar
+123124,1.16_ref,1,16,31,ref,12,A,B,ja,00:13:33.495,813495,00:13:33.795,813795,ja
+123124,1.16_ref,1,16,31,ref,12,A,A,ja,00:13:34.006,814006,00:13:34.401,814401,ja
+123124,1.16_ref,1,16,31,ref,12,A,B,#L#,00:13:34.252,814252,00:13:34.944,814944,
+123124,1.16_loc,1,16,32,loc,12,A,A,oké en hij staat helemaal helemaal onder?,00:13:36.951,816951,00:13:39.222,819222,oké en hij staat helemaal helemaal onder
+123124,1.16_loc,1,16,32,loc,12,A,A,en dan een stukje naar links,00:13:39.337,819337,00:13:40.592,820592,en dan een stukje naar links
+123124,1.16_loc,1,16,32,loc,12,A,B,nee hij staat niet helemaal onder,00:13:40.891,820891,00:13:42.699,822699,nee hij staat niet helemaal onder
+123124,1.16_loc,1,16,32,loc,12,A,A,oké,00:13:42.680,822680,00:13:43.037,823037,oké
+123124,1.16_loc,1,16,32,loc,12,A,B,dus dan geel,00:13:43.021,823021,00:13:44.090,824090,dus dan geel
+123124,1.16_loc,1,16,32,loc,12,A,A,ja,00:13:44.252,824252,00:13:44.702,824702,ja
+123124,2.1_ref,2,1,33,ref,14,B,B,uh dit is uh een poppetje wat een balkje omhelst met bovenin *breath* uh ook een uh cirkel op het hoofd,00:13:45.738,825738,00:13:54.757,834757,uh dit is uh een poppetje wat een balkje omhelst met bovenin uh ook een uh cirkel op het hoofd
+123124,2.1_ref,2,1,33,ref,14,B,B,of op het figuurtje,00:13:54.880,834880,00:13:56.450,836450,of op het figuurtje
+123124,2.1_ref,2,1,33,ref,14,B,A,ja,00:13:55.446,835446,00:13:55.811,835811,ja
+123124,2.1_ref,2,1,33,ref,14,B,A,#vijftien#,00:13:57.069,837069,00:13:57.735,837735,
+123124,2.1_ref,2,1,33,ref,14,B,A,die hebben we al een keer gehad volgens mij toch?,00:13:58.725,838725,00:14:00.183,840183,die hebben we al een keer gehad volgens mij toch
+123124,2.1_ref,2,1,33,ref,14,B,B,ja,00:13:59.668,839668,00:14:00.035,840035,ja
+123124,2.1_loc,2,1,34,loc,14,B,B,uh en dit poppetje staat of dit figuurtje staat helemaal rechtsonder,00:14:01.307,841307,00:14:06.446,846446,uh en dit poppetje staat of dit figuurtje staat helemaal rechtsonder
+123124,2.1_loc,2,1,34,loc,14,B,A,helemaal rechtsonder?,00:14:06.958,846958,00:14:07.917,847917,helemaal rechtsonder
+123124,2.1_loc,2,1,34,loc,14,B,B,ja,00:14:07.850,847850,00:14:08.250,848250,ja
+123124,2.1_loc,2,1,34,loc,14,B,A,het uiterste?,00:14:08.159,848159,00:14:08.903,848903,het uiterste
+123124,2.1_loc,2,1,34,loc,14,B,B,het uiterste,00:14:08.978,848978,00:14:10.094,850094,het uiterste
+123124,2.1_loc,2,1,34,loc,14,B,A,dan,00:14:09.067,849067,00:14:09.537,849537,dan
+123124,2.1_loc,2,1,34,loc,14,B,A,nee dan niet,00:14:10.167,850167,00:14:11.250,851250,nee dan niet
+123124,2.1_loc,2,1,34,loc,14,B,A,geel,00:14:11.375,851375,00:14:11.841,851841,geel
+123124,2.2_ref,2,2,35,ref,9,A,A,uh even kijken ja nu komen we weer bij de um hij heeft zo'n (een) rond dingetje achterop zitten en het,00:14:13.403,853403,00:14:22.477,862477,uh even kijken ja nu komen we weer bij de um hij heeft zon rond dingetje achterop zitten en het
+123124,2.2_ref,2,2,35,ref,9,A,A,wat jij zei zo'n soort Pinokkio,00:14:22.477,862477,00:14:24.091,864091,wat jij zei zon soort pinokkio
+123124,2.2_ref,2,2,35,ref,9,A,A,met die cilinder,00:14:24.260,864260,00:14:25.221,865221,met die cilinder
+123124,2.2_ref,2,2,35,ref,9,A,B,ja,00:14:25.128,865128,00:14:25.810,865810,ja
+123124,2.2_ref,2,2,35,ref,9,A,A,naar *breath* uh,00:14:25.351,865351,00:14:27.840,867840,naar uh
+123124,2.2_ref,2,2,35,ref,9,A,B,en er zit een kegeltje boven op het hoofd,00:14:26.973,866973,00:14:29.841,869841,en er zit een kegeltje boven op het hoofd
+123124,2.2_ref,2,2,35,ref,9,A,B,zo'n omgekeerd knuppeltje,00:14:29.952,869952,00:14:31.388,871388,zon omgekeerd knuppeltje
+123124,2.2_ref,2,2,35,ref,9,A,A,ja,00:14:30.112,870112,00:14:30.620,870620,ja
+123124,2.2_ref,2,2,35,ref,9,A,A,ja,00:14:30.796,870796,00:14:31.277,871277,ja
+123124,2.2_ref,2,2,35,ref,9,A,B,uh dan is het #O#,00:14:31.669,871669,00:14:32.911,872911,uh dan is het
+123124,2.2_loc,2,2,36,loc,9,A,A,en hij zit bij mij beetje midden,00:14:33.779,873779,00:14:35.786,875786,en hij zit bij mij beetje midden
+123124,2.2_loc,2,2,36,loc,9,A,A,een heel klein beetje *stutter* een heel klein beetje naar rechts heel klein beetje naar boven,00:14:36.366,876366,00:14:39.485,879485,een heel klein beetje een heel klein beetje naar rechts heel klein beetje naar boven
+123124,2.2_loc,2,2,36,loc,9,A,B,rechts heel klein beetje naar boven zeg jij,00:14:41.611,881611,00:14:43.679,883679,rechts heel klein beetje naar boven zeg jij
+123124,2.2_loc,2,2,36,loc,9,A,B,toch?,00:14:44.190,884190,00:14:44.712,884712,toch
+123124,2.2_loc,2,2,36,loc,9,A,A,ja uh uh ja vrij centraal wel,00:14:44.940,884940,00:14:47.088,887088,ja uh uh ja vrij centraal wel
+123124,2.2_loc,2,2,36,loc,9,A,A,heel klein beetje naar rechtsboven,00:14:47.347,887347,00:14:48.795,888795,heel klein beetje naar rechtsboven
+123124,2.2_loc,2,2,36,loc,9,A,B,ja hij staat bij mij meer naar rechtsonder,00:14:49.474,889474,00:14:51.379,891379,ja hij staat bij mij meer naar rechtsonder
+123124,2.2_loc,2,2,36,loc,9,A,B,dus *breath* dan uh is het geel,00:14:51.505,891505,00:14:54.409,894409,dus dan uh is het geel
+123124,2.2_loc,2,2,36,loc,9,A,A,ja nee dan is dan klopt het niet nee,00:14:51.542,891542,00:14:53.281,893281,ja nee dan is dan klopt het niet nee
+123124,2.2_loc,2,2,36,loc,9,A,A,ja,00:14:54.315,894315,00:14:54.619,894619,ja
+123124,2.3_ref,2,3,37,ref,16,B,B,um oh dit is die twee waarvan jij zei met die joysticks,00:14:56.266,896266,00:15:00.259,900259,um oh dit is die twee waarvan jij zei met die joysticks
+123124,2.3_ref,2,3,37,ref,16,B,B,twee van die joysticks eentje boven eentje *breath* links en dan aan de rechterkant een blokken een blokkendoos,00:15:00.578,900578,00:15:06.740,906740,twee van die joysticks eentje boven eentje links en dan aan de rechterkant een blokken een blokkendoos
+123124,2.3_ref,2,3,37,ref,16,B,A,mmm,00:15:01.831,901831,00:15:03.037,903037,mmm
+123124,2.3_ref,2,3,37,ref,16,B,A,ja ja ja,00:15:05.581,905581,00:15:06.369,906369,ja ja ja
+123124,2.3_ref,2,3,37,ref,16,B,A,#elf#,00:15:06.755,906755,00:15:07.472,907472,
+123124,2.3_loc,2,3,38,loc,16,B,B,en deze staat uh in het midden aan de linkerkant en dan een beetje naar boven,00:15:08.743,908743,00:15:13.791,913791,en deze staat uh in het midden aan de linkerkant en dan een beetje naar boven
+123124,2.3_loc,2,3,38,loc,16,B,A,ja dat is dezelfde plek,00:15:13.688,913688,00:15:14.991,914991,ja dat is dezelfde plek
+123124,2.3_loc,2,3,38,loc,16,B,A,rood,00:15:15.288,915288,00:15:15.941,915941,rood
+123124,2.4_ref,2,4,39,ref,3,A,A,uh dit is die beker,00:15:17.301,917301,00:15:18.629,918629,uh dit is die beker
+123124,2.4_ref,2,4,39,ref,3,A,A,die cup,00:15:18.669,918669,00:15:19.279,919279,die cup
+123124,2.4_ref,2,4,39,ref,3,A,B,mmm cup cup,00:15:20.261,920261,00:15:21.964,921964,mmm cup cup
+123124,2.4_ref,2,4,39,ref,3,A,A,met die spiraal,00:15:22.727,922727,00:15:23.622,923622,met die spiraal
+123124,2.4_ref,2,4,39,ref,3,A,B,oh ja en uh,00:15:23.165,923165,00:15:24.262,924262,oh ja en uh
+123124,2.4_ref,2,4,39,ref,3,A,B,met een spiraal?,00:15:24.305,924305,00:15:25.305,925305,met een spiraal
+123124,2.4_ref,2,4,39,ref,3,A,B,oh ja ja ja,00:15:25.634,925634,00:15:26.586,926586,oh ja ja ja
+123124,2.4_ref,2,4,39,ref,3,A,A,ja die ja,00:15:25.934,925934,00:15:26.895,926895,ja die ja
+123124,2.4_ref,2,4,39,ref,3,A,B,dat is #A#,00:15:27.422,927422,00:15:28.484,928484,dat is
+123124,2.4_loc,2,4,40,loc,3,A,A,uh oh sorry hij staat um *breath* uh vrij centraal maar dan naar links,00:15:31.308,931308,00:15:35.823,935823,uh oh sorry hij staat um uh vrij centraal maar dan naar links
+123124,2.4_loc,2,4,40,loc,3,A,B,nee deze staat niet s] niet centraal,00:15:35.709,935709,00:15:37.836,937836,nee deze staat niet niet centraal
+123124,2.4_loc,2,4,40,loc,3,A,A,midden links,00:15:36.227,936227,00:15:37.040,937040,midden links
+123124,2.4_loc,2,4,40,loc,3,A,A,oké,00:15:37.830,937830,00:15:38.233,938233,oké
+123124,2.4_loc,2,4,40,loc,3,A,B,dus dat is geel,00:15:38.109,938109,00:15:39.436,939436,dus dat is geel
+123124,2.4_loc,2,4,40,loc,3,A,B,toch?,00:15:40.500,940500,00:15:41.099,941099,toch
+123124,2.4_loc,2,4,40,loc,3,A,A,uh hij staat hij staat wel centraal qua hoogte bedoel ik hè?,00:15:41.168,941168,00:15:43.963,943963,uh hij staat hij staat wel centraal qua hoogte bedoel ik hè
+123124,2.4_loc,2,4,40,loc,3,A,B,hij klopt,00:15:41.399,941399,00:15:42.119,942119,hij klopt
+123124,2.4_loc,2,4,40,loc,3,A,B,ja maar bij mij staat die in het midden,00:15:44.441,944441,00:15:46.893,946893,ja maar bij mij staat die in het midden
+123124,2.4_loc,2,4,40,loc,3,A,A,hm,00:15:46.880,946880,00:15:47.191,947191,hm
+123124,2.4_loc,2,4,40,loc,3,A,B,en dan helemaal naar de linkerkant,00:15:46.908,946908,00:15:48.975,948975,en dan helemaal naar de linkerkant
+123124,2.4_loc,2,4,40,loc,3,A,A,nee dan uh helemaal naar de linkerkant?,00:15:48.970,948970,00:15:51.449,951449,nee dan uh helemaal naar de linkerkant
+123124,2.4_loc,2,4,40,loc,3,A,B,ja de meest linkse,00:15:51.074,951074,00:15:52.700,952700,ja de meest linkse
+123124,2.4_loc,2,4,40,loc,3,A,A,nee nee nee nee,00:15:52.647,952647,00:15:53.500,953500,nee nee nee nee
+123124,2.4_loc,2,4,40,loc,3,A,B,dan is het geel,00:15:53.766,953766,00:15:54.617,954617,dan is het geel
+123124,2.5_ref,2,5,41,ref,10,B,B,um ja dit is uh dat figuurtje met daarachter een vlak op een standaardje en twee,00:15:55.920,955920,00:16:02.018,962018,um ja dit is uh dat figuurtje met daarachter een vlak op een standaardje en twee
+123124,2.5_ref,2,5,41,ref,10,B,B,paaltjes aan de zijkant die daar zo in (ge *breath* duwd) zijn,00:16:02.018,962018,00:16:06.754,966754,paaltjes aan de zijkant die daar zo in zijn
+123124,2.5_ref,2,5,41,ref,10,B,A,uh die dat vlak onderop?,00:16:07.176,967176,00:16:09.240,969240,uh die dat vlak onderop
+123124,2.5_ref,2,5,41,ref,10,B,B,uh dat vlak dat staat er zeg maar schuin achter,00:16:10.543,970543,00:16:13.033,973033,uh dat vlak dat staat er zeg maar schuin achter
+123124,2.5_ref,2,5,41,ref,10,B,B,op een standaardje,00:16:13.157,973157,00:16:14.315,974315,op een standaardje
+123124,2.5_ref,2,5,41,ref,10,B,B,lijkt het,00:16:14.437,974437,00:16:15.244,975244,lijkt het
+123124,2.5_ref,2,5,41,ref,10,B,B,zo staat die zo tegen dat figuurtje aan,00:16:15.721,975721,00:16:18.122,978122,zo staat die zo tegen dat figuurtje aan
+123124,2.5_ref,2,5,41,ref,10,B,B,en dan twee een soort van paaltjes,00:16:18.705,978705,00:16:21.246,981246,en dan twee een soort van paaltjes
+123124,2.5_ref,2,5,41,ref,10,B,A,oh,00:16:21.368,981368,00:16:22.046,982046,oh
+123124,2.5_ref,2,5,41,ref,10,B,B,één hele korte aan de,00:16:21.528,981528,00:16:23.358,983358,één hele korte aan de
+123124,2.5_ref,2,5,41,ref,10,B,A,die hamer,00:16:22.670,982670,00:16:23.626,983626,die hamer
+123124,2.5_ref,2,5,41,ref,10,B,B,uh ja,00:16:23.736,983736,00:16:25.329,985329,uh ja
+123124,2.5_ref,2,5,41,ref,10,B,A,d] ja dan is het #negen#,00:16:25.494,985494,00:16:26.930,986930,ja dan is het
+123124,2.5_loc,2,5,42,loc,10,B,B,en deze staat uh in het midden,00:16:28.811,988811,00:16:31.492,991492,en deze staat uh in het midden
+123124,2.5_loc,2,5,42,loc,10,B,A,hmhm,00:16:31.487,991487,00:16:31.861,991861,hmhm
+123124,2.5_loc,2,5,42,loc,10,B,B,iets omhoog,00:16:31.876,991876,00:16:32.997,992997,iets omhoog
+123124,2.5_loc,2,5,42,loc,10,B,B,en dan naar rechts,00:16:33.104,993104,00:16:35.199,995199,en dan naar rechts
+123124,2.5_loc,2,5,42,loc,10,B,B,maar niet helemaal het uiterste rechts maar,00:16:35.317,995317,00:16:37.667,997667,maar niet helemaal het uiterste rechts maar
+123124,2.5_loc,2,5,42,loc,10,B,A,eentje terug,00:16:37.507,997507,00:16:38.112,998112,eentje terug
+123124,2.5_loc,2,5,42,loc,10,B,B,ja,00:16:38.200,998200,00:16:38.811,998811,ja
+123124,2.5_loc,2,5,42,loc,10,B,A,ja dan is het hetzelfde,00:16:39.022,999022,00:16:39.992,999992,ja dan is het hetzelfde
+123124,2.6_ref,2,6,43,ref,11,A,A,uh even kijken dit deze heeft zo'n neus,00:16:42.215,1002215,00:16:45.588,1005588,uh even kijken dit deze heeft zon neus
+123124,2.6_ref,2,6,43,ref,11,A,A,um en een heel klein sprietje naar links is dat en *breath* um twee ja één kee] soort kegeltje een dubbel kegeltje en één,00:16:46.042,1006042,00:16:55.830,1015830,um en een heel klein sprietje naar links is dat en um twee ja één soort kegeltje een dubbel kegeltje en één
+123124,2.6_ref,2,6,43,ref,11,A,A,balkje omhoog,00:16:55.830,1015830,00:16:56.959,1016959,balkje omhoog
+123124,2.6_ref,2,6,43,ref,11,A,A,heel klein compact,00:16:58.590,1018590,00:17:00.330,1020330,heel klein compact
+123124,2.6_ref,2,6,43,ref,11,A,A,met zo'n bolle neus voorop,00:17:01.335,1021335,00:17:02.743,1022743,met zon bolle neus voorop
+123124,2.6_ref,2,6,43,ref,11,A,A,eigenlijk is het de bolle neus zonder zonder piercing eigenlijk,00:17:02.920,1022920,00:17:05.212,1025212,eigenlijk is het de bolle neus zonder zonder piercing eigenlijk
+123124,2.6_ref,2,6,43,ref,11,A,B,ja een bol een bolle neus voorop,00:17:02.999,1022999,00:17:04.831,1024831,ja een bol een bolle neus voorop
+123124,2.6_ref,2,6,43,ref,11,A,A,de bolle neus zonder piercing,00:17:05.249,1025249,00:17:06.418,1026418,de bolle neus zonder piercing
+123124,2.6_ref,2,6,43,ref,11,A,B,de bolle neus zonder piercing,00:17:05.771,1025771,00:17:07.567,1027567,de bolle neus zonder piercing
+123124,2.6_ref,2,6,43,ref,11,A,B,met boven een balkje aan de linkerkant een balkje,00:17:07.636,1027636,00:17:10.585,1030585,met boven een balkje aan de linkerkant een balkje
+123124,2.6_ref,2,6,43,ref,11,A,A,ja,00:17:10.211,1030211,00:17:10.689,1030689,ja
+123124,2.6_ref,2,6,43,ref,11,A,B,oké dat is #N#,00:17:11.100,1031100,00:17:12.290,1032290,oké dat is
+123124,2.6_loc,2,6,44,loc,11,A,A,en hij staat bij mij helemaal links heel klein beetje omhoog,00:17:13.332,1033332,00:17:16.034,1036034,en hij staat bij mij helemaal links heel klein beetje omhoog
+123124,2.6_loc,2,6,44,loc,11,A,B,uh nee dat is niet hetzelfde,00:17:16.882,1036882,00:17:18.432,1038432,uh nee dat is niet hetzelfde
+123124,2.7_ref,2,7,45,ref,12,B,B,um dit is die met uh aan de *breath* linkerkant dat soort omgevouwen met de Eiffeltoren er zo uh omgekeerd in gezet,00:17:20.105,1040105,00:17:29.642,1049642,um dit is die met uh aan de linkerkant dat soort omgevouwen met de eiffeltoren er zo uh omgekeerd in gezet
+123124,2.7_ref,2,7,45,ref,12,B,A,uh,00:17:30.446,1050446,00:17:31.328,1051328,uh
+123124,2.7_ref,2,7,45,ref,12,B,B,en aan de rechterkant een soort van plateautje,00:17:30.616,1050616,00:17:33.560,1053560,en aan de rechterkant een soort van plateautje
+123124,2.7_ref,2,7,45,ref,12,B,B,een rond plateautje,00:17:34.061,1054061,00:17:35.415,1055415,een rond plateautje
+123124,2.7_ref,2,7,45,ref,12,B,A,ja,00:17:36.754,1056754,00:17:37.857,1057857,ja
+123124,2.7_ref,2,7,45,ref,12,B,B,en aan de linkerkant een soort van C-vorm omgevouwen,00:17:37.263,1057263,00:17:40.528,1060528,en aan de linkerkant een soort van cvorm omgevouwen
+123124,2.7_ref,2,7,45,ref,12,B,A,oh ja ja ja ja ja ja ja,00:17:40.253,1060253,00:17:41.784,1061784,oh ja ja ja ja ja ja ja
+123124,2.7_ref,2,7,45,ref,12,B,A,even kijken,00:17:42.043,1062043,00:17:42.612,1062612,even kijken
+123124,2.7_ref,2,7,45,ref,12,B,A,met die met die spijker erin die Eiffeltoren inderdaad ja,00:17:43.393,1063393,00:17:46.261,1066261,met die met die spijker erin die eiffeltoren inderdaad ja
+123124,2.7_ref,2,7,45,ref,12,B,B,ja,00:17:45.313,1065313,00:17:45.736,1065736,ja
+123124,2.7_ref,2,7,45,ref,12,B,B,ja,00:17:45.890,1065890,00:17:46.472,1066472,ja
+123124,2.7_ref,2,7,45,ref,12,B,A,#zeven#,00:17:46.329,1066329,00:17:47.045,1067045,
+123124,2.7_loc,2,7,46,loc,12,B,B,en dit figuurtje staat um *breath* in het midden en dan naar links,00:17:48.332,1068332,00:17:54.609,1074609,en dit figuurtje staat um in het midden en dan naar links
+123124,2.7_loc,2,7,46,loc,12,B,A,hmhm,00:17:54.333,1074333,00:17:54.803,1074803,hmhm
+123124,2.7_loc,2,7,46,loc,12,B,B,en dan zou ik zeggen twee stapjes omhoog,00:17:55.352,1075352,00:17:58.219,1078219,en dan zou ik zeggen twee stapjes omhoog
+123124,2.7_loc,2,7,46,loc,12,B,A,um oeh hij staat bij mij ook wel een beetje naar links en iets omhoog heel klein beetje omhoog,00:17:59.390,1079390,00:18:04.852,1084852,um oeh hij staat bij mij ook wel een beetje naar links en iets omhoog heel klein beetje omhoog
+123124,2.7_loc,2,7,46,loc,12,B,B,nee het is het is wel iets verder dan heel klein beetje,00:18:05.504,1085504,00:18:08.129,1088129,nee het is het is wel iets verder dan heel klein beetje
+123124,2.7_loc,2,7,46,loc,12,B,A,oké,00:18:07.324,1087324,00:18:07.884,1087884,oké
+123124,2.7_loc,2,7,46,loc,12,B,A,nee dan *breath* mmm trouwens,00:18:07.935,1087935,00:18:12.156,1092156,nee dan mmm trouwens
+123124,2.7_loc,2,7,46,loc,12,B,B,ja wat is een beetje? wat is veel? *laugh*,00:18:12.324,1092324,00:18:14.671,1094671,ja wat is een beetje wat is veel
+123124,2.7_loc,2,7,46,loc,12,B,A,ja precies *laugh*,00:18:13.225,1093225,00:18:14.916,1094916,ja precies
+123124,2.7_loc,2,7,46,loc,12,B,A,uh kunnen er nog twee figuurtjes boven?,00:18:15.645,1095645,00:18:17.722,1097722,uh kunnen er nog twee figuurtjes boven
+123124,2.7_loc,2,7,46,loc,12,B,B,nou nee er kan nog één figuurtje boven,00:18:18.427,1098427,00:18:21.726,1101726,nou nee er kan nog één figuurtje boven
+123124,2.7_loc,2,7,46,loc,12,B,A,net,00:18:19.027,1099027,00:18:19.573,1099573,net
+123124,2.7_loc,2,7,46,loc,12,B,A,oh nee oké dan is het niet dezelfde plek,00:18:20.654,1100654,00:18:22.352,1102352,oh nee oké dan is het niet dezelfde plek
+123124,2.8_ref,2,8,47,ref,7,A,A,um dit is dat schapje waar jij het over had s] zo'n zo'n cupje met een schapje en daar staat dan nog iets op,00:18:25.119,1105119,00:18:30.880,1110880,um dit is dat schapje waar jij het over had zon zon cupje met een schapje en daar staat dan nog iets op
+123124,2.8_ref,2,8,47,ref,7,A,B,met een bu] een bakje erop,00:18:29.563,1109563,00:18:31.612,1111612,met een een bakje erop
+123124,2.8_ref,2,8,47,ref,7,A,A,ja,00:18:31.315,1111315,00:18:31.751,1111751,ja
+123124,2.8_ref,2,8,47,ref,7,A,B,dat is #P#,00:18:31.738,1111738,00:18:32.773,1112773,dat is
+123124,2.8_loc,2,8,48,loc,7,A,A,uh (oh ja),00:18:35.506,1115506,00:18:36.246,1116246,uh
+123124,2.8_loc,2,8,48,loc,7,A,A,en hij staat midden rechts,00:18:36.459,1116459,00:18:38.065,1118065,en hij staat midden rechts
+123124,2.8_loc,2,8,48,loc,7,A,A,bijna helemaal rechts,00:18:38.382,1118382,00:18:39.532,1119532,bijna helemaal rechts
+123124,2.8_loc,2,8,48,loc,7,A,B,in het midden,00:18:38.421,1118421,00:18:39.104,1119104,in het midden
+123124,2.8_loc,2,8,48,loc,7,A,B,in het midden en dan rechts,00:18:40.293,1120293,00:18:42.371,1122371,in het midden en dan rechts
+123124,2.8_loc,2,8,48,loc,7,A,A,ja,00:18:42.000,1122000,00:18:42.441,1122441,ja
+123124,2.8_loc,2,8,48,loc,7,A,B,past er nog een figuurtje n]?,00:18:42.524,1122524,00:18:45.183,1125183,past er nog een figuurtje
+123124,2.8_loc,2,8,48,loc,7,A,A,best wel nog één figuurtje daar rechts van denk ik ja,00:18:44.617,1124617,00:18:47.178,1127178,best wel nog één figuurtje daar rechts van denk ik ja
+123124,2.8_loc,2,8,48,loc,7,A,B,ja en dan is het denk ik wel dezelfde,00:18:47.864,1127864,00:18:50.237,1130237,ja en dan is het denk ik wel dezelfde
+123124,2.8_loc,2,8,48,loc,7,A,B,dan is het rood toch?,00:18:50.596,1130596,00:18:52.484,1132484,dan is het rood toch
+123124,2.8_loc,2,8,48,loc,7,A,B,als het hetzelfde is,00:18:52.777,1132777,00:18:53.677,1133677,als het hetzelfde is
+123124,2.8_loc,2,8,48,loc,7,A,A,ja,00:18:53.921,1133921,00:18:54.269,1134269,ja
+123124,2.9_ref,2,9,49,ref,6,B,B,um *smack one's lips* dit is het uh piercingpoppetje,00:18:56.736,1136736,00:18:59.620,1139620,um dit is het uh piercingpoppetje
+123124,2.9_ref,2,9,49,ref,6,B,A,hmhm,00:18:59.462,1139462,00:19:00.050,1140050,hmhm
+123124,2.9_ref,2,9,49,ref,6,B,B,met de bolle neus en daardoorheen een uh,00:18:59.654,1139654,00:19:02.167,1142167,met de bolle neus en daardoorheen een uh
+123124,2.9_ref,2,9,49,ref,6,B,A,ja,00:19:01.057,1141057,00:19:01.424,1141424,ja
+123124,2.9_ref,2,9,49,ref,6,B,A,dat is #vijf#,00:19:02.353,1142353,00:19:03.171,1143171,dat is
+123124,2.9_ref,2,9,49,ref,6,B,B,ja,00:19:03.245,1143245,00:19:03.706,1143706,ja
+123124,2.9_loc,2,9,50,loc,6,B,B,en die staat in het midden,00:19:04.159,1144159,00:19:06.375,1146375,en die staat in het midden
+123124,2.9_loc,2,9,50,loc,6,B,B,dan twee stapjes naar links of een beetje dan het midden van dat spectrum,00:19:06.773,1146773,00:19:11.724,1151724,dan twee stapjes naar links of een beetje dan het midden van dat spectrum
+123124,2.9_loc,2,9,50,loc,6,B,A,hmhm,00:19:09.914,1149914,00:19:10.416,1150416,hmhm
+123124,2.9_loc,2,9,50,loc,6,B,B,dan o] één stapje omhoog ongeveer,00:19:12.013,1152013,00:19:14.486,1154486,dan één stapje omhoog ongeveer
+123124,2.9_loc,2,9,50,loc,6,B,A,één stapje hij staat bij mij wel bijna helemaal bovenin,00:19:14.552,1154552,00:19:16.840,1156840,één stapje hij staat bij mij wel bijna helemaal bovenin
+123124,2.9_loc,2,9,50,loc,6,B,B,nee hij staat niet helemaal bijna bovenin nee,00:19:17.114,1157114,00:19:19.621,1159621,nee hij staat niet helemaal bijna bovenin nee
+123124,2.9_loc,2,9,50,loc,6,B,A,oké,00:19:18.413,1158413,00:19:18.840,1158840,oké
+123124,2.9_loc,2,9,50,loc,6,B,A,*click of the computer* dan geel,00:19:19.278,1159278,00:19:19.914,1159914,dan geel
+123124,2.10_ref,2,10,51,ref,13,A,A,um dit is die Pippi Langkous,00:19:21.143,1161143,00:19:24.063,1164063,um dit is die pippi langkous
+123124,2.10_ref,2,10,51,ref,13,A,A,met die die bolletjes,00:19:24.137,1164137,00:19:25.404,1165404,met die die bolletjes
+123124,2.10_ref,2,10,51,ref,13,A,B,ja,00:19:24.924,1164924,00:19:25.605,1165605,ja
+123124,2.10_ref,2,10,51,ref,13,A,A,die drie dingen,00:19:25.418,1165418,00:19:26.157,1166157,die drie dingen
+123124,2.10_ref,2,10,51,ref,13,A,B,oké dat is #J#,00:19:26.135,1166135,00:19:27.737,1167737,oké dat is
+123124,2.10_loc,2,10,52,loc,13,A,A,en hij staat helemaal rechts onderin,00:19:29.061,1169061,00:19:30.385,1170385,en hij staat helemaal rechts onderin
+123124,2.10_loc,2,10,52,loc,13,A,B,uh nee bij mij staat die niet helemaal rechts onderin,00:19:31.212,1171212,00:19:33.772,1173772,uh nee bij mij staat die niet helemaal rechts onderin
+123124,2.10_loc,2,10,52,loc,13,A,B,dat is geel,00:19:34.143,1174143,00:19:35.011,1175011,dat is geel
+123124,2.11_ref,2,11,53,ref,2,B,A,ja,00:19:35.394,1175394,00:19:35.673,1175673,ja
+123124,2.11_ref,2,11,53,ref,2,B,B,um deze heeft een piramide op zijn hoofd en aan de linkerkant een kogel die er bijna doorheen gaat,00:19:36.794,1176794,00:19:43.721,1183721,um deze heeft een piramide op zijn hoofd en aan de linkerkant een kogel die er bijna doorheen gaat
+123124,2.11_ref,2,11,53,ref,2,B,A,ja,00:19:42.707,1182707,00:19:42.997,1182997,ja
+123124,2.11_ref,2,11,53,ref,2,B,A,s] #zes#,00:19:43.397,1183397,00:19:44.442,1184442,
+123124,2.11_loc,2,11,54,loc,2,B,B,en dit poppetje staat um in het midden,00:19:45.337,1185337,00:19:48.636,1188636,en dit poppetje staat um in het midden
+123124,2.11_loc,2,11,54,loc,2,B,B,en dan uh twee stappen naar rechts,00:19:49.005,1189005,00:19:51.952,1191952,en dan uh twee stappen naar rechts
+123124,2.11_loc,2,11,54,loc,2,B,A,hmhm,00:19:52.227,1192227,00:19:52.663,1192663,hmhm
+123124,2.11_loc,2,11,54,loc,2,B,B,en een beetje naar onder,00:19:52.331,1192331,00:19:53.652,1193652,en een beetje naar onder
+123124,2.11_loc,2,11,54,loc,2,B,A,um,00:19:55.579,1195579,00:19:56.415,1196415,um
+123124,2.11_loc,2,11,54,loc,2,B,B,staat niet helemaal onderaan hij staat ook niet helemaal aan de rechterkant,00:19:56.939,1196939,00:20:00.791,1200791,staat niet helemaal onderaan hij staat ook niet helemaal aan de rechterkant
+123124,2.11_loc,2,11,54,loc,2,B,A,m],00:19:57.384,1197384,00:19:57.807,1197807,
+123124,2.11_loc,2,11,54,loc,2,B,A,kan er één zo nog één tussen of kunnen er nog wel twee tussen?,00:20:00.845,1200845,00:20:04.433,1204433,kan er één zo nog één tussen of kunnen er nog wel twee tussen
+123124,2.11_loc,2,11,54,loc,2,B,B,van vanuit welke kant?,00:20:04.906,1204906,00:20:06.257,1206257,van vanuit welke kant
+123124,2.11_loc,2,11,54,loc,2,B,A,van uh vanaf rechts,00:20:06.140,1206140,00:20:07.422,1207422,van uh vanaf rechts
+123124,2.11_loc,2,11,54,loc,2,B,B,vanaf rechts ja er zou nog één poppetje tussen kunnen,00:20:07.803,1207803,00:20:10.486,1210486,vanaf rechts ja er zou nog één poppetje tussen kunnen
+123124,2.11_loc,2,11,54,loc,2,B,B,beetje krap,00:20:10.567,1210567,00:20:11.555,1211555,beetje krap
+123124,2.11_loc,2,11,54,loc,2,B,A,ja nee dan is het op dezelfde plek,00:20:11.744,1211744,00:20:13.448,1213448,ja nee dan is het op dezelfde plek
+123124,2.11_loc,2,11,54,loc,2,B,A,rood,00:20:14.075,1214075,00:20:14.526,1214526,rood
+123124,2.12_ref,2,12,55,ref,15,A,A,uh even kijken dit is *breath* die olifant met die slurf zo en uh rechts heeft die dat,00:20:15.572,1215572,00:20:24.441,1224441,uh even kijken dit is die olifant met die slurf zo en uh rechts heeft die dat
+123124,2.12_ref,2,12,55,ref,15,A,A,ja die tetrisblok zeg maar,00:20:24.441,1224441,00:20:26.226,1226226,ja die tetrisblok zeg maar
+123124,2.12_ref,2,12,55,ref,15,A,B,zo'n armpje zo zou je het zo kunnen zien?,00:20:26.277,1226277,00:20:28.106,1228106,zon armpje zo zou je het zo kunnen zien
+123124,2.12_ref,2,12,55,ref,15,A,A,en twee,00:20:26.888,1226888,00:20:27.353,1227353,en twee
+123124,2.12_ref,2,12,55,ref,15,A,A,ja precies,00:20:27.367,1227367,00:20:28.025,1228025,ja precies
+123124,2.12_ref,2,12,55,ref,15,A,A,en twee sprietjes,00:20:28.063,1228063,00:20:29.125,1229125,en twee sprietjes
+123124,2.12_ref,2,12,55,ref,15,A,B,en,00:20:28.254,1228254,00:20:28.618,1228618,en
+123124,2.12_ref,2,12,55,ref,15,A,B,ja ja dat is #C#,00:20:28.966,1228966,00:20:30.355,1230355,ja ja dat is
+123124,2.12_ref,2,12,55,ref,15,A,A,en hij staat helemaal boven,00:20:30.502,1230502,00:20:32.038,1232038,en hij staat helemaal boven
+123124,2.12_loc,2,12,56,loc,15,A,B,ja,00:20:33.144,1233144,00:20:33.704,1233704,ja
+123124,2.12_loc,2,12,56,loc,15,A,A,en um een stuk naar rechts,00:20:33.730,1233730,00:20:37.694,1237694,en um een stuk naar rechts
+123124,2.12_loc,2,12,56,loc,15,A,A,m] zeg maar midden rechts zou ik zeggen,00:20:37.831,1237831,00:20:39.321,1239321,zeg maar midden rechts zou ik zeggen
+123124,2.12_loc,2,12,56,loc,15,A,B,ja dat klopt,00:20:40.137,1240137,00:20:41.303,1241303,ja dat klopt
+123124,2.12_loc,2,12,56,loc,15,A,B,geel,00:20:41.354,1241354,00:20:41.792,1241792,geel
+123124,2.12_loc,2,12,56,loc,15,A,B,nee,00:20:43.274,1243274,00:20:43.852,1243852,nee
+123124,2.12_loc,2,12,56,loc,15,A,A,nee dat is *laugh*,00:20:43.783,1243783,00:20:45.110,1245110,nee dat is
+123124,2.12_loc,2,12,56,loc,15,A,B,oh wa] oh *breath/laugh*,00:20:44.166,1244166,00:20:46.215,1246215,oh oh
+123124,2.12_loc,2,12,56,loc,15,A,A,ik hoorde het je zeggen,00:20:46.836,1246836,00:20:47.832,1247832,ik hoorde het je zeggen
+123124,2.12_loc,2,12,56,loc,15,A,A,maakt niet uit we gaan door,00:20:47.869,1247869,00:20:48.902,1248902,maakt niet uit we gaan door
+123124,2.12_loc,2,12,56,loc,15,A,B,dan denk ik ik denk hardop weet je voor fouten te voorkomen maar,00:20:49.351,1249351,00:20:52.513,1252513,dan denk ik ik denk hardop weet je voor fouten te voorkomen maar
+123124,2.12_loc,2,12,56,loc,15,A,A,precies,00:20:50.741,1250741,00:20:51.563,1251563,precies
+123124,2.13_ref,2,13,57,ref,8,B,B,um *smack one's lips* d] ja dit is uh ja ik zie het als een karatepoppetje,00:20:53.073,1253073,00:20:57.944,1257944,um ja dit is uh ja ik zie het als een karatepoppetje
+123124,2.13_ref,2,13,57,ref,8,B,B,met aan uh de voorkant wel nog een soort Pinokkio-neus,00:20:58.309,1258309,00:21:02.387,1262387,met aan uh de voorkant wel nog een soort pinokkioneus
+123124,2.13_ref,2,13,57,ref,8,B,A,ja,00:21:02.269,1262269,00:21:02.700,1262700,ja
+123124,2.13_ref,2,13,57,ref,8,B,B,die naar rechts gaat,00:21:02.889,1262889,00:21:04.654,1264654,die naar rechts gaat
+123124,2.13_ref,2,13,57,ref,8,B,A,ja,00:21:04.569,1264569,00:21:04.977,1264977,ja
+123124,2.13_ref,2,13,57,ref,8,B,B,en aan de onderkant en aan de rechterkant een soort van gebogen dingetjes,00:21:05.044,1265044,00:21:09.864,1269864,en aan de onderkant en aan de rechterkant een soort van gebogen dingetjes
+123124,2.13_ref,2,13,57,ref,8,B,A,ja,00:21:08.027,1268027,00:21:08.417,1268417,ja
+123124,2.13_ref,2,13,57,ref,8,B,A,en hij heeft zo'n suf gek hoedje op,00:21:09.189,1269189,00:21:11.184,1271184,en hij heeft zon suf gek hoedje op
+123124,2.13_ref,2,13,57,ref,8,B,B,uh ja,00:21:11.056,1271056,00:21:11.676,1271676,uh ja
+123124,2.13_ref,2,13,57,ref,8,B,A,ja,00:21:11.629,1271629,00:21:12.110,1272110,ja
+123124,2.13_ref,2,13,57,ref,8,B,A,#negen#,00:21:12.480,1272480,00:21:13.048,1273048,
+123124,2.13_ref,2,13,57,ref,8,B,A,*click of the computer* geel ja,00:21:14.137,1274137,00:21:15.465,1275465,geel ja
+123124,2.13_loc,2,13,58,loc,8,B,B,en dit poppetje staat helemaal op de onderste rij,00:21:15.577,1275577,00:21:18.728,1278728,en dit poppetje staat helemaal op de onderste rij
+123124,2.13_loc,2,13,58,loc,8,B,A,hmhm,00:21:18.603,1278603,00:21:19.017,1279017,hmhm
+123124,2.13_loc,2,13,58,loc,8,B,B,en dan een stukje naar links,00:21:19.085,1279085,00:21:20.585,1280585,en dan een stukje naar links
+123124,2.13_loc,2,13,58,loc,8,B,A,ja zelfde plek,00:21:20.474,1280474,00:21:21.487,1281487,ja zelfde plek
+123124,2.13_loc,2,13,58,loc,8,B,A,dus dat is rood,00:21:21.642,1281642,00:21:22.397,1282397,dus dat is rood
+123124,2.13_loc,2,13,58,loc,8,B,B,ja,00:21:22.540,1282540,00:21:23.084,1283084,ja
+123124,2.14_ref,2,14,59,ref,1,A,A,check,00:21:24.167,1284167,00:21:24.868,1284868,check
+123124,2.14_ref,2,14,59,ref,1,A,A,uh dit is dat ruimteschip,00:21:25.242,1285242,00:21:26.725,1286725,uh dit is dat ruimteschip
+123124,2.14_ref,2,14,59,ref,1,A,A,met uh die twee torentjes blokkentorentjes erin een antenne en een *breath* ja en een soort tv of zo gewoon een vierkantje aan de voorkant,00:21:27.645,1287645,00:21:36.026,1296026,met uh die twee torentjes blokkentorentjes erin een antenne en een ja en een soort tv of zo gewoon een vierkantje aan de voorkant
+123124,2.14_ref,2,14,59,ref,1,A,A,een f] een vlak,00:21:36.833,1296833,00:21:37.877,1297877,een een vlak
+123124,2.14_ref,2,14,59,ref,1,A,B,ja met twee twee blokkentorens aan de linkerkant,00:21:36.854,1296854,00:21:40.875,1300875,ja met twee twee blokkentorens aan de linkerkant
+123124,2.14_ref,2,14,59,ref,1,A,A,ja,00:21:38.621,1298621,00:21:39.108,1299108,ja
+123124,2.14_ref,2,14,59,ref,1,A,A,ja,00:21:39.628,1299628,00:21:40.090,1300090,ja
+123124,2.14_ref,2,14,59,ref,1,A,B,dat is #G#,00:21:40.909,1300909,00:21:41.872,1301872,dat is
+123124,2.14_loc,2,14,60,loc,1,A,A,en hij staat bijna helemaal in het midden een beetje naar beneden een beetje naar links,00:21:42.605,1302605,00:21:46.165,1306165,en hij staat bijna helemaal in het midden een beetje naar beneden een beetje naar links
+123124,2.14_loc,2,14,60,loc,1,A,B,ja,00:21:46.550,1306550,00:21:47.024,1307024,ja
+123124,2.14_loc,2,14,60,loc,1,A,B,dus dat is rood,00:21:47.323,1307323,00:21:48.889,1308889,dus dat is rood
+123124,2.14_loc,2,14,60,loc,1,A,A,ja,00:21:48.980,1308980,00:21:49.395,1309395,ja
+123124,2.14_loc,2,14,60,loc,1,A,B,even checken,00:21:50.277,1310277,00:21:51.324,1311324,even checken
+123124,2.14_loc,2,14,60,loc,1,A,A,yeah,00:21:51.268,1311268,00:21:51.873,1311873,yeah
+123124,2.15_ref,2,15,61,ref,4,B,B,uh dit is de kip,00:21:52.998,1312998,00:21:54.205,1314205,uh dit is de kip
+123124,2.15_ref,2,15,61,ref,4,B,B,met aan de ling] rechterkant die twee of dat dat isteken,00:21:54.238,1314238,00:21:58.646,1318646,met aan de rechterkant die twee of dat dat isteken
+123124,2.15_ref,2,15,61,ref,4,B,A,ja,00:21:57.832,1317832,00:21:58.238,1318238,ja
+123124,2.15_ref,2,15,61,ref,4,B,A,#twee#,00:21:59.203,1319203,00:21:59.690,1319690,
+123124,2.15_loc,2,15,62,loc,4,B,B,en dit poppetje staat in het midden en dan een stuk naar links en een beetje naar onder,00:22:01.558,1321558,00:22:07.679,1327679,en dit poppetje staat in het midden en dan een stuk naar links en een beetje naar onder
+123124,2.15_loc,2,15,62,loc,4,B,A,uh *breath* ja beetje midden linksonder zeg maar?,00:22:08.210,1328210,00:22:13.441,1333441,uh ja beetje midden linksonder zeg maar
+123124,2.15_loc,2,15,62,loc,4,B,A,als als dat zo'n fa] als dat als dat een als dat een v] als we die *breath* het hele scherm in twee vierkantjes onderverdelen staat,00:22:14.523,1334523,00:22:20.814,1340814,als als dat zon als dat als dat een als dat een als we die het hele scherm in twee vierkantjes onderverdelen staat
+123124,2.15_loc,2,15,62,loc,4,B,B,ja,00:22:19.125,1339125,00:22:19.861,1339861,ja
+123124,2.15_loc,2,15,62,loc,4,B,B,ja dan staat die dan staat die aardig in het midden denk ik ja,00:22:19.885,1339885,00:22:22.801,1342801,ja dan staat die dan staat die aardig in het midden denk ik ja
+123124,2.15_loc,2,15,62,loc,4,B,A,ja,00:22:22.029,1342029,00:22:22.532,1342532,ja
+123124,2.15_loc,2,15,62,loc,4,B,A,oké dan staat die op dezelfde plek rood,00:22:22.672,1342672,00:22:24.565,1344565,oké dan staat die op dezelfde plek rood
+123124,2.16_ref,2,16,63,ref,5,A,A,uh dat is dit dat WALL-E-poppetje met uh dat handje met een buisje erop en zo'n blokje bovenop,00:22:26.738,1346738,00:22:33.888,1353888,uh dat is dit dat wallepoppetje met uh dat handje met een buisje erop en zon blokje bovenop
+123124,2.16_ref,2,16,63,ref,5,A,A,twee van die *breath* ja a] soort van armpjes of zo aan de links rechts,00:22:33.930,1353930,00:22:39.367,1359367,twee van die ja soort van armpjes of zo aan de links rechts
+123124,2.16_ref,2,16,63,ref,5,A,B,mmm,00:22:34.077,1354077,00:22:34.419,1354419,mmm
+123124,2.16_ref,2,16,63,ref,5,A,B,oh met het uh,00:22:38.086,1358086,00:22:39.048,1359048,oh met het uh
+123124,2.16_ref,2,16,63,ref,5,A,B,bedoel je met het uh vierkante vlak erachter op een standaard?,00:22:39.251,1359251,00:22:42.463,1362463,bedoel je met het uh vierkante vlak erachter op een standaard
+123124,2.16_ref,2,16,63,ref,5,A,A,nee niet op de standaard,00:22:43.077,1363077,00:22:44.651,1364651,nee niet op de standaard
+123124,2.16_ref,2,16,63,ref,5,A,B,mmm,00:22:45.441,1365441,00:22:46.306,1366306,mmm
+123124,2.16_ref,2,16,63,ref,5,A,A,nee met um *breath* zo'n heel klein buisje die op een klein armpje staat,00:22:45.650,1365650,00:22:50.970,1370970,nee met um zon heel klein buisje die op een klein armpje staat
+123124,2.16_ref,2,16,63,ref,5,A,B,oh,00:22:49.463,1369463,00:22:50.419,1370419,oh
+123124,2.16_ref,2,16,63,ref,5,A,B,ja zeg maar de de beker,00:22:50.577,1370577,00:22:52.133,1372133,ja zeg maar de de beker
+123124,2.16_ref,2,16,63,ref,5,A,A,de beker?,00:22:53.434,1373434,00:22:54.095,1374095,de beker
+123124,2.16_ref,2,16,63,ref,5,A,B,ja dat zeg maar als je hebt gewonnen zo'n trofee,00:22:54.556,1374556,00:22:56.907,1376907,ja dat zeg maar als je hebt gewonnen zon trofee
+123124,2.16_ref,2,16,63,ref,5,A,A,nee nee nee niet nee niet de beker,00:22:55.953,1375953,00:22:57.739,1377739,nee nee nee niet nee niet de beker
+123124,2.16_ref,2,16,63,ref,5,A,B,uh,00:22:57.156,1377156,00:22:57.859,1377859,uh
+123124,2.16_ref,2,16,63,ref,5,A,A,nee dit is um die jij zei WALL-E-poppetje vond ik een hele goede,00:22:58.224,1378224,00:23:01.679,1381679,nee dit is um die jij zei wallepoppetje vond ik een hele goede
+123124,2.16_ref,2,16,63,ref,5,A,A,uh hij is h] best wel klein,00:23:02.105,1382105,00:23:03.988,1383988,uh hij is best wel klein
+123124,2.16_ref,2,16,63,ref,5,A,A,er steekt niet zoveel uit eigenlijk,00:23:04.024,1384024,00:23:05.545,1385545,er steekt niet zoveel uit eigenlijk
+123124,2.16_ref,2,16,63,ref,5,A,B,oh en heeft die zo zo'n handje zo met een cilinder erop?,00:23:05.922,1385922,00:23:09.366,1389366,oh en heeft die zo zon handje zo met een cilinder erop
+123124,2.16_ref,2,16,63,ref,5,A,A,ja,00:23:08.216,1388216,00:23:08.733,1388733,ja
+123124,2.16_ref,2,16,63,ref,5,A,A,precies,00:23:09.027,1389027,00:23:09.536,1389536,precies
+123124,2.16_ref,2,16,63,ref,5,A,A,die ja,00:23:09.584,1389584,00:23:09.998,1389998,die ja
+123124,2.16_ref,2,16,63,ref,5,A,B,oké ja,00:23:09.613,1389613,00:23:10.404,1390404,oké ja
+123124,2.16_ref,2,16,63,ref,5,A,B,uh dat is #E#,00:23:10.785,1390785,00:23:12.012,1392012,uh dat is
+123124,2.16_loc,2,16,64,loc,5,A,A,en hij staat midden,00:23:13.560,1393560,00:23:15.319,1395319,en hij staat midden
+123124,2.16_loc,2,16,64,loc,5,A,A,beetje naar rechts beetje naar beneden,00:23:15.907,1395907,00:23:17.142,1397142,beetje naar rechts beetje naar beneden
+123124,2.16_loc,2,16,64,loc,5,A,A,heel klein beetje,00:23:17.293,1397293,00:23:18.136,1398136,heel klein beetje
+123124,2.16_loc,2,16,64,loc,5,A,B,een beetje naar rechts beetje naar bunee],00:23:18.063,1398063,00:23:19.275,1399275,een beetje naar rechts beetje naar
+123124,2.16_loc,2,16,64,loc,5,A,B,nee,00:23:19.314,1399314,00:23:19.716,1399716,nee
+123124,2.16_loc,2,16,64,loc,5,A,A,ja,00:23:19.417,1399417,00:23:19.803,1399803,ja
+123124,2.16_loc,2,16,64,loc,5,A,B,bij mij staat die een beetje omhoog,00:23:19.736,1399736,00:23:20.976,1400976,bij mij staat die een beetje omhoog
+123124,2.16_loc,2,16,64,loc,5,A,B,dus dat klopt niet dat is geel,00:23:21.015,1401015,00:23:22.682,1402682,dus dat klopt niet dat is geel
+123124,2.16_loc,2,16,64,loc,5,A,A,nee,00:23:21.106,1401106,00:23:21.490,1401490,nee
+123124,2.16_loc,2,16,64,loc,5,A,A,ja,00:23:23.349,1403349,00:23:23.782,1403782,ja
+123124,2.16_loc,2,16,64,loc,5,A,B,ja,00:23:23.769,1403769,00:23:24.164,1404164,ja
+123124,3.1_ref,3,1,65,ref,9,B,B,um dit is uh de Pinokkio *breath* die op een soort klein smal standaardje staat met aan de achterkant een cirkel *breath* en,00:23:25.977,1405977,00:23:34.844,1414844,um dit is uh de pinokkio die op een soort klein smal standaardje staat met aan de achterkant een cirkel en
+123124,3.1_ref,3,1,65,ref,9,B,B,achter op zijn hoofd een soort plukje,00:23:34.844,1414844,00:23:36.666,1416666,achter op zijn hoofd een soort plukje
+123124,3.1_ref,3,1,65,ref,9,B,A,ja #acht#,00:23:37.098,1417098,00:23:38.447,1418447,ja
+123124,3.1_loc,3,1,66,loc,9,B,B,en uh staat *breath* naar b] helemaal naar boven,00:23:40.831,1420831,00:23:45.096,1425096,en uh staat naar helemaal naar boven
+123124,3.1_loc,3,1,66,loc,9,B,A,hmhm,00:23:45.087,1425087,00:23:45.529,1425529,hmhm
+123124,3.1_loc,3,1,66,loc,9,B,B,en dan een flink stuk naar rechts,00:23:45.424,1425424,00:23:47.548,1427548,en dan een flink stuk naar rechts
+123124,3.1_loc,3,1,66,loc,9,B,A,ja,00:23:47.940,1427940,00:23:48.308,1428308,ja
+123124,3.1_loc,3,1,66,loc,9,B,A,staat die bij jou helemaal alleen ook?,00:23:48.374,1428374,00:23:49.569,1429569,staat die bij jou helemaal alleen ook
+123124,3.1_loc,3,1,66,loc,9,B,A,bij jou?,00:23:49.826,1429826,00:23:50.261,1430261,bij jou
+123124,3.1_loc,3,1,66,loc,9,B,B,hij staat bij mij uh aardig alleen ja *laugh*,00:23:50.046,1430046,00:23:52.243,1432243,hij staat bij mij uh aardig alleen ja
+123124,3.1_loc,3,1,66,loc,9,B,A,ja,00:23:51.311,1431311,00:23:51.631,1431631,ja
+123124,3.1_loc,3,1,66,loc,9,B,A,oké dan hebben we dezelfde denk ik,00:23:51.676,1431676,00:23:53.073,1433073,oké dan hebben we dezelfde denk ik
+123124,3.2_ref,3,2,67,ref,10,A,A,uh dit is die hamer,00:23:55.511,1435511,00:23:57.059,1437059,uh dit is die hamer
+123124,3.2_ref,3,2,67,ref,10,A,A,de hamer met de t] ja die uh,00:23:57.517,1437517,00:24:00.309,1440309,de hamer met de ja die uh
+123124,3.2_ref,3,2,67,ref,10,A,B,met het uh plateautje aan de achterkant met standaardje?,00:24:00.188,1440188,00:24:03.049,1443049,met het uh plateautje aan de achterkant met standaardje
+123124,3.2_ref,3,2,67,ref,10,A,A,ja precies,00:24:02.821,1442821,00:24:03.816,1443816,ja precies
+123124,3.2_ref,3,2,67,ref,10,A,B,dat is #F# *click of the computer*,00:24:03.545,1443545,00:24:04.988,1444988,dat is
+123124,3.2_loc,3,2,68,loc,10,A,A,en hij staat uh op de middelste rij en dan iets naar links halverwege links,00:24:05.210,1445210,00:24:10.257,1450257,en hij staat uh op de middelste rij en dan iets naar links halverwege links
+123124,3.2_loc,3,2,68,loc,10,A,B,ha] echt iets naar links dat een tikje links of echt halverwege?,00:24:10.800,1450800,00:24:14.171,1454171,echt iets naar links dat een tikje links of echt halverwege
+123124,3.2_loc,3,2,68,loc,10,A,A,halverwege links,00:24:13.524,1453524,00:24:14.501,1454501,halverwege links
+123124,3.2_loc,3,2,68,loc,10,A,B,nee dat is niet hetzelfde dus dat is geel,00:24:14.722,1454722,00:24:17.174,1457174,nee dat is niet hetzelfde dus dat is geel
+123124,3.2_loc,3,2,68,loc,10,A,A,ja,00:24:17.185,1457185,00:24:17.596,1457596,ja
+123124,3.3_ref,3,3,69,ref,15,B,B,um dit is die uh met aan de voorkant een slurf,00:24:19.976,1459976,00:24:22.799,1462799,um dit is die uh met aan de voorkant een slurf
+123124,3.3_ref,3,3,69,ref,15,B,A,hmhm,00:24:22.919,1462919,00:24:23.333,1463333,hmhm
+123124,3.3_ref,3,3,69,ref,15,B,B,boven op het hoofd twee ja cilindertjes of rechthoekjes,00:24:22.996,1462996,00:24:27.574,1467574,boven op het hoofd twee ja cilindertjes of rechthoekjes
+123124,3.3_ref,3,3,69,ref,15,B,A,ja,00:24:26.724,1466724,00:24:27.045,1467045,ja
+123124,3.3_ref,3,3,69,ref,15,B,A,#dertien#,00:24:27.441,1467441,00:24:28.109,1468109,
+123124,3.3_ref,3,3,69,ref,15,B,B,en het armpje,00:24:27.697,1467697,00:24:28.493,1468493,en het armpje
+123124,3.3_loc,3,3,70,loc,15,B,B,en staat helemaal uh links bovenin,00:24:29.413,1469413,00:24:33.462,1473462,en staat helemaal uh links bovenin
+123124,3.3_loc,3,3,70,loc,15,B,A,nee hij staat bij mij linksmidden,00:24:33.936,1473936,00:24:35.442,1475442,nee hij staat bij mij linksmidden
+123124,3.3_loc,3,3,70,loc,15,B,B,nee,00:24:35.353,1475353,00:24:35.933,1475933,nee
+123124,3.3_loc,3,3,70,loc,15,B,A,geel,00:24:36.036,1476036,00:24:36.501,1476501,geel
+123124,3.4_ref,3,4,71,ref,12,A,A,uh oeh dat is die Eiffeltoren en die arm en dat plateautje,00:24:38.457,1478457,00:24:42.635,1482635,uh oeh dat is die eiffeltoren en die arm en dat plateautje
+123124,3.4_ref,3,4,71,ref,12,A,A,die ze vastheeft,00:24:42.878,1482878,00:24:43.873,1483873,die ze vastheeft
+123124,3.4_ref,3,4,71,ref,12,A,B,oh ja ja met het omgevouwen stukje,00:24:43.688,1483688,00:24:47.575,1487575,oh ja ja met het omgevouwen stukje
+123124,3.4_ref,3,4,71,ref,12,A,A,zo,00:24:44.017,1484017,00:24:44.424,1484424,zo
+123124,3.4_ref,3,4,71,ref,12,A,A,ja,00:24:47.607,1487607,00:24:47.900,1487900,ja
+123124,3.4_ref,3,4,71,ref,12,A,B,dat is #C#,00:24:48.199,1488199,00:24:49.188,1489188,dat is
+123124,3.4_loc,3,4,72,loc,12,A,A,en hij staat in het midden,00:24:50.554,1490554,00:24:51.613,1491613,en hij staat in het midden
+123124,3.4_loc,3,4,72,loc,12,A,A,iets naar boven,00:24:52.081,1492081,00:24:52.593,1492593,iets naar boven
+123124,3.4_loc,3,4,72,loc,12,A,B,nee,00:24:53.421,1493421,00:24:53.921,1493921,nee
+123124,3.4_loc,3,4,72,loc,12,A,B,dat klopt niet dus dan is het geel,00:24:54.041,1494041,00:24:55.988,1495988,dat klopt niet dus dan is het geel
+123124,3.4_loc,3,4,72,loc,12,A,A,ja,00:24:56.104,1496104,00:24:56.571,1496571,ja
+123124,3.5_ref,3,5,73,ref,1,B,B,uh dit is uh d] dat poppetje met aan de linkerkant twee blokkentorens die *breath* het hoofd ingaan aan de voorkant een groot vierkant (vak/vlak),00:24:58.893,1498893,00:25:07.577,1507577,uh dit is uh dat poppetje met aan de linkerkant twee blokkentorens die het hoofd ingaan aan de voorkant een groot vierkant
+123124,3.5_ref,3,5,73,ref,1,B,A,ja,00:25:07.550,1507550,00:25:07.930,1507930,ja
+123124,3.5_ref,3,5,73,ref,1,B,A,dat is een ruimteschip,00:25:07.974,1507974,00:25:08.982,1508982,dat is een ruimteschip
+123124,3.5_ref,3,5,73,ref,1,B,B,ja zoiets,00:25:09.068,1509068,00:25:10.302,1510302,ja zoiets
+123124,3.5_ref,3,5,73,ref,1,B,A,#negen#,00:25:10.014,1510014,00:25:10.614,1510614,
+123124,3.5_loc,3,5,74,loc,1,B,B,en staat midden,00:25:11.345,1511345,00:25:12.951,1512951,en staat midden
+123124,3.5_loc,3,5,74,loc,1,B,B,en dan een tikje naar links,00:25:13.511,1513511,00:25:15.144,1515144,en dan een tikje naar links
+123124,3.5_loc,3,5,74,loc,1,B,A,ja,00:25:15.074,1515074,00:25:15.483,1515483,ja
+123124,3.5_loc,3,5,74,loc,1,B,B,en naar onder,00:25:15.280,1515280,00:25:16.093,1516093,en naar onder
+123124,3.5_loc,3,5,74,loc,1,B,A,ja,00:25:16.099,1516099,00:25:16.363,1516363,ja
+123124,3.5_loc,3,5,74,loc,1,B,A,maar niet helemaal onder,00:25:16.451,1516451,00:25:17.637,1517637,maar niet helemaal onder
+123124,3.5_loc,3,5,74,loc,1,B,B,niet helemaal onder,00:25:17.536,1517536,00:25:18.597,1518597,niet helemaal onder
+123124,3.5_loc,3,5,74,loc,1,B,A,ja,00:25:18.447,1518447,00:25:18.806,1518806,ja
+123124,3.5_loc,3,5,74,loc,1,B,A,dan is het hetzelfde rood *click of the computer*,00:25:19.007,1519007,00:25:20.428,1520428,dan is het hetzelfde rood
+123124,3.6_ref,3,6,75,ref,4,A,A,uh dit is de kip,00:25:21.583,1521583,00:25:23.356,1523356,uh dit is de kip
+123124,3.6_ref,3,6,75,ref,4,A,B,de kip,00:25:24.072,1524072,00:25:24.596,1524596,de kip
+123124,3.6_ref,3,6,75,ref,4,A,B,uh dat is #M#,00:25:24.922,1524922,00:25:26.210,1526210,uh dat is
+123124,3.6_ref,3,6,75,ref,4,A,A,met het isteken,00:25:25.524,1525524,00:25:26.422,1526422,met het isteken
+123124,3.6_ref,3,6,75,ref,4,A,B,ja,00:25:26.464,1526464,00:25:27.017,1527017,ja
+123124,3.6_loc,3,6,76,loc,4,A,A,en hij staat l] bijna helemaal linksonder,00:25:28.982,1528982,00:25:31.320,1531320,en hij staat bijna helemaal linksonder
+123124,3.6_loc,3,6,76,loc,4,A,B,ja,00:25:31.575,1531575,00:25:31.988,1531988,ja
+123124,3.6_loc,3,6,76,loc,4,A,B,dat is dezelfde plek dus rood,00:25:32.250,1532250,00:25:34.452,1534452,dat is dezelfde plek dus rood
+123124,3.6_loc,3,6,76,loc,4,A,A,ja,00:25:34.279,1534279,00:25:34.669,1534669,ja
+123124,3.7_ref,3,7,77,ref,7,B,B,uh dit is het uh emmertje met het schapje ervoor,00:25:36.189,1536189,00:25:39.215,1539215,uh dit is het uh emmertje met het schapje ervoor
+123124,3.7_ref,3,7,77,ref,7,B,A,ja,00:25:39.627,1539627,00:25:39.954,1539954,ja
+123124,3.7_ref,3,7,77,ref,7,B,A,uh even kijken waar staat die?,00:25:40.076,1540076,00:25:41.910,1541910,uh even kijken waar staat die
+123124,3.7_ref,3,7,77,ref,7,B,A,#veertien#,00:25:43.827,1543827,00:25:44.539,1544539,
+123124,3.7_loc,3,7,78,loc,7,B,B,en staat eigenlijk in het midden onder,00:25:46.877,1546877,00:25:49.865,1549865,en staat eigenlijk in het midden onder
+123124,3.7_loc,3,7,78,loc,7,B,A,helemaal onder?,00:25:49.791,1549791,00:25:50.586,1550586,helemaal onder
+123124,3.7_loc,3,7,78,loc,7,B,B,helemaal op de onderste rij staat die,00:25:50.776,1550776,00:25:52.398,1552398,helemaal op de onderste rij staat die
+123124,3.7_loc,3,7,78,loc,7,B,A,ja dan is het dezelfde plek *click of the computer*,00:25:52.063,1552063,00:25:53.540,1553540,ja dan is het dezelfde plek
+123124,3.8_ref,3,8,79,ref,16,A,A,um dit is met die twee joysticks eentje bovenop eentje aan de zijkant en die bl] die blokkentoren erin,00:25:54.976,1554976,00:26:01.148,1561148,um dit is met die twee joysticks eentje bovenop eentje aan de zijkant en die die blokkentoren erin
+123124,3.8_ref,3,8,79,ref,16,A,B,ja dat is #J#,00:26:01.321,1561321,00:26:03.121,1563121,ja dat is
+123124,3.8_loc,3,8,80,loc,16,A,A,en hij staat in het midden en dan een stukje naar rechts,00:26:03.785,1563785,00:26:07.069,1567069,en hij staat in het midden en dan een stukje naar rechts
+123124,3.8_loc,3,8,80,loc,16,A,A,halverwege rechts,00:26:07.127,1567127,00:26:08.327,1568327,halverwege rechts
+123124,3.8_loc,3,8,80,loc,16,A,B,halverwege rechts?,00:26:08.366,1568366,00:26:09.657,1569657,halverwege rechts
+123124,3.8_loc,3,8,80,loc,16,A,A,ja,00:26:09.336,1569336,00:26:09.735,1569735,ja
+123124,3.8_loc,3,8,80,loc,16,A,B,nee hij staat bij mij echt één tikje naar rechts,00:26:10.143,1570143,00:26:12.190,1572190,nee hij staat bij mij echt één tikje naar rechts
+123124,3.8_loc,3,8,80,loc,16,A,B,dus dan,00:26:12.732,1572732,00:26:13.385,1573385,dus dan
+123124,3.8_loc,3,8,80,loc,16,A,A,nee dan nee hij staat wel echt een stuk naar rechts,00:26:12.809,1572809,00:26:14.896,1574896,nee dan nee hij staat wel echt een stuk naar rechts
+123124,3.8_loc,3,8,80,loc,16,A,B,nee dan is het geel,00:26:14.785,1574785,00:26:16.087,1576087,nee dan is het geel
+123124,3.8_loc,3,8,80,loc,16,A,A,ja,00:26:15.622,1575622,00:26:16.126,1576126,ja
+123124,3.9_ref,3,9,81,ref,13,B,B,uh dit is de Pippi Langkous uh *breath/laugh*,00:26:18.802,1578802,00:26:21.062,1581062,uh dit is de pippi langkous uh
+123124,3.9_ref,3,9,81,ref,13,B,A,ja #elf#,00:26:20.781,1580781,00:26:22.000,1582000,ja
+123124,3.9_loc,3,9,82,loc,13,B,A,nice oh goede *laugh*,00:26:22.472,1582472,00:26:24.282,1584282,nice oh goede
+123124,3.9_loc,3,9,82,loc,13,B,B,en die staat in het midden,00:26:24.784,1584784,00:26:27.089,1587089,en die staat in het midden
+123124,3.9_loc,3,9,82,loc,13,B,B,en dan naar links,00:26:27.444,1587444,00:26:30.089,1590089,en dan naar links
+123124,3.9_loc,3,9,82,loc,13,B,A,hmhm,00:26:30.170,1590170,00:26:30.661,1590661,hmhm
+123124,3.9_loc,3,9,82,loc,13,B,B,hij staat best wel misschien een heel klein bee] beetje naar onder,00:26:31.022,1591022,00:26:33.588,1593588,hij staat best wel misschien een heel klein beetje naar onder
+123124,3.9_loc,3,9,82,loc,13,B,A,mmm,00:26:34.970,1594970,00:26:35.918,1595918,mmm
+123124,3.9_loc,3,9,82,loc,13,B,B,en dan een tikje naar li] ja twee tikjes naar links,00:26:35.298,1595298,00:26:38.330,1598330,en dan een tikje naar ja twee tikjes naar links
+123124,3.9_loc,3,9,82,loc,13,B,A,oeh vind ik moeilijk,00:26:38.797,1598797,00:26:40.340,1600340,oeh vind ik moeilijk
+123124,3.9_loc,3,9,82,loc,13,B,B,beetje een vage omschrijving dit van waar die staat,00:26:40.580,1600580,00:26:42.974,1602974,beetje een vage omschrijving dit van waar die staat
+123124,3.9_loc,3,9,82,loc,13,B,A,ja want hij staat bij mij ook wel midden een beetje naar links,00:26:42.880,1602880,00:26:45.997,1605997,ja want hij staat bij mij ook wel midden een beetje naar links
+123124,3.9_loc,3,9,82,loc,13,B,B,nou als je zoals jij zei als je dat vak in vier stukken zou verdelen,00:26:45.334,1605334,00:26:48.911,1608911,nou als je zoals jij zei als je dat vak in vier stukken zou verdelen
+123124,3.9_loc,3,9,82,loc,13,B,A,ja,00:26:48.095,1608095,00:26:48.646,1608646,ja
+123124,3.9_loc,3,9,82,loc,13,B,B,en dan neem je het vak linksonder dan zit die wel echt boven,00:26:49.133,1609133,00:26:52.389,1612389,en dan neem je het vak linksonder dan zit die wel echt boven
+123124,3.9_loc,3,9,82,loc,13,B,A,hmhm,00:26:50.692,1610692,00:26:51.168,1611168,hmhm
+123124,3.9_loc,3,9,82,loc,13,B,B,in dat vak,00:26:52.702,1612702,00:26:53.727,1613727,in dat vak
+123124,3.9_loc,3,9,82,loc,13,B,A,helemaal rechtsboven in dat vak,00:26:53.660,1613660,00:26:54.868,1614868,helemaal rechtsboven in dat vak
+123124,3.9_loc,3,9,82,loc,13,B,B,ja aardig rechtsboven zou nog een beetje meer naar rechts kunnen,00:26:55.203,1615203,00:26:57.853,1617853,ja aardig rechtsboven zou nog een beetje meer naar rechts kunnen
+123124,3.9_loc,3,9,82,loc,13,B,A,mja ik denk dat het wel hetzelfde is,00:26:57.276,1617276,00:26:58.993,1618993,mja ik denk dat het wel hetzelfde is
+123124,3.9_loc,3,9,82,loc,13,B,A,ja,00:26:59.015,1619015,00:26:59.251,1619251,ja
+123124,3.10_ref,3,10,83,ref,2,A,A,uh met de piramide bovenop,00:27:01.778,1621778,00:27:04.228,1624228,uh met de piramide bovenop
+123124,3.10_ref,3,10,83,ref,2,A,B,ja en de kogel die er bijna doorheen gaat,00:27:04.379,1624379,00:27:06.542,1626542,ja en de kogel die er bijna doorheen gaat
+123124,3.10_ref,3,10,83,ref,2,A,A,piramide en een kogel ja,00:27:05.527,1625527,00:27:06.659,1626659,piramide en een kogel ja
+123124,3.10_ref,3,10,83,ref,2,A,B,#E# *click of the computer*,00:27:06.701,1626701,00:27:07.528,1627528,
+123124,3.10_loc,3,10,84,loc,2,A,B,waar staat die?,00:27:09.725,1629725,00:27:10.844,1630844,waar staat die
+123124,3.10_loc,3,10,84,loc,2,A,A,oh sorry *laugh*,00:27:10.633,1630633,00:27:11.875,1631875,oh sorry
+123124,3.10_loc,3,10,84,loc,2,A,A,ik vergeet dat de hele tijd,00:27:12.191,1632191,00:27:13.059,1633059,ik vergeet dat de hele tijd
+123124,3.10_loc,3,10,84,loc,2,A,A,um hij staat een uh even kijken een beetje naar beneden,00:27:13.441,1633441,00:27:17.860,1637860,um hij staat een uh even kijken een beetje naar beneden
+123124,3.10_loc,3,10,84,loc,2,A,A,zeg maar halverwege naar beneden,00:27:18.034,1638034,00:27:19.579,1639579,zeg maar halverwege naar beneden
+123124,3.10_loc,3,10,84,loc,2,A,A,en een tikje naar rechts,00:27:19.728,1639728,00:27:21.548,1641548,en een tikje naar rechts
+123124,3.10_loc,3,10,84,loc,2,A,B,nee bij mij staat die wel echt n] halverwege rechts,00:27:22.299,1642299,00:27:25.453,1645453,nee bij mij staat die wel echt halverwege rechts
+123124,3.10_loc,3,10,84,loc,2,A,B,dus,00:27:26.302,1646302,00:27:26.897,1646897,dus
+123124,3.10_loc,3,10,84,loc,2,A,A,uh nee nee daar staat die niet,00:27:26.380,1646380,00:27:28.262,1648262,uh nee nee daar staat die niet
+123124,3.10_loc,3,10,84,loc,2,A,B,nee,00:27:27.453,1647453,00:27:27.881,1647881,nee
+123124,3.10_loc,3,10,84,loc,2,A,B,dus dan is het geel,00:27:28.049,1648049,00:27:29.083,1649083,dus dan is het geel
+123124,3.11_ref,3,11,85,ref,11,B,B,uh een bolle neus,00:27:31.835,1651835,00:27:34.014,1654014,uh een bolle neus
+123124,3.11_ref,3,11,85,ref,11,B,B,bovenop een soort kegel,00:27:34.211,1654211,00:27:36.565,1656565,bovenop een soort kegel
+123124,3.11_ref,3,11,85,ref,11,B,B,en een f] uh rechthoekje en aan de andere kant een soort ook iets,00:27:36.793,1656793,00:27:40.983,1660983,en een uh rechthoekje en aan de andere kant een soort ook iets
+123124,3.11_ref,3,11,85,ref,11,B,A,hmhm,00:27:36.930,1656930,00:27:37.390,1657390,hmhm
+123124,3.11_ref,3,11,85,ref,11,B,A,ja,00:27:39.786,1659786,00:27:40.058,1660058,ja
+123124,3.11_ref,3,11,85,ref,11,B,A,#negen#,00:27:40.695,1660695,00:27:41.491,1661491,
+123124,3.11_ref,3,11,85,ref,11,B,A,dit is de piercing zo] de neus zonder piercing,00:27:41.530,1661530,00:27:43.675,1663675,dit is de piercing de neus zonder piercing
+123124,3.11_ref,3,11,85,ref,11,B,B,ja de neus zonder piercing,00:27:43.348,1663348,00:27:45.061,1665061,ja de neus zonder piercing
+123124,3.11_ref,3,11,85,ref,11,B,A,ja,00:27:44.655,1664655,00:27:45.142,1665142,ja
+123124,3.11_loc,3,11,86,loc,11,B,B,en die staat uh flink stuk naar links,00:27:45.185,1665185,00:27:48.315,1668315,en die staat uh flink stuk naar links
+123124,3.11_loc,3,11,86,loc,11,B,A,hmhm,00:27:48.169,1668169,00:27:48.601,1668601,hmhm
+123124,3.11_loc,3,11,86,loc,11,B,B,en in het midden,00:27:48.963,1668963,00:27:50.073,1670073,en in het midden
+123124,3.11_loc,3,11,86,loc,11,B,A,nee hij staat bij mij helemaal bovenin,00:27:50.123,1670123,00:27:51.441,1671441,nee hij staat bij mij helemaal bovenin
+123124,3.11_loc,3,11,86,loc,11,B,B,nee,00:27:51.526,1671526,00:27:51.978,1671978,nee
+123124,3.11_loc,3,11,86,loc,11,B,A,dus geel *click of the computer*,00:27:51.577,1671577,00:27:52.368,1672368,dus geel
+123124,3.12_ref,3,12,87,ref,6,A,A,uh dit is de neus met piercing,00:27:53.701,1673701,00:27:55.112,1675112,uh dit is de neus met piercing
+123124,3.12_ref,3,12,87,ref,6,A,B,neus met piercing dat is #A#,00:27:55.478,1675478,00:27:57.455,1677455,neus met piercing dat is
+123124,3.12_ref,3,12,87,ref,6,A,A,oh dat is toevallig,00:27:55.626,1675626,00:27:56.442,1676442,oh dat is toevallig
+123124,3.12_loc,3,12,88,loc,6,A,A,en hij staat bij mij uh in als we rechtsonder zo'n vak zouden hebben zou die precies in het midden staan,00:27:58.082,1678082,00:28:02.704,1682704,en hij staat bij mij uh in als we rechtsonder zon vak zouden hebben zou die precies in het midden staan
+123124,3.12_loc,3,12,88,loc,6,A,B,nee bij mij staat die echt in het midden van het rechterscherm,00:28:03.391,1683391,00:28:07.700,1687700,nee bij mij staat die echt in het midden van het rechterscherm
+123124,3.12_loc,3,12,88,loc,6,A,A,uh ja,00:28:09.083,1689083,00:28:10.473,1690473,uh ja
+123124,3.12_loc,3,12,88,loc,6,A,A,maar staat die ook naar beneden of naar boven?,00:28:10.615,1690615,00:28:12.412,1692412,maar staat die ook naar beneden of naar boven
+123124,3.12_loc,3,12,88,loc,6,A,B,nee echt in gewoon echt in het midden van het rechterscherm,00:28:12.026,1692026,00:28:14.440,1694440,nee echt in gewoon echt in het midden van het rechterscherm
+123124,3.12_loc,3,12,88,loc,6,A,A,oh nee,00:28:12.502,1692502,00:28:13.024,1693024,oh nee
+123124,3.12_loc,3,12,88,loc,6,A,A,oh zo ja ja,00:28:13.235,1693235,00:28:14.299,1694299,oh zo ja ja
+123124,3.12_loc,3,12,88,loc,6,A,A,ja nee dan dan klopt het niet,00:28:14.419,1694419,00:28:16.010,1696010,ja nee dan dan klopt het niet
+123124,3.12_loc,3,12,88,loc,6,A,B,dus dat klopt niet dus dan is het rood,00:28:14.675,1694675,00:28:16.942,1696942,dus dat klopt niet dus dan is het rood
+123124,3.12_loc,3,12,88,loc,6,A,A,gee],00:28:16.319,1696319,00:28:16.623,1696623,
+123124,3.12_loc,3,12,88,loc,6,A,A,geel,00:28:16.991,1696991,00:28:17.270,1697270,geel
+123124,3.12_loc,3,12,88,loc,6,A,B,geel geel oh goed dat jij het nog zegt,00:28:17.090,1697090,00:28:19.477,1699477,geel geel oh goed dat jij het nog zegt
+123124,3.12_loc,3,12,88,loc,6,A,A,goed dat je hardop denkt *laugh*,00:28:19.037,1699037,00:28:20.396,1700396,goed dat je hardop denkt
+123124,3.13_ref,3,13,89,ref,5,B,B,uh dit is uh de serveerster die zo met,00:28:21.790,1701790,00:28:25.472,1705472,uh dit is uh de serveerster die zo met
+123124,3.13_ref,3,13,89,ref,5,B,A,ja,00:28:24.727,1704727,00:28:25.194,1705194,ja
+123124,3.13_ref,3,13,89,ref,5,B,A,#vijftien# met de Eiffeltoren,00:28:25.603,1705603,00:28:26.873,1706873,met de eiffeltoren
+123124,3.13_ref,3,13,89,ref,5,B,B,nee,00:28:27.127,1707127,00:28:27.508,1707508,nee
+123124,3.13_ref,3,13,89,ref,5,B,A,oh whoe,00:28:27.472,1707472,00:28:29.924,1709924,oh whoe
+123124,3.13_ref,3,13,89,ref,5,B,B,oh *laugh*,00:28:28.186,1708186,00:28:29.394,1709394,oh
+123124,3.13_ref,3,13,89,ref,5,B,B,oh maar volgens mij heb ik ook een keer w] WALL-E-robotpoppetje gezegd,00:28:29.838,1709838,00:28:32.661,1712661,oh maar volgens mij heb ik ook een keer wallerobotpoppetje gezegd
+123124,3.13_ref,3,13,89,ref,5,B,B,uh bij deze bovenop een uh,00:28:33.189,1713189,00:28:35.616,1715616,uh bij deze bovenop een uh
+123124,3.13_ref,3,13,89,ref,5,B,A,oh ja met uh met het cilindertje bedoel je,00:28:33.956,1713956,00:28:36.181,1716181,oh ja met uh met het cilindertje bedoel je
+123124,3.13_ref,3,13,89,ref,5,B,B,ja met een cilindertje en bovenop een ja een lang uh hoe heet dat? een rechthoek zo'n lang vlak,00:28:36.316,1716316,00:28:40.833,1720833,ja met een cilindertje en bovenop een ja een lang uh hoe heet dat een rechthoek zon lang vlak
+123124,3.13_ref,3,13,89,ref,5,B,A,ja,00:28:36.891,1716891,00:28:37.271,1717271,ja
+123124,3.13_ref,3,13,89,ref,5,B,A,ja,00:28:40.509,1720509,00:28:40.987,1720987,ja
+123124,3.13_ref,3,13,89,ref,5,B,B,ja,00:28:41.085,1721085,00:28:41.486,1721486,ja
+123124,3.13_ref,3,13,89,ref,5,B,A,oké zullen we die vanaf nu WALL-E noemen?,00:28:41.159,1721159,00:28:43.005,1723005,oké zullen we die vanaf nu walle noemen
+123124,3.13_ref,3,13,89,ref,5,B,B,ja noemen we die WALL-E uh als codetaal *breath/laugh*,00:28:42.941,1722941,00:28:45.088,1725088,ja noemen we die walle uh als codetaal
+123124,3.13_ref,3,13,89,ref,5,B,A,en dan is de andere,00:28:43.686,1723686,00:28:44.793,1724793,en dan is de andere
+123124,3.13_ref,3,13,89,ref,5,B,A,en dan is de andere de Eiffeltoren,00:28:44.999,1724999,00:28:46.481,1726481,en dan is de andere de eiffeltoren
+123124,3.13_ref,3,13,89,ref,5,B,B,j] ja,00:28:45.913,1725913,00:28:46.677,1726677,ja
+123124,3.13_ref,3,13,89,ref,5,B,A,oké één,00:28:46.733,1726733,00:28:47.526,1727526,oké één
+123124,3.13_loc,3,13,90,loc,5,B,B,uh en dit poppetje staat in het midden en dan helemaal omhoog,00:28:48.864,1728864,00:28:52.961,1732961,uh en dit poppetje staat in het midden en dan helemaal omhoog
+123124,3.13_loc,3,13,90,loc,5,B,A,ja,00:28:53.551,1733551,00:28:53.927,1733927,ja
+123124,3.13_loc,3,13,90,loc,5,B,A,klopt,00:28:54.170,1734170,00:28:54.691,1734691,klopt
+123124,3.13_loc,3,13,90,loc,5,B,A,rood *click of the computer*,00:28:54.835,1734835,00:28:55.322,1735322,rood
+123124,3.14_ref,3,14,91,ref,8,A,A,uh *breath* dit is die Karate Kid,00:28:56.935,1736935,00:29:00.455,1740455,uh dit is die karate kid
+123124,3.14_ref,3,14,91,ref,8,A,B,Karate Kid waar staat Karate Kid?,00:29:00.499,1740499,00:29:03.759,1743759,karate kid waar staat karate kid
+123124,3.14_ref,3,14,91,ref,8,A,A,met het Pinokkio-neusje en de twee dingen,00:29:03.261,1743261,00:29:05.374,1745374,met het pinokkioneusje en de twee dingen
+123124,3.14_ref,3,14,91,ref,8,A,B,ja,00:29:05.114,1745114,00:29:05.545,1745545,ja
+123124,3.14_ref,3,14,91,ref,8,A,A,ja je weet het oké,00:29:05.654,1745654,00:29:06.282,1746282,ja je weet het oké
+123124,3.14_ref,3,14,91,ref,8,A,B,dat is #H#,00:29:06.043,1746043,00:29:07.064,1747064,dat is
+123124,3.14_loc,3,14,92,loc,8,A,A,en hij staat links hij staat midden in het link] linkerbovenvak ja,00:29:08.343,1748343,00:29:12.078,1752078,en hij staat links hij staat midden in het linkerbovenvak ja
+123124,3.14_loc,3,14,92,loc,8,A,B,ja dat klopt dus rood,00:29:12.194,1752194,00:29:13.929,1753929,ja dat klopt dus rood
+123124,3.14_loc,3,14,92,loc,8,A,B,geel wa] nee wat?,00:29:14.524,1754524,00:29:16.158,1756158,geel nee wat
+123124,3.14_loc,3,14,92,loc,8,A,A,roo] rood ja sorry rood,00:29:15.674,1755674,00:29:17.237,1757237,rood ja sorry rood
+123124,3.14_loc,3,14,92,loc,8,A,B,het klopt het klopt dan is het rood,00:29:16.625,1756625,00:29:18.474,1758474,het klopt het klopt dan is het rood
+123124,3.14_loc,3,14,92,loc,8,A,A,ja het klopt rood *laugh*,00:29:17.296,1757296,00:29:18.616,1758616,ja het klopt rood
+123124,3.15_ref,3,15,93,ref,3,B,A,ja,00:29:19.628,1759628,00:29:19.943,1759943,ja
+123124,3.15_ref,3,15,93,ref,3,B,B,uh dit is uh zeg maar de winnaarsbeker,00:29:20.651,1760651,00:29:23.926,1763926,uh dit is uh zeg maar de winnaarsbeker
+123124,3.15_ref,3,15,93,ref,3,B,A,ja,00:29:23.811,1763811,00:29:24.366,1764366,ja
+123124,3.15_ref,3,15,93,ref,3,B,B,met dat gedraaide,00:29:24.216,1764216,00:29:25.376,1765376,met dat gedraaide
+123124,3.15_ref,3,15,93,ref,3,B,A,#tien#,00:29:25.252,1765252,00:29:25.749,1765749,
+123124,3.15_loc,3,15,94,loc,3,B,B,en deze staat *breath* ja als je het linkerondervlak neemt best wel in het midden,00:29:26.681,1766681,00:29:32.405,1772405,en deze staat ja als je het linkerondervlak neemt best wel in het midden
+123124,3.15_loc,3,15,94,loc,3,B,A,nee hij staat bij mij helemaal hij staat bij mij helemaal o],00:29:32.553,1772553,00:29:34.595,1774595,nee hij staat bij mij helemaal hij staat bij mij helemaal
+123124,3.15_loc,3,15,94,loc,3,B,B,in het midden,00:29:33.096,1773096,00:29:33.819,1773819,in het midden
+123124,3.15_loc,3,15,94,loc,3,B,B,ja helemaal onder maar in het m] een beetje in het midden van dat vak,00:29:33.943,1773943,00:29:36.325,1776325,ja helemaal onder maar in het een beetje in het midden van dat vak
+123124,3.15_loc,3,15,94,loc,3,B,A,oh,00:29:35.602,1775602,00:29:36.042,1776042,oh
+123124,3.15_loc,3,15,94,loc,3,B,A,helemaal onderin?,00:29:36.572,1776572,00:29:37.471,1777471,helemaal onderin
+123124,3.15_loc,3,15,94,loc,3,B,B,helemaal onderin wel ja,00:29:37.585,1777585,00:29:38.836,1778836,helemaal onderin wel ja
+123124,3.15_loc,3,15,94,loc,3,B,A,en linksmidden ja is hetzelfde,00:29:38.276,1778276,00:29:39.722,1779722,en linksmidden ja is hetzelfde
+123124,3.15_loc,3,15,94,loc,3,B,A,rood,00:29:40.654,1780654,00:29:41.212,1781212,rood
+123124,3.16_ref,3,16,95,ref,14,A,A,uh dit is de omhelzing,00:29:41.980,1781980,00:29:43.359,1783359,uh dit is de omhelzing
+123124,3.16_ref,3,16,95,ref,14,A,A,met het ei bovenop,00:29:43.508,1783508,00:29:44.501,1784501,met het ei bovenop
+123124,3.16_ref,3,16,95,ref,14,A,B,m],00:29:43.866,1783866,00:29:44.251,1784251,
+123124,3.16_ref,3,16,95,ref,14,A,B,oh ja dat is #L#,00:29:44.448,1784448,00:29:46.014,1786014,oh ja dat is
+123124,3.16_loc,3,16,96,loc,14,A,A,en hij staat *breath* even kijken *breath* stukje omhoog stukje naar links,00:29:46.727,1786727,00:29:52.315,1792315,en hij staat even kijken stukje omhoog stukje naar links
+123124,3.16_loc,3,16,96,loc,14,A,B,ja dat klopt dus geel,00:29:53.262,1793262,00:29:54.929,1794929,ja dat klopt dus geel
+123124,3.16_loc,3,16,96,loc,14,A,A,rood,00:29:55.410,1795410,00:29:55.994,1795994,rood
+123124,3.16_loc,3,16,96,loc,14,A,B,rood,00:29:55.974,1795974,00:29:56.885,1796885,rood
+123124,3.16_loc,3,16,96,loc,14,A,B,zou het de concentratie zijn of? *laugh*,00:29:58.425,1798425,00:30:00.421,1800421,zou het de concentratie zijn of
+123124,3.16_loc,3,16,96,loc,14,A,A,(het *breath* probeer eens) als je het de hele tijd hardop zegt dan uh komt het goed *laugh*,00:29:59.635,1799635,00:30:03.794,1803794,als je het de hele tijd hardop zegt dan uh komt het goed
+123124,3.16_loc,3,16,96,loc,14,A,B,ja,00:30:02.296,1802296,00:30:02.956,1802956,ja
+123124,4.1_ref,4,1,97,ref,10,B,B,uh dit is uh met de twee paaltjes die een beetje aan de onderkant er zo in geduwd zijn en aan de achterkant *breath* een vierkant vlak met een standaardje,00:30:04.665,1804665,00:30:13.967,1813967,uh dit is uh met de twee paaltjes die een beetje aan de onderkant er zo in geduwd zijn en aan de achterkant een vierkant vlak met een standaardje
+123124,4.1_ref,4,1,97,ref,10,B,A,uh oh je bedoelt de hamer,00:30:15.584,1815584,00:30:17.646,1817646,uh oh je bedoelt de hamer
+123124,4.1_ref,4,1,97,ref,10,B,B,ja ik zat te twijfelen ik wist niet of jij deze de hamer noemde *laugh*,00:30:17.631,1817631,00:30:20.618,1820618,ja ik zat te twijfelen ik wist niet of jij deze de hamer noemde
+123124,4.1_ref,4,1,97,ref,10,B,A,ja dat is de hamer inderdaad,00:30:19.905,1819905,00:30:21.294,1821294,ja dat is de hamer inderdaad
+123124,4.1_ref,4,1,97,ref,10,B,B,oké dan uh de hamer,00:30:21.079,1821079,00:30:22.685,1822685,oké dan uh de hamer
+123124,4.1_ref,4,1,97,ref,10,B,A,dus #drie#,00:30:21.317,1821317,00:30:22.423,1822423,dus
+123124,4.1_loc,4,1,98,loc,10,B,B,en deze staat uh helemaal onderin,00:30:23.520,1823520,00:30:25.938,1825938,en deze staat uh helemaal onderin
+123124,4.1_loc,4,1,98,loc,10,B,B,en dan een stukje naar links,00:30:26.294,1826294,00:30:27.519,1827519,en dan een stukje naar links
+123124,4.1_loc,4,1,98,loc,10,B,A,um bijna helemaal naar links of het midden van links?,00:30:28.010,1828010,00:30:31.423,1831423,um bijna helemaal naar links of het midden van links
+123124,4.1_loc,4,1,98,loc,10,B,B,nee hij staat niet b] er staat nog een ander figuurtje ook naast,00:30:31.035,1831035,00:30:33.799,1833799,nee hij staat niet er staat nog een ander figuurtje ook naast
+123124,4.1_loc,4,1,98,loc,10,B,A,rechts van,00:30:33.212,1833212,00:30:33.969,1833969,rechts van
+123124,4.1_loc,4,1,98,loc,10,B,B,links van,00:30:34.575,1834575,00:30:35.674,1835674,links van
+123124,4.1_loc,4,1,98,loc,10,B,B,wacht,00:30:36.110,1836110,00:30:36.689,1836689,wacht
+123124,4.1_loc,4,1,98,loc,10,B,A,dus,00:30:36.197,1836197,00:30:36.648,1836648,dus
+123124,4.1_loc,4,1,98,loc,10,B,B,hij staat helemaal onderin,00:30:36.949,1836949,00:30:38.188,1838188,hij staat helemaal onderin
+123124,4.1_loc,4,1,98,loc,10,B,A,ja,00:30:37.954,1837954,00:30:38.413,1838413,ja
+123124,4.1_loc,4,1,98,loc,10,B,B,en dan een stuk naar links,00:30:38.619,1838619,00:30:40.521,1840521,en dan een stuk naar links
+123124,4.1_loc,4,1,98,loc,10,B,A,ja,00:30:40.584,1840584,00:30:41.036,1841036,ja
+123124,4.1_loc,4,1,98,loc,10,B,B,maar er er zou er nog aan de andere kant zeg maar hier nog wel twee figuurtjes tussen passen,00:30:41.003,1841003,00:30:44.895,1844895,maar er er zou er nog aan de andere kant zeg maar hier nog wel twee figuurtjes tussen passen
+123124,4.1_loc,4,1,98,loc,10,B,A,hij s],00:30:41.110,1841110,00:30:41.406,1841406,hij
+123124,4.1_loc,4,1,98,loc,10,B,A,twee wel,00:30:44.647,1844647,00:30:45.382,1845382,twee wel
+123124,4.1_loc,4,1,98,loc,10,B,A,oké nee er past er maar één bij mij,00:30:45.657,1845657,00:30:47.032,1847032,oké nee er past er maar één bij mij
+123124,4.1_loc,4,1,98,loc,10,B,B,oké,00:30:47.103,1847103,00:30:47.684,1847684,oké
+123124,4.1_loc,4,1,98,loc,10,B,A,dat is uh geel *click of the computer*,00:30:47.177,1847177,00:30:48.447,1848447,dat is uh geel
+123124,4.2_ref,4,2,99,ref,15,A,A,um de olifant,00:30:49.462,1849462,00:30:51.085,1851085,um de olifant
+123124,4.2_ref,4,2,99,ref,15,A,B,de olifant even zeg maar m] met de arm zo,00:30:51.559,1851559,00:30:55.756,1855756,de olifant even zeg maar met de arm zo
+123124,4.2_ref,4,2,99,ref,15,A,A,ja met de arm de olifant met de arm,00:30:55.099,1855099,00:30:56.790,1856790,ja met de arm de olifant met de arm
+123124,4.2_ref,4,2,99,ref,15,A,B,#J#,00:30:56.316,1856316,00:30:57.097,1857097,
+123124,4.2_loc,4,2,100,loc,15,A,A,helemaal midden onderin,00:30:58.971,1858971,00:31:01.484,1861484,helemaal midden onderin
+123124,4.2_loc,4,2,100,loc,15,A,B,en dan een stukje naar links ook?,00:31:02.095,1862095,00:31:04.038,1864038,en dan een stukje naar links ook
+123124,4.2_loc,4,2,100,loc,15,A,A,heel klein tikje naar links,00:31:03.705,1863705,00:31:04.943,1864943,heel klein tikje naar links
+123124,4.2_loc,4,2,100,loc,15,A,B,uh rechts bedoel ik,00:31:05.103,1865103,00:31:06.181,1866181,uh rechts bedoel ik
+123124,4.2_loc,4,2,100,loc,15,A,A,oh sorry naar rechts ja ja je hebt gelijk ja,00:31:05.986,1865986,00:31:07.830,1867830,oh sorry naar rechts ja ja je hebt gelijk ja
+123124,4.2_loc,4,2,100,loc,15,A,B,rechts ja dan klopt het dus dan is het rood,00:31:06.754,1866754,00:31:09.085,1869085,rechts ja dan klopt het dus dan is het rood
+123124,4.2_loc,4,2,100,loc,15,A,A,ja,00:31:08.670,1868670,00:31:09.033,1869033,ja
+123124,4.2_loc,4,2,100,loc,15,A,A,yeah,00:31:09.421,1869421,00:31:09.928,1869928,yeah
+123124,4.3_ref,4,3,101,ref,6,B,B,uh dit is uh de de neus met piercing,00:31:11.744,1871744,00:31:14.866,1874866,uh dit is uh de de neus met piercing
+123124,4.3_ref,4,3,101,ref,6,B,B,en het plukje bovenop,00:31:15.144,1875144,00:31:16.231,1876231,en het plukje bovenop
+123124,4.3_ref,4,3,101,ref,6,B,A,um l] #vijf#,00:31:15.260,1875260,00:31:18.581,1878581,um
+123124,4.3_loc,4,3,102,loc,6,B,B,en deze staat in het midden,00:31:19.788,1879788,00:31:21.926,1881926,en deze staat in het midden
+123124,4.3_loc,4,3,102,loc,6,B,A,hmhm,00:31:21.984,1881984,00:31:22.362,1882362,hmhm
+123124,4.3_loc,4,3,102,loc,6,B,B,en dan stukje naar rechts,00:31:22.707,1882707,00:31:25.628,1885628,en dan stukje naar rechts
+123124,4.3_loc,4,3,102,loc,6,B,A,stukje of heel stuk?,00:31:26.080,1886080,00:31:27.969,1887969,stukje of heel stuk
+123124,4.3_loc,4,3,102,loc,6,B,B,nou daar passen aan de buitenkant nog wel twee poppetjes naast,00:31:27.943,1887943,00:31:31.684,1891684,nou daar passen aan de buitenkant nog wel twee poppetjes naast
+123124,4.3_loc,4,3,102,loc,6,B,A,nee bu] nee bij mij echt maar één,00:31:31.198,1891198,00:31:34.265,1894265,nee nee bij mij echt maar één
+123124,4.3_loc,4,3,102,loc,6,B,A,dus dat is geel,00:31:35.741,1895741,00:31:37.252,1897252,dus dat is geel
+123124,4.3_loc,4,3,102,loc,6,B,B,ja,00:31:37.570,1897570,00:31:38.206,1898206,ja
+123124,4.3_loc,4,3,102,loc,6,B,A,ja *click of the computer*,00:31:38.017,1898017,00:31:38.339,1898339,ja
+123124,4.4_ref,4,4,103,ref,1,A,A,uh het ruimteschip met de antenne bovenop en de twee blokkentorens die erin steken aan de linkerkant,00:31:39.574,1899574,00:31:44.996,1904996,uh het ruimteschip met de antenne bovenop en de twee blokkentorens die erin steken aan de linkerkant
+123124,4.4_ref,4,4,103,ref,1,A,B,ja dat is #D#,00:31:45.378,1905378,00:31:46.591,1906591,ja dat is
+123124,4.4_loc,4,4,104,loc,1,A,A,en hij staat nou bijna helemaal midden een heel klein beetje naar boven heel klein beetje naar links,00:31:47.703,1907703,00:31:51.990,1911990,en hij staat nou bijna helemaal midden een heel klein beetje naar boven heel klein beetje naar links
+123124,4.4_loc,4,4,104,loc,1,A,B,ja klopt,00:31:51.744,1911744,00:31:52.822,1912822,ja klopt
+123124,4.4_loc,4,4,104,loc,1,A,B,dan is het rood,00:31:52.978,1912978,00:31:54.182,1914182,dan is het rood
+123124,4.4_loc,4,4,104,loc,1,A,A,ja,00:31:53.811,1913811,00:31:54.225,1914225,ja
+123124,4.4_loc,4,4,104,loc,1,A,B,ja,00:31:54.243,1914243,00:31:54.512,1914512,ja
+123124,4.5_ref,4,5,105,ref,16,B,B,uh dit is uh joystick boven joystick links,00:31:56.106,1916106,00:31:59.531,1919531,uh dit is uh joystick boven joystick links
+123124,4.5_ref,4,5,105,ref,16,B,A,ja,00:31:59.427,1919427,00:31:59.947,1919947,ja
+123124,4.5_ref,4,5,105,ref,16,B,B,blokkentoren rechts,00:31:59.558,1919558,00:32:00.786,1920786,blokkentoren rechts
+123124,4.5_ref,4,5,105,ref,16,B,A,uh *breath* #negen#,00:32:00.855,1920855,00:32:03.342,1923342,uh
+123124,4.5_loc,4,5,106,loc,16,B,B,en deze staat uh in het midden ,00:32:04.479,1924479,00:32:06.921,1926921,en deze staat uh in het midden
+123124,4.5_loc,4,5,106,loc,16,B,B,een beetje naar onder,00:32:06.954,1926954,00:32:08.089,1928089,een beetje naar onder
+123124,4.5_loc,4,5,106,loc,16,B,B,en dan naar rechts,00:32:08.493,1928493,00:32:09.785,1929785,en dan naar rechts
+123124,4.5_loc,4,5,106,loc,16,B,B,aan de andere kant past nog één figuurtje ongeveer,00:32:09.899,1929899,00:32:12.174,1932174,aan de andere kant past nog één figuurtje ongeveer
+123124,4.5_loc,4,5,106,loc,16,B,A,nee n] nou hij staat bij mij wel best wel in het midden,00:32:12.068,1932068,00:32:14.373,1934373,nee nou hij staat bij mij wel best wel in het midden
+123124,4.5_loc,4,5,106,loc,16,B,A,dus dat is geel *click of the computer*,00:32:14.628,1934628,00:32:15.325,1935325,dus dat is geel
+123124,4.6_ref,4,6,107,ref,13,A,A,uh Pippi Langkous,00:32:16.543,1936543,00:32:17.905,1937905,uh pippi langkous
+123124,4.6_ref,4,6,107,ref,13,A,B,ja dat is #P#,00:32:19.961,1939961,00:32:21.323,1941323,ja dat is
+123124,4.6_ref,4,6,107,ref,13,A,A,het is altijd even zoeken *laugh*,00:32:21.829,1941829,00:32:22.889,1942889,het is altijd even zoeken
+123124,4.6_ref,4,6,107,ref,13,A,B,ja,00:32:22.368,1942368,00:32:23.168,1943168,ja
+123124,4.6_loc,4,6,108,loc,13,A,A,we zijn nu met langer bezig met zoeken dan uh hij staat uh boven,00:32:23.228,1943228,00:32:26.114,1946114,we zijn nu met langer bezig met zoeken dan uh hij staat uh boven
+123124,4.6_loc,4,6,108,loc,13,A,A,en een beetje naar rechts,00:32:26.582,1946582,00:32:27.556,1947556,en een beetje naar rechts
+123124,4.6_loc,4,6,108,loc,13,A,B,een beetje naar uh? staat die?,00:32:27.967,1947967,00:32:30.443,1950443,een beetje naar uh staat die
+123124,4.6_loc,4,6,108,loc,13,A,A,hij s] er kan nog eentje boven en er kunnen nog wel,00:32:30.328,1950328,00:32:33.338,1953338,hij er kan nog eentje boven en er kunnen nog wel
+123124,4.6_loc,4,6,108,loc,13,A,B,nog anderhalve naar de andere kant?,00:32:33.703,1953703,00:32:35.562,1955562,nog anderhalve naar de andere kant
+123124,4.6_loc,4,6,108,loc,13,A,A,naar rechts bedoel je dan hè?,00:32:36.585,1956585,00:32:37.862,1957862,naar rechts bedoel je dan hè
+123124,4.6_loc,4,6,108,loc,13,A,B,ja naar rechts bedoel ik ja,00:32:37.784,1957784,00:32:39.111,1959111,ja naar rechts bedoel ik ja
+123124,4.6_loc,4,6,108,loc,13,A,A,uh ja anderhalf,00:32:38.777,1958777,00:32:40.263,1960263,uh ja anderhalf
+123124,4.6_loc,4,6,108,loc,13,A,A,ja dat zou ik zeggen,00:32:40.320,1960320,00:32:41.166,1961166,ja dat zou ik zeggen
+123124,4.6_loc,4,6,108,loc,13,A,B,dan klopt het wel dan is het rood,00:32:40.463,1960463,00:32:42.508,1962508,dan klopt het wel dan is het rood
+123124,4.6_loc,4,6,108,loc,13,A,A,ja,00:32:42.134,1962134,00:32:42.509,1962509,ja
+123124,4.7_ref,4,7,109,ref,12,B,B,uh dit is uh de Eiffeltoren,00:32:44.315,1964315,00:32:46.953,1966953,uh dit is uh de eiffeltoren
+123124,4.7_ref,4,7,109,ref,12,B,A,ja,00:32:47.319,1967319,00:32:47.710,1967710,ja
+123124,4.7_ref,4,7,109,ref,12,B,A,even kijken,00:32:47.963,1967963,00:32:49.463,1969463,even kijken
+123124,4.7_ref,4,7,109,ref,12,B,A,#één#,00:32:51.020,1971020,00:32:51.586,1971586,
+123124,4.7_loc,4,7,110,loc,12,B,B,en deze staat in het midden,00:32:53.103,1973103,00:32:55.221,1975221,en deze staat in het midden
+123124,4.7_loc,4,7,110,loc,12,B,A,hmhm,00:32:55.416,1975416,00:32:55.783,1975783,hmhm
+123124,4.7_loc,4,7,110,loc,12,B,B,en dan stuk naar links en iets naar onder,00:32:55.953,1975953,00:32:58.613,1978613,en dan stuk naar links en iets naar onder
+123124,4.7_loc,4,7,110,loc,12,B,A,ja,00:32:58.731,1978731,00:32:59.220,1979220,ja
+123124,4.7_loc,4,7,110,loc,12,B,A,er kan er nog eentje links van?,00:32:59.294,1979294,00:33:00.614,1980614,er kan er nog eentje links van
+123124,4.7_loc,4,7,110,loc,12,B,A,net?,00:33:00.713,1980713,00:33:01.175,1981175,net
+123124,4.7_loc,4,7,110,loc,12,B,B,nou wo] wordt krap moet een smal figuurtje zijn *laugh*,00:33:01.633,1981633,00:33:04.766,1984766,nou wordt krap moet een smal figuurtje zijn
+123124,4.7_loc,4,7,110,loc,12,B,A,ja,00:33:03.364,1983364,00:33:03.944,1983944,ja
+123124,4.7_loc,4,7,110,loc,12,B,A,ja precies dan uh staat die op dezelfde plek,00:33:04.289,1984289,00:33:06.214,1986214,ja precies dan uh staat die op dezelfde plek
+123124,4.7_loc,4,7,110,loc,12,B,B,oké,00:33:05.989,1985989,00:33:06.555,1986555,oké
+123124,4.7_loc,4,7,110,loc,12,B,A,rood,00:33:06.410,1986410,00:33:06.723,1986723,rood
+123124,4.8_ref,4,8,111,ref,7,A,A,uh het schapje met het cupje erop,00:33:07.741,1987741,00:33:10.231,1990231,uh het schapje met het cupje erop
+123124,4.8_ref,4,8,111,ref,7,A,B,ja dat is #N#,00:33:11.030,1991030,00:33:12.865,1992865,ja dat is
+123124,4.8_loc,4,8,112,loc,7,A,A,en hij staat links qua of ja links en dan in het midden,00:33:14.223,1994223,00:33:18.647,1998647,en hij staat links qua of ja links en dan in het midden
+123124,4.8_loc,4,8,112,loc,7,A,A,heel klein beetje omhoog,00:33:18.717,1998717,00:33:19.602,1999602,heel klein beetje omhoog
+123124,4.8_loc,4,8,112,loc,7,A,B,ja dat is hetzelfde dus rood,00:33:19.732,1999732,00:33:21.900,2001900,ja dat is hetzelfde dus rood
+123124,4.8_loc,4,8,112,loc,7,A,A,ja,00:33:21.545,2001545,00:33:22.027,2002027,ja
+123124,4.9_ref,4,9,113,ref,2,B,B,uh dit is met de piramide uh boven en de kogel aan de linkerkant,00:33:24.425,2004425,00:33:28.681,2008681,uh dit is met de piramide uh boven en de kogel aan de linkerkant
+123124,4.9_ref,4,9,113,ref,2,B,A,ja dat is #tien#,00:33:28.879,2008879,00:33:32.129,2012129,ja dat is
+123124,4.9_loc,4,9,114,loc,2,B,B,en deze staat uh uh vanuit midden *breath* naar links en dan helemaal naar onder,00:33:33.800,2013800,00:33:40.576,2020576,en deze staat uh uh vanuit midden naar links en dan helemaal naar onder
+123124,4.9_loc,4,9,114,loc,2,B,A,ja,00:33:40.541,2020541,00:33:41.053,2021053,ja
+123124,4.9_loc,4,9,114,loc,2,B,A,zelfde plek rood *click of the computer*,00:33:41.180,2021180,00:33:42.147,2022147,zelfde plek rood
+123124,4.10_ref,4,10,115,ref,9,A,A,uh even kijken,00:33:43.328,2023328,00:33:44.662,2024662,uh even kijken
+123124,4.10_ref,4,10,115,ref,9,A,A,de Pinokkio met de plukje,00:33:44.981,2024981,00:33:46.609,2026609,de pinokkio met de plukje
+123124,4.10_ref,4,10,115,ref,9,A,A,en het cirkeltje,00:33:47.232,2027232,00:33:48.049,2028049,en het cirkeltje
+123124,4.10_ref,4,10,115,ref,9,A,A,achterop,00:33:48.243,2028243,00:33:48.921,2028921,achterop
+123124,4.10_ref,4,10,115,ref,9,A,B,Pinokkio cirkel achterop hè?,00:33:50.055,2030055,00:33:52.177,2032177,pinokkio cirkel achterop hè
+123124,4.10_ref,4,10,115,ref,9,A,A,ja,00:33:51.911,2031911,00:33:52.464,2032464,ja
+123124,4.10_ref,4,10,115,ref,9,A,B,dat is #C#,00:33:52.644,2032644,00:33:53.691,2033691,dat is
+123124,4.10_loc,4,10,116,loc,9,A,A,en hij staat uh poeh *breath* midden in het rechterbovenvak,00:33:55.023,2035023,00:34:00.947,2040947,en hij staat uh poeh midden in het rechterbovenvak
+123124,4.10_loc,4,10,116,loc,9,A,B,nee deze staat niet in het midden *stutter* deze staat echt boven en een tikkeltje naar rechts,00:34:02.625,2042625,00:34:05.458,2045458,nee deze staat niet in het midden deze staat echt boven en een tikkeltje naar rechts
+123124,4.10_loc,4,10,116,loc,9,A,A,mmm nee die staat wel echt een flink stuk naar r] ja niet heel ver naar rechts maar,00:34:07.005,2047005,00:34:12.220,2052220,mmm nee die staat wel echt een flink stuk naar ja niet heel ver naar rechts maar
+123124,4.10_loc,4,10,116,loc,9,A,B,nou ja bij mij echt een tikje dus dan is het niet denk ik,00:34:12.150,2052150,00:34:14.513,2054513,nou ja bij mij echt een tikje dus dan is het niet denk ik
+123124,4.10_loc,4,10,116,loc,9,A,A,nee nee nee dat is hem niet nee,00:34:13.432,2053432,00:34:15.009,2055009,nee nee nee dat is hem niet nee
+123124,4.10_loc,4,10,116,loc,9,A,B,dus dan is het geel,00:34:14.805,2054805,00:34:15.941,2055941,dus dan is het geel
+123124,4.10_loc,4,10,116,loc,9,A,A,ja,00:34:16.705,2056705,00:34:17.191,2057191,ja
+123124,4.10_loc,4,10,116,loc,9,A,B,klopt niet,00:34:16.725,2056725,00:34:17.733,2057733,klopt niet
+123124,4.11_ref,4,11,117,ref,14,B,B,uh de het uh omhelzende poppetje is dit,00:34:19.673,2059673,00:34:22.040,2062040,uh de het uh omhelzende poppetje is dit
+123124,4.11_ref,4,11,117,ref,14,B,A,uh #zes#,00:34:22.339,2062339,00:34:23.420,2063420,uh
+123124,4.11_loc,4,11,118,loc,14,B,B,en deze staat in het midden en dan een stuk naar rechts,00:34:24.802,2064802,00:34:28.310,2068310,en deze staat in het midden en dan een stuk naar rechts
+123124,4.11_loc,4,11,118,loc,14,B,B,zou nog één figuurtje aan de rechterkant bij passen,00:34:28.331,2068331,00:34:30.687,2070687,zou nog één figuurtje aan de rechterkant bij passen
+123124,4.11_loc,4,11,118,loc,14,B,A,uh midden rechts wel?,00:34:31.945,2071945,00:34:34.620,2074620,uh midden rechts wel
+123124,4.11_loc,4,11,118,loc,14,B,A,een beetje naar beneden ook?,00:34:35.141,2075141,00:34:36.479,2076479,een beetje naar beneden ook
+123124,4.11_loc,4,11,118,loc,14,B,B,nee niet nee niet echt naar beneden,00:34:37.849,2077849,00:34:39.891,2079891,nee niet nee niet echt naar beneden
+123124,4.11_loc,4,11,118,loc,14,B,A,oké,00:34:39.052,2079052,00:34:39.573,2079573,oké
+123124,4.11_loc,4,11,118,loc,14,B,A,nee dan uh geel *click of the computer*,00:34:39.698,2079698,00:34:42.360,2082360,nee dan uh geel
+123124,4.12_ref,4,12,119,ref,5,A,A,um WALL-E,00:34:43.921,2083921,00:34:45.704,2085704,um walle
+123124,4.12_ref,4,12,119,ref,5,A,B,WALL-E,00:34:46.329,2086329,00:34:47.144,2087144,walle
+123124,4.12_ref,4,12,119,ref,5,A,A,met het cilindertje,00:34:47.139,2087139,00:34:48.153,2088153,met het cilindertje
+123124,4.12_ref,4,12,119,ref,5,A,B,even kijken waar is WALL-E?,00:34:48.931,2088931,00:34:50.925,2090925,even kijken waar is walle
+123124,4.12_ref,4,12,119,ref,5,A,B,ja,00:34:51.472,2091472,00:34:51.718,2091718,ja
+123124,4.12_ref,4,12,119,ref,5,A,B,uh #E#,00:34:52.028,2092028,00:34:53.143,2093143,uh
+123124,4.12_loc,4,12,120,loc,5,A,A,en hij staat links een heel klein beetje naar beneden en midden links,00:34:54.080,2094080,00:34:57.288,2097288,en hij staat links een heel klein beetje naar beneden en midden links
+123124,4.12_loc,4,12,120,loc,5,A,B,naar links en klein beetje naar beneden,00:34:59.263,2099263,00:35:00.952,2100952,naar links en klein beetje naar beneden
+123124,4.12_loc,4,12,120,loc,5,A,A,heel klein beetje,00:35:00.913,2100913,00:35:01.820,2101820,heel klein beetje
+123124,4.12_loc,4,12,120,loc,5,A,B,passen echt aan de andere kant aan de linkerkant passen echt nog wel twee figuren,00:35:01.138,2101138,00:35:05.251,2105251,passen echt aan de andere kant aan de linkerkant passen echt nog wel twee figuren
+123124,4.12_loc,4,12,120,loc,5,A,A,ja,00:35:04.815,2104815,00:35:05.295,2105295,ja
+123124,4.12_loc,4,12,120,loc,5,A,B,oké dan is het de goede plek dus rood,00:35:05.399,2105399,00:35:07.676,2107676,oké dan is het de goede plek dus rood
+123124,4.12_loc,4,12,120,loc,5,A,A,ja,00:35:08.170,2108170,00:35:08.527,2108527,ja
+123124,4.13_ref,4,13,121,ref,8,B,B,uh dit is uh Karate Kid uh poppetje met het hoedje ook wel,00:35:09.948,2109948,00:35:14.778,2114778,uh dit is uh karate kid uh poppetje met het hoedje ook wel
+123124,4.13_ref,4,13,121,ref,8,B,A,mmm mmm #elf# met de cilinder ja,00:35:13.375,2113375,00:35:19.134,2119134,mmm mmm met de cilinder ja
+123124,4.13_ref,4,13,121,ref,8,B,B,ja,00:35:18.046,2118046,00:35:18.502,2118502,ja
+123124,4.13_ref,4,13,121,ref,8,B,A,#elf# *click of the computer*,00:35:19.816,2119816,00:35:20.534,2120534,
+123124,4.13_loc,4,13,122,loc,8,B,B,en deze staat van het midden *breath* uh naar links,00:35:20.744,2120744,00:35:24.496,2124496,en deze staat van het midden uh naar links
+123124,4.13_loc,4,13,122,loc,8,B,A,hmhm,00:35:24.303,2124303,00:35:24.770,2124770,hmhm
+123124,4.13_loc,4,13,122,loc,8,B,B,en dan omhoog,00:35:24.664,2124664,00:35:25.631,2125631,en dan omhoog
+123124,4.13_loc,4,13,122,loc,8,B,A,ja,00:35:26.051,2126051,00:35:26.465,2126465,ja
+123124,4.13_loc,4,13,122,loc,8,B,A,midden in dat vak ongeveer?,00:35:26.700,2126700,00:35:28.014,2128014,midden in dat vak ongeveer
+123124,4.13_loc,4,13,122,loc,8,B,B,ja midden in het vak ongeveer,00:35:28.110,2128110,00:35:29.392,2129392,ja midden in het vak ongeveer
+123124,4.13_loc,4,13,122,loc,8,B,A,ja,00:35:29.303,2129303,00:35:29.726,2129726,ja
+123124,4.13_loc,4,13,122,loc,8,B,A,oké dat is rood,00:35:29.789,2129789,00:35:31.992,2131992,oké dat is rood
+123124,4.14_ref,4,14,123,ref,11,A,A,uh neus zonder piercing,00:35:33.381,2133381,00:35:35.086,2135086,uh neus zonder piercing
+123124,4.14_ref,4,14,123,ref,11,A,B,neus zonder piercing met uh hier en hier,00:35:35.573,2135573,00:35:38.530,2138530,neus zonder piercing met uh hier en hier
+123124,4.14_ref,4,14,123,ref,11,A,A,ja,00:35:38.381,2138381,00:35:38.810,2138810,ja
+123124,4.14_ref,4,14,123,ref,11,A,B,dat is #G#,00:35:39.219,2139219,00:35:40.258,2140258,dat is
+123124,4.14_loc,4,14,124,loc,11,A,A,en hij staat iets naar beneden,00:35:41.264,2141264,00:35:43.320,2143320,en hij staat iets naar beneden
+123124,4.14_loc,4,14,124,loc,11,A,A,heel klein beetje naar links,00:35:43.454,2143454,00:35:44.538,2144538,heel klein beetje naar links
+123124,4.14_loc,4,14,124,loc,11,A,B,ja dat is dezelfde plek dus ook geel,00:35:45.063,2145063,00:35:46.952,2146952,ja dat is dezelfde plek dus ook geel
+123124,4.14_loc,4,14,124,loc,11,A,A,rood,00:35:47.037,2147037,00:35:47.649,2147649,rood
+123124,4.14_loc,4,14,124,loc,11,A,B,rood ja oeh,00:35:47.797,2147797,00:35:49.831,2149831,rood ja oeh
+123124,4.14_loc,4,14,124,loc,11,A,B,ik blijf het maar hardop zeggen,00:35:51.147,2151147,00:35:52.740,2152740,ik blijf het maar hardop zeggen
+123124,4.14_loc,4,14,124,loc,11,A,A,ja,00:35:52.483,2152483,00:35:52.894,2152894,ja
+123124,4.14_loc,4,14,124,loc,11,A,B,uh dit is de kip,00:35:53.085,2153085,00:35:54.681,2154681,uh dit is de kip
+123124,4.15_ref,4,15,125,ref,4,B,A,uh #negen#,00:35:55.004,2155004,00:35:57.217,2157217,uh
+123124,4.15_loc,4,15,126,loc,4,B,B,um hij staat boven,00:36:00.339,2160339,00:36:03.375,2163375,um hij staat boven
+123124,4.15_loc,4,15,126,loc,4,B,B,en dan uh naar de ling] linkerkant,00:36:04.039,2164039,00:36:07.710,2167710,en dan uh naar de linkerkant
+123124,4.15_loc,4,15,126,loc,4,B,A,ja,00:36:09.029,2169029,00:36:09.433,2169433,ja
+123124,4.15_loc,4,15,126,loc,4,B,A,kan nog eentje boven net,00:36:09.470,2169470,00:36:10.952,2170952,kan nog eentje boven net
+123124,4.15_loc,4,15,126,loc,4,B,B,net kan er eentje boven en aan de andere linkerkant kunnen twee figuren nog wel,00:36:11.103,2171103,00:36:14.644,2174644,net kan er eentje boven en aan de andere linkerkant kunnen twee figuren nog wel
+123124,4.15_loc,4,15,126,loc,4,B,A,ja,00:36:13.980,2173980,00:36:14.449,2174449,ja
+123124,4.15_loc,4,15,126,loc,4,B,A,dezelfde plek rood *click of the computer*,00:36:14.597,2174597,00:36:15.561,2175561,dezelfde plek rood
+123124,4.16_ref,4,16,127,ref,3,A,A,uh de beker,00:36:16.817,2176817,00:36:17.967,2177967,uh de beker
+123124,4.16_ref,4,16,127,ref,3,A,B,de beker met de gedraaide,00:36:19.475,2179475,00:36:21.010,2181010,de beker met de gedraaide
+123124,4.16_ref,4,16,127,ref,3,A,A,ja,00:36:20.618,2180618,00:36:21.047,2181047,ja
+123124,4.16_ref,4,16,127,ref,3,A,B,dat is #L#,00:36:21.319,2181319,00:36:22.338,2182338,dat is
+123124,4.16_loc,4,16,128,loc,3,A,A,en hij staat bijna helemaal rechts bovenin,00:36:23.029,2183029,00:36:25.332,2185332,en hij staat bijna helemaal rechts bovenin
+123124,4.16_loc,4,16,128,loc,3,A,B,rechts bovenin of hij is het meest rechtsboveninste figuurtje,00:36:25.929,2185929,00:36:29.328,2189328,rechts bovenin of hij is het meest rechtsboveninste figuurtje
+123124,4.16_loc,4,16,128,loc,3,A,A,ja,00:36:28.252,2188252,00:36:28.619,2188619,ja
+123124,4.16_loc,4,16,128,loc,3,A,A,ja,00:36:29.262,2189262,00:36:29.615,2189615,ja
+123124,4.16_loc,4,16,128,loc,3,A,B,uh dat is klopt dus dat is rood,00:36:29.655,2189655,00:36:32.007,2192007,uh dat is klopt dus dat is rood
+123124,4.16_loc,4,16,128,loc,3,A,A,rood,00:36:31.334,2191334,00:36:31.984,2191984,rood
+123124,5.1_ref,5,1,129,ref,7,B,B,uh dit is het schapje,00:36:33.867,2193867,00:36:35.158,2195158,uh dit is het schapje
+123124,5.1_ref,5,1,129,ref,7,B,B,aan de voorkant een schapje met een uh bakje erop,00:36:35.471,2195471,00:36:37.781,2197781,aan de voorkant een schapje met een uh bakje erop
+123124,5.1_ref,5,1,129,ref,7,B,A,mmm *smack one's lips* ja #tien# *sounds of the microphone*,00:36:39.178,2199178,00:36:41.430,2201430,mmm ja
+123124,5.1_loc,5,1,130,loc,7,B,B,en deze staat in het midden,00:36:43.171,2203171,00:36:45.575,2205575,en deze staat in het midden
+123124,5.1_loc,5,1,130,loc,7,B,A,hmhm,00:36:45.955,2205955,00:36:46.443,2206443,hmhm
+123124,5.1_loc,5,1,130,loc,7,B,B,misschien een tikje naar links,00:36:46.695,2206695,00:36:48.323,2208323,misschien een tikje naar links
+123124,5.1_loc,5,1,130,loc,7,B,B,en iets omhoog,00:36:48.479,2208479,00:36:49.437,2209437,en iets omhoog
+123124,5.1_loc,5,1,130,loc,7,B,A,iets omhoog?,00:36:50.612,2210612,00:36:51.292,2211292,iets omhoog
+123124,5.1_loc,5,1,130,loc,7,B,A,hij staat bij mij bijna helemaal omhoog,00:36:51.337,2211337,00:36:52.665,2212665,hij staat bij mij bijna helemaal omhoog
+123124,5.1_loc,5,1,130,loc,7,B,B,nee nee dat is niet hetzelfde,00:36:52.922,2212922,00:36:54.497,2214497,nee nee dat is niet hetzelfde
+123124,5.1_loc,5,1,130,loc,7,B,A,geel *click of the computer*,00:36:54.313,2214313,00:36:54.845,2214845,geel
+123124,5.2_ref,5,2,131,ref,6,A,A,uh neus met piercing,00:36:56.154,2216154,00:36:57.426,2217426,uh neus met piercing
+123124,5.2_ref,5,2,131,ref,6,A,B,neus met piercing #H#,00:36:57.847,2217847,00:37:00.440,2220440,neus met piercing
+123124,5.2_loc,5,2,132,loc,6,A,A,en hij staat bijna helemaal omlaag,00:37:01.971,2221971,00:37:04.261,2224261,en hij staat bijna helemaal omlaag
+123124,5.2_loc,5,2,132,loc,6,A,A,tikje naar rechts,00:37:04.335,2224335,00:37:05.151,2225151,tikje naar rechts
+123124,5.2_loc,5,2,132,loc,6,A,B,zou er nog een figuurtje onder passen?,00:37:06.141,2226141,00:37:08.210,2228210,zou er nog een figuurtje onder passen
+123124,5.2_loc,5,2,132,loc,6,A,A,mmm wordt,00:37:08.144,2228144,00:37:10.695,2230695,mmm wordt
+123124,5.2_loc,5,2,132,loc,6,A,B,klein figuurtje?,00:37:09.838,2229838,00:37:11.113,2231113,klein figuurtje
+123124,5.2_loc,5,2,132,loc,6,A,A,wordt krap,00:37:10.892,2230892,00:37:12.154,2232154,wordt krap
+123124,5.2_loc,5,2,132,loc,6,A,A,maar er staat nog eentje rechts daarvan en daar past het niet meer onder denk ik,00:37:12.570,2232570,00:37:16.365,2236365,maar er staat nog eentje rechts daarvan en daar past het niet meer onder denk ik
+123124,5.2_loc,5,2,132,loc,6,A,B,ja uh degene die rechts van het poppetje staat die staat ook iets omlaag dat figuurtje,00:37:18.223,2238223,00:37:22.487,2242487,ja uh degene die rechts van het poppetje staat die staat ook iets omlaag dat figuurtje
+123124,5.2_loc,5,2,132,loc,6,A,A,heel klein beetje lager ja,00:37:21.619,2241619,00:37:23.040,2243040,heel klein beetje lager ja
+123124,5.2_loc,5,2,132,loc,6,A,B,oké dan is het denk ik dezelfde dus rood,00:37:22.971,2242971,00:37:25.009,2245009,oké dan is het denk ik dezelfde dus rood
+123124,5.2_loc,5,2,132,loc,6,A,A,ja,00:37:25.262,2245262,00:37:25.617,2245617,ja
+123124,5.2_loc,5,2,132,loc,6,A,B,ja,00:37:25.794,2245794,00:37:26.223,2246223,ja
+123124,5.3_ref,5,3,133,ref,11,B,B,uh dit is de neus zonder piercing met boven een dingetje aan de zijkant,00:37:28.205,2248205,00:37:33.004,2253004,uh dit is de neus zonder piercing met boven een dingetje aan de zijkant
+123124,5.3_ref,5,3,133,ref,11,B,A,ja,00:37:32.270,2252270,00:37:32.811,2252811,ja
+123124,5.3_ref,5,3,133,ref,11,B,A,#vijf#,00:37:32.944,2252944,00:37:33.566,2253566,
+123124,5.3_loc,5,3,134,loc,11,B,B,uh en deze staat in het midden,00:37:34.581,2254581,00:37:36.633,2256633,uh en deze staat in het midden
+123124,5.3_loc,5,3,134,loc,11,B,B,uh dan iets naar rechts en een beetje omhoog,00:37:37.242,2257242,00:37:40.566,2260566,uh dan iets naar rechts en een beetje omhoog
+123124,5.3_loc,5,3,134,loc,11,B,B,aan de andere rechterkant passen nog echt wel twee figuurtjes,00:37:41.421,2261421,00:37:44.033,2264033,aan de andere rechterkant passen nog echt wel twee figuurtjes
+123124,5.3_loc,5,3,134,loc,11,B,A,nee dat is uh nee,00:37:43.487,2263487,00:37:44.873,2264873,nee dat is uh nee
+123124,5.3_loc,5,3,134,loc,11,B,A,geel,00:37:45.123,2265123,00:37:45.491,2265491,geel
+123124,5.4_ref,5,4,135,ref,10,A,A,ja,00:37:47.876,2267876,00:37:48.218,2268218,ja
+123124,5.4_ref,5,4,135,ref,10,A,A,ik twijfel even,00:37:48.574,2268574,00:37:49.314,2269314,ik twijfel even
+123124,5.4_ref,5,4,135,ref,10,A,A,de hamer,00:37:49.389,2269389,00:37:50.106,2270106,de hamer
+123124,5.4_ref,5,4,135,ref,10,A,A,met het uh de de hoe heet het?,00:37:50.438,2270438,00:37:53.357,2273357,met het uh de de hoe heet het
+123124,5.4_ref,5,4,135,ref,10,A,B,het uh ding aan de achterkant,00:37:53.670,2273670,00:37:55.405,2275405,het uh ding aan de achterkant
+123124,5.4_ref,5,4,135,ref,10,A,A,ja,00:37:55.049,2275049,00:37:55.490,2275490,ja
+123124,5.4_ref,5,4,135,ref,10,A,B,dat is #L#,00:37:55.438,2275438,00:37:56.483,2276483,dat is
+123124,5.4_loc,5,4,136,loc,10,A,A,en hij staat echt wel in het midden heel klein tikje naar rechts,00:37:56.890,2276890,00:38:00.614,2280614,en hij staat echt wel in het midden heel klein tikje naar rechts
+123124,5.4_loc,5,4,136,loc,10,A,B,gewoon in het midden van het hele scherm?,00:38:02.216,2282216,00:38:03.674,2283674,gewoon in het midden van het hele scherm
+123124,5.4_loc,5,4,136,loc,10,A,A,ja,00:38:03.930,2283930,00:38:04.384,2284384,ja
+123124,5.4_loc,5,4,136,loc,10,A,A,midden h] van het hele scherm inderdaad en dan een tikje naar rechts,00:38:04.480,2284480,00:38:07.233,2287233,midden van het hele scherm inderdaad en dan een tikje naar rechts
+123124,5.4_loc,5,4,136,loc,10,A,B,uh nee dat is niet hetzelfde dus geel,00:38:07.511,2287511,00:38:09.921,2289921,uh nee dat is niet hetzelfde dus geel
+123124,5.4_loc,5,4,136,loc,10,A,A,ja,00:38:09.844,2289844,00:38:10.225,2290225,ja
+123124,5.5_ref,5,5,137,ref,9,B,B,uh dit is uh de Pinokkio met het sprietje en aan de achterkant een cirkel,00:38:12.367,2292367,00:38:16.441,2296441,uh dit is uh de pinokkio met het sprietje en aan de achterkant een cirkel
+123124,5.5_ref,5,5,137,ref,9,B,A,mmmm ja ja ja ja ja #zeven#,00:38:17.235,2297235,00:38:20.625,2300625,mmmm ja ja ja ja ja
+123124,5.5_loc,5,5,138,loc,9,B,B,uh en deze staat in het midden,00:38:23.018,2303018,00:38:25.369,2305369,uh en deze staat in het midden
+123124,5.5_loc,5,5,138,loc,9,B,B,dan naar links een stuk en een stukje naar onder,00:38:26.064,2306064,00:38:30.347,2310347,dan naar links een stuk en een stukje naar onder
+123124,5.5_loc,5,5,138,loc,9,B,A,helemaal linksonder?,00:38:30.434,2310434,00:38:31.579,2311579,helemaal linksonder
+123124,5.5_loc,5,5,138,loc,9,B,B,nee niet helemaal linksonder,00:38:31.863,2311863,00:38:33.520,2313520,nee niet helemaal linksonder
+123124,5.5_loc,5,5,138,loc,9,B,A,uh even kijken,00:38:33.555,2313555,00:38:36.488,2316488,uh even kijken
+123124,5.5_loc,5,5,138,loc,9,B,A,nee dan uh nee dat is niet dezelfde plek,00:38:36.569,2316569,00:38:38.308,2318308,nee dan uh nee dat is niet dezelfde plek
+123124,5.5_loc,5,5,138,loc,9,B,A,nee geel,00:38:38.697,2318697,00:38:39.352,2319352,nee geel
+123124,5.5_loc,5,5,138,loc,9,B,A,*click of the computer* ja,00:38:39.499,2319499,00:38:39.987,2319987,ja
+123124,5.6_ref,5,6,139,ref,4,A,A,de kip,00:38:40.954,2320954,00:38:41.860,2321860,de kip
+123124,5.6_ref,5,6,139,ref,4,A,B,de kip dat is #F#,00:38:43.019,2323019,00:38:47.592,2327592,de kip dat is
+123124,5.6_loc,5,6,140,loc,4,A,A,um en iets naar beneden,00:38:50.014,2330014,00:38:51.583,2331583,um en iets naar beneden
+123124,5.6_loc,5,6,140,loc,4,A,A,of uh een heel stuk naar beneden,00:38:52.015,2332015,00:38:53.330,2333330,of uh een heel stuk naar beneden
+123124,5.6_loc,5,6,140,loc,4,A,A,ietsje naar rechts,00:38:53.486,2333486,00:38:54.417,2334417,ietsje naar rechts
+123124,5.6_loc,5,6,140,loc,4,A,A,niet helemaal naar beneden e] er is nog een wit lijn een wit stuk (er) wel tussen maar daar kan geen figuurtje meer net niet,00:38:54.580,2334580,00:38:59.896,2339896,niet helemaal naar beneden er is nog een wit lijn een wit stuk wel tussen maar daar kan geen figuurtje meer net niet
+123124,5.6_loc,5,6,140,loc,4,A,B,mmm,00:39:01.062,2341062,00:39:01.870,2341870,mmm
+123124,5.6_loc,5,6,140,loc,4,A,B,en staat die echt een beetje rechts?,00:39:02.708,2342708,00:39:04.441,2344441,en staat die echt een beetje rechts
+123124,5.6_loc,5,6,140,loc,4,A,B,of een heel stuk rechts?,00:39:04.988,2344988,00:39:06.196,2346196,of een heel stuk rechts
+123124,5.6_loc,5,6,140,loc,4,A,A,een wel een stukje,00:39:06.133,2346133,00:39:08.331,2348331,een wel een stukje
+123124,5.6_loc,5,6,140,loc,4,A,A,als het heb jij ook drie dat er daar drie figuurtjes zitten?,00:39:08.458,2348458,00:39:11.478,2351478,als het heb jij ook drie dat er daar drie figuurtjes zitten
+123124,5.6_loc,5,6,140,loc,4,A,B,ja,00:39:08.486,2348486,00:39:08.778,2348778,ja
+123124,5.6_loc,5,6,140,loc,4,A,B,oh,00:39:10.379,2350379,00:39:10.780,2350780,oh
+123124,5.6_loc,5,6,140,loc,4,A,B,er zitten drie figuurtjes bij elkaar ja,00:39:11.104,2351104,00:39:12.944,2352944,er zitten drie figuurtjes bij elkaar ja
+123124,5.6_loc,5,6,140,loc,4,A,A,ja,00:39:12.288,2352288,00:39:12.744,2352744,ja
+123124,5.6_loc,5,6,140,loc,4,A,A,en de middelste is het,00:39:12.978,2352978,00:39:14.043,2354043,en de middelste is het
+123124,5.6_loc,5,6,140,loc,4,A,B,oké,00:39:14.644,2354644,00:39:15.299,2355299,oké
+123124,5.6_loc,5,6,140,loc,4,A,B,maar bij mij kan er echt nog wel drie figuurtjes tussen aan die andere kant,00:39:16.538,2356538,00:39:20.171,2360171,maar bij mij kan er echt nog wel drie figuurtjes tussen aan die andere kant
+123124,5.6_loc,5,6,140,loc,4,A,B,of aan de rechterkant kunnen echt nog wel drie figuren tussen,00:39:20.896,2360896,00:39:23.673,2363673,of aan de rechterkant kunnen echt nog wel drie figuren tussen
+123124,5.6_loc,5,6,140,loc,4,A,A,ja,00:39:22.286,2362286,00:39:22.762,2362762,ja
+123124,5.6_loc,5,6,140,loc,4,A,A,uh l] oeh wacht even,00:39:23.588,2363588,00:39:27.923,2367923,uh oeh wacht even
+123124,5.6_loc,5,6,140,loc,4,A,A,um drie figuren?,00:39:28.422,2368422,00:39:30.998,2370998,um drie figuren
+123124,5.6_loc,5,6,140,loc,4,A,A,nee dat ja trouwens wel,00:39:31.049,2371049,00:39:33.058,2373058,nee dat ja trouwens wel
+123124,5.6_loc,5,6,140,loc,4,A,A,ja,00:39:33.109,2373109,00:39:33.481,2373481,ja
+123124,5.6_loc,5,6,140,loc,4,A,B,ja?,00:39:33.494,2373494,00:39:34.066,2374066,ja
+123124,5.6_loc,5,6,140,loc,4,A,A,is het de middelste van die drie onderste zeg maar?,00:39:33.621,2373621,00:39:35.541,2375541,is het de middelste van die drie onderste zeg maar
+123124,5.6_loc,5,6,140,loc,4,A,B,het is de middelste van de drie onderste en er kunnen echt nog een hoop tussen,00:39:35.076,2375076,00:39:38.427,2378427,het is de middelste van de drie onderste en er kunnen echt nog een hoop tussen
+123124,5.6_loc,5,6,140,loc,4,A,A,ja,00:39:35.822,2375822,00:39:36.113,2376113,ja
+123124,5.6_loc,5,6,140,loc,4,A,A,ja,00:39:37.551,2377551,00:39:37.959,2377959,ja
+123124,5.6_loc,5,6,140,loc,4,A,A,ja,00:39:38.364,2378364,00:39:38.760,2378760,ja
+123124,5.6_loc,5,6,140,loc,4,A,B,dus dan klopt het dan is het rood,00:39:38.751,2378751,00:39:40.847,2380847,dus dan klopt het dan is het rood
+123124,5.6_loc,5,6,140,loc,4,A,A,rood,00:39:39.932,2379932,00:39:40.470,2380470,rood
+123124,5.6_loc,5,6,140,loc,4,A,A,ja,00:39:40.503,2380503,00:39:40.804,2380804,ja
+123124,5.7_ref,5,7,141,ref,13,B,B,uh Pippi Langkous,00:39:42.748,2382748,00:39:44.036,2384036,uh pippi langkous
+123124,5.7_ref,5,7,141,ref,13,B,A,ja #negen#,00:39:45.044,2385044,00:39:45.978,2385978,ja
+123124,5.7_loc,5,7,142,loc,13,B,B,en Pippi Langkous staat uh best wel in het midden,00:39:46.873,2386873,00:39:49.818,2389818,en pippi langkous staat uh best wel in het midden
+123124,5.7_loc,5,7,142,loc,13,B,A,hmhm,00:39:49.702,2389702,00:39:50.211,2390211,hmhm
+123124,5.7_loc,5,7,142,loc,13,B,B,en dan uh ook best wel omhoog,00:39:50.210,2390210,00:39:52.510,2392510,en dan uh ook best wel omhoog
+123124,5.7_loc,5,7,142,loc,13,B,A,en een tikje naar links?,00:39:52.836,2392836,00:39:54.008,2394008,en een tikje naar links
+123124,5.7_loc,5,7,142,loc,13,B,B,uh nee,00:39:54.723,2394723,00:39:57.179,2397179,uh nee
+123124,5.7_loc,5,7,142,loc,13,B,A,helemaal omhoog?,00:39:57.315,2397315,00:39:58.289,2398289,helemaal omhoog
+123124,5.7_loc,5,7,142,loc,13,B,B,niet helemaal ja er er st] hij het is wel het bovenste figuurtje,00:39:58.578,2398578,00:40:02.636,2402636,niet helemaal ja er er hij het is wel het bovenste figuurtje
+123124,5.7_loc,5,7,142,loc,13,B,A,ja,00:40:01.790,2401790,00:40:02.201,2402201,ja
+123124,5.7_loc,5,7,142,loc,13,B,A,nee dan is het niet hetzelfde,00:40:02.245,2402245,00:40:03.277,2403277,nee dan is het niet hetzelfde
+123124,5.7_loc,5,7,142,loc,13,B,A,geel,00:40:03.918,2403918,00:40:04.284,2404284,geel
+123124,5.8_ref,5,8,143,ref,12,A,A,uh de Eiffeltoren,00:40:05.260,2405260,00:40:06.647,2406647,uh de eiffeltoren
+123124,5.8_ref,5,8,143,ref,12,A,A,de serveerster,00:40:06.978,2406978,00:40:08.068,2408068,de serveerster
+123124,5.8_ref,5,8,143,ref,12,A,B,uh dat is #A#,00:40:09.158,2409158,00:40:11.659,2411659,uh dat is
+123124,5.8_loc,5,8,144,loc,12,A,A,en midden helemaal bijna oh nee sorry het midden van links,00:40:13.139,2413139,00:40:17.349,2417349,en midden helemaal bijna oh nee sorry het midden van links
+123124,5.8_loc,5,8,144,loc,12,A,B,in het mi] dus hij staat in het midden,00:40:17.834,2417834,00:40:19.536,2419536,in het dus hij staat in het midden
+123124,5.8_loc,5,8,144,loc,12,A,A,ja,00:40:19.319,2419319,00:40:19.775,2419775,ja
+123124,5.8_loc,5,8,144,loc,12,A,B,en dan een stuk naar links,00:40:19.655,2419655,00:40:21.730,2421730,en dan een stuk naar links
+123124,5.8_loc,5,8,144,loc,12,A,A,naa],00:40:20.420,2420420,00:40:21.249,2421249,
+123124,5.8_loc,5,8,144,loc,12,A,A,ja,00:40:21.454,2421454,00:40:21.941,2421941,ja
+123124,5.8_loc,5,8,144,loc,12,A,B,dan is het hetzelfde dus dan is het rood,00:40:22.448,2422448,00:40:24.729,2424729,dan is het hetzelfde dus dan is het rood
+123124,5.8_loc,5,8,144,loc,12,A,A,ja,00:40:24.436,2424436,00:40:24.892,2424892,ja
+123124,5.9_ref,5,9,145,ref,1,B,B,uh dit is uh met uh ja het r] volgens mij noemen we het ruimteschip met de twee blokkendingen die erin gaan,00:40:27.243,2427243,00:40:33.214,2433214,uh dit is uh met uh ja het volgens mij noemen we het ruimteschip met de twee blokkendingen die erin gaan
+123124,5.9_ref,5,9,145,ref,1,B,A,ja,00:40:31.941,2431941,00:40:32.191,2432191,ja
+123124,5.9_ref,5,9,145,ref,1,B,A,uh #één#,00:40:33.534,2433534,00:40:34.357,2434357,uh
+123124,5.9_ref,5,9,145,ref,1,B,A,oeh *breath* ik zei het bijna niet *laugh*,00:40:34.419,2434419,00:40:36.470,2436470,oeh ik zei het bijna niet
+123124,5.9_loc,5,9,146,loc,1,B,B,um die staat in het midden,00:40:36.762,2436762,00:40:39.283,2439283,um die staat in het midden
+123124,5.9_loc,5,9,146,loc,1,B,B,en dan een stukje naar rechts,00:40:39.530,2439530,00:40:42.068,2442068,en dan een stukje naar rechts
+123124,5.9_loc,5,9,146,loc,1,B,B,dus op gemiddelde hoogte en dan een stukje naar rechts,00:40:43.732,2443732,00:40:46.058,2446058,dus op gemiddelde hoogte en dan een stukje naar rechts
+123124,5.9_loc,5,9,146,loc,1,B,A,nee hij staat bij mij wel een stuk hoger,00:40:45.367,2445367,00:40:46.976,2446976,nee hij staat bij mij wel een stuk hoger
+123124,5.9_loc,5,9,146,loc,1,B,B,nee,00:40:47.060,2447060,00:40:47.468,2447468,nee
+123124,5.9_loc,5,9,146,loc,1,B,A,uh geel *click of the computer*,00:40:47.858,2447858,00:40:48.628,2448628,uh geel
+123124,5.10_ref,5,10,147,ref,8,A,A,de Karate Kid,00:40:49.789,2449789,00:40:51.363,2451363,de karate kid
+123124,5.10_ref,5,10,147,ref,8,A,B,Karate Kid staat oh dat is #D#,00:40:51.714,2451714,00:40:55.443,2455443,karate kid staat oh dat is
+123124,5.10_loc,5,10,148,loc,8,A,A,um *smack one's lips* even kijken,00:40:56.146,2456146,00:40:57.997,2457997,um even kijken
+123124,5.10_loc,5,10,148,loc,8,A,A,bijna helemaal naar beneden,00:40:58.531,2458531,00:40:59.716,2459716,bijna helemaal naar beneden
+123124,5.10_loc,5,10,148,loc,8,A,A,en halverwege links,00:41:00.076,2460076,00:41:01.947,2461947,en halverwege links
+123124,5.10_loc,5,10,148,loc,8,A,B,nee hij staat bij mij staat die is het het meest linkse figuurtje,00:41:03.112,2463112,00:41:06.356,2466356,nee hij staat bij mij staat die is het het meest linkse figuurtje
+123124,5.10_loc,5,10,148,loc,8,A,A,nee,00:41:06.342,2466342,00:41:06.817,2466817,nee
+123124,5.10_loc,5,10,148,loc,8,A,B,dan is het niet dan is het geel,00:41:07.191,2467191,00:41:09.432,2469432,dan is het niet dan is het geel
+123124,5.10_loc,5,10,148,loc,8,A,A,(dan is),00:41:07.284,2467284,00:41:07.686,2467686,
+123124,5.10_loc,5,10,148,loc,8,A,A,geel,00:41:08.747,2468747,00:41:09.198,2469198,geel
+123124,5.11_ref,5,11,149,ref,15,B,B,uh dit is uh de olifant met het armpje zo,00:41:11.379,2471379,00:41:14.297,2474297,uh dit is uh de olifant met het armpje zo
+123124,5.11_ref,5,11,149,ref,15,B,A,uh ja,00:41:14.982,2474982,00:41:15.631,2475631,uh ja
+123124,5.11_ref,5,11,149,ref,15,B,A,even kijken,00:41:15.989,2475989,00:41:16.718,2476718,even kijken
+123124,5.11_ref,5,11,149,ref,15,B,B,en het vierkante plateau uh erdoorheen,00:41:16.848,2476848,00:41:19.008,2479008,en het vierkante plateau uh erdoorheen
+123124,5.11_ref,5,11,149,ref,15,B,A,*searching sound* waar is die?,00:41:19.434,2479434,00:41:20.654,2480654,waar is die
+123124,5.11_ref,5,11,149,ref,15,B,A,huh? ik zie hem niet meer,00:41:21.448,2481448,00:41:23.003,2483003,huh ik zie hem niet meer
+123124,5.11_ref,5,11,149,ref,15,B,B,bij mij staat die heel erg rechts *breath/laugh*,00:41:24.193,2484193,00:41:25.800,2485800,bij mij staat die heel erg rechts
+123124,5.11_ref,5,11,149,ref,15,B,A,ja,00:41:25.885,2485885,00:41:26.181,2486181,ja
+123124,5.11_ref,5,11,149,ref,15,B,A,oh ja dat klopt *laugh*,00:41:26.209,2486209,00:41:27.272,2487272,oh ja dat klopt
+123124,5.11_ref,5,11,149,ref,15,B,A,#negen# *laugh*,00:41:27.297,2487297,00:41:27.928,2487928,
+123124,5.11_ref,5,11,149,ref,15,B,B,nou toevallig,00:41:27.990,2487990,00:41:29.260,2489260,nou toevallig
+123124,5.11_loc,5,11,150,loc,15,B,B,um,00:41:30.082,2490082,00:41:31.649,2491649,um
+123124,5.11_loc,5,11,150,loc,15,B,A,e] en ietsje omlaag?,00:41:30.463,2490463,00:41:31.897,2491897,en ietsje omlaag
+123124,5.11_loc,5,11,150,loc,15,B,B,um n] nee hij staat bij mij uh even kijken hoor midden *breath* rechts en dan iets omhoog,00:41:32.368,2492368,00:41:38.034,2498034,um nee hij staat bij mij uh even kijken hoor midden rechts en dan iets omhoog
+123124,5.11_loc,5,11,150,loc,15,B,A,nee hij staat bij mij omlaag,00:41:38.426,2498426,00:41:39.522,2499522,nee hij staat bij mij omlaag
+123124,5.11_loc,5,11,150,loc,15,B,A,dus geel *click of the computer*,00:41:39.665,2499665,00:41:40.515,2500515,dus geel
+123124,5.12_ref,5,12,151,ref,14,A,A,uh de omhelzing,00:41:41.825,2501825,00:41:42.956,2502956,uh de omhelzing
+123124,5.12_ref,5,12,151,ref,14,A,B,de omhelzing #J# *click of the computer*,00:41:43.047,2503047,00:41:45.042,2505042,de omhelzing
+123124,5.12_loc,5,12,152,loc,14,A,A,um hij staat rechts,00:41:45.938,2505938,00:41:47.552,2507552,um hij staat rechts
+123124,5.12_loc,5,12,152,loc,14,A,A,um *breath* in het midden wel,00:41:49.273,2509273,00:41:51.678,2511678,um in het midden wel
+123124,5.12_loc,5,12,152,loc,14,A,A,heel erg in het midden,00:41:51.781,2511781,00:41:52.603,2512603,heel erg in het midden
+123124,5.12_loc,5,12,152,loc,14,A,A,en dan halverwege rechts ook,00:41:52.940,2512940,00:41:55.433,2515433,en dan halverwege rechts ook
+123124,5.12_loc,5,12,152,loc,14,A,A,hij staat niet omhoog of omlaag,00:41:58.035,2518035,00:41:59.321,2519321,hij staat niet omhoog of omlaag
+123124,5.12_loc,5,12,152,loc,14,A,B,niet omhoog of omlaag en ongeveer op de helft van,00:41:59.942,2519942,00:42:02.593,2522593,niet omhoog of omlaag en ongeveer op de helft van
+123124,5.12_loc,5,12,152,loc,14,A,A,rechtervak zeg maar,00:42:03.395,2523395,00:42:04.759,2524759,rechtervak zeg maar
+123124,5.12_loc,5,12,152,loc,14,A,B,ja ja,00:42:04.286,2524286,00:42:05.366,2525366,ja ja
+123124,5.12_loc,5,12,152,loc,14,A,B,dat is g] rood dan,00:42:05.455,2525455,00:42:07.319,2527319,dat is rood dan
+123124,5.12_loc,5,12,152,loc,14,A,A,r],00:42:06.666,2526666,00:42:06.810,2526810,
+123124,5.13_ref,5,13,153,ref,5,B,A,ging weer bijna fout *laugh*,00:42:08.472,2528472,00:42:09.806,2529806,ging weer bijna fout
+123124,5.13_ref,5,13,153,ref,5,B,B,ja,00:42:08.911,2528911,00:42:09.864,2529864,ja
+123124,5.13_ref,5,13,153,ref,5,B,B,uh dit is uh volgens mij hadden we deze WALL-E genoemd zo met handje,00:42:10.576,2530576,00:42:14.824,2534824,uh dit is uh volgens mij hadden we deze walle genoemd zo met handje
+123124,5.13_ref,5,13,153,ref,5,B,A,ja,00:42:14.066,2534066,00:42:14.520,2534520,ja
+123124,5.13_ref,5,13,153,ref,5,B,A,uh *breath* #zestien#,00:42:14.793,2534793,00:42:17.011,2537011,uh
+123124,5.13_loc,5,13,154,loc,5,B,A,onderin?,00:42:18.181,2538181,00:42:18.933,2538933,onderin
+123124,5.13_loc,5,13,154,loc,5,B,B,WALL-E staat helemaal onderin,00:42:18.968,2538968,00:42:20.818,2540818,walle staat helemaal onderin
+123124,5.13_loc,5,13,154,loc,5,B,B,en dan uh vanaf de midden het midden wel een stuk naar de rechterkant,00:42:21.454,2541454,00:42:26.260,2546260,en dan uh vanaf de midden het midden wel een stuk naar de rechterkant
+123124,5.13_loc,5,13,154,loc,5,B,A,is die is het het meest rechtse van die drie onderste figuurtjes die een beetje bij elka]?,00:42:26.429,2546429,00:42:30.228,2550228,is die is het het meest rechtse van die drie onderste figuurtjes die een beetje bij
+123124,5.13_loc,5,13,154,loc,5,B,B,ja,00:42:29.260,2549260,00:42:29.976,2549976,ja
+123124,5.13_loc,5,13,154,loc,5,B,A,ja,00:42:30.308,2550308,00:42:30.556,2550556,ja
+123124,5.13_loc,5,13,154,loc,5,B,A,oké we hebben volgens mij wel echt elke keer dezelfde,00:42:30.960,2550960,00:42:33.250,2553250,oké we hebben volgens mij wel echt elke keer dezelfde
+123124,5.13_loc,5,13,154,loc,5,B,A,uh rood hè? *click of the computer*,00:42:33.757,2553757,00:42:34.641,2554641,uh rood hè
+123124,5.13_loc,5,13,154,loc,5,B,B,ja,00:42:34.684,2554684,00:42:35.166,2555166,ja
+123124,5.13_loc,5,13,154,loc,5,B,A,dezelfde ze staan op dezelfde plek alleen sommige zijn verwisseld denk ik af en toe,00:42:34.861,2554861,00:42:39.090,2559090,dezelfde ze staan op dezelfde plek alleen sommige zijn verwisseld denk ik af en toe
+123124,5.13_loc,5,13,154,loc,5,B,B,ja,00:42:38.179,2558179,00:42:38.839,2558839,ja
+123124,5.14_ref,5,14,155,ref,16,A,A,uh dit is de joystick,00:42:39.640,2559640,00:42:41.014,2561014,uh dit is de joystick
+123124,5.14_ref,5,14,155,ref,16,A,B,de joystick,00:42:40.990,2560990,00:42:42.700,2562700,de joystick
+123124,5.14_ref,5,14,155,ref,16,A,A,rechts staat die,00:42:41.169,2561169,00:42:42.941,2562941,rechts staat die
+123124,5.14_ref,5,14,155,ref,16,A,B,#B#,00:42:42.958,2562958,00:42:43.748,2563748,
+123124,5.14_loc,5,14,156,loc,16,A,A,en hij staat rechts en dan een eentje omlaag,00:42:44.726,2564726,00:42:47.339,2567339,en hij staat rechts en dan een eentje omlaag
+123124,5.14_loc,5,14,156,loc,16,A,A,één figuurtje omlaag,00:42:47.495,2567495,00:42:48.555,2568555,één figuurtje omlaag
+123124,5.14_loc,5,14,156,loc,16,A,B,is het de meeste?,00:42:48.118,2568118,00:42:49.251,2569251,is het de meeste
+123124,5.14_loc,5,14,156,loc,16,A,A,oh sorry um rechtsmidden en dan eentje omlaag,00:42:48.684,2568684,00:42:51.316,2571316,oh sorry um rechtsmidden en dan eentje omlaag
+123124,5.14_loc,5,14,156,loc,16,A,B,het meest rechtse figuur,00:42:51.076,2571076,00:42:52.397,2572397,het meest rechtse figuur
+123124,5.14_loc,5,14,156,loc,16,A,A,nee,00:42:52.344,2572344,00:42:52.849,2572849,nee
+123124,5.14_loc,5,14,156,loc,16,A,A,nee is niet het meest rechtse,00:42:54.718,2574718,00:42:55.845,2575845,nee is niet het meest rechtse
+123124,5.14_loc,5,14,156,loc,16,A,A,absoluut niet,00:42:55.963,2575963,00:42:56.571,2576571,absoluut niet
+123124,5.14_loc,5,14,156,loc,16,A,B,nee,00:42:56.499,2576499,00:42:57.111,2577111,nee
+123124,5.14_loc,5,14,156,loc,16,A,B,dan klopt het niet dan is het geel,00:42:57.478,2577478,00:43:00.001,2580001,dan klopt het niet dan is het geel
+123124,5.14_loc,5,14,156,loc,16,A,A,geel,00:42:58.843,2578843,00:42:59.294,2579294,geel
+123124,5.14_loc,5,14,156,loc,16,A,A,ja,00:43:00.317,2580317,00:43:00.590,2580590,ja
+123124,5.15_ref,5,15,157,ref,3,B,B,dit is uh de beker,00:43:01.901,2581901,00:43:03.855,2583855,dit is uh de beker
+123124,5.15_ref,5,15,157,ref,3,B,B,op die gedraaide ding,00:43:03.955,2583955,00:43:05.707,2585707,op die gedraaide ding
+123124,5.15_ref,5,15,157,ref,3,B,A,ja,00:43:04.939,2584939,00:43:05.427,2585427,ja
+123124,5.15_ref,5,15,157,ref,3,B,A,#vier#,00:43:05.838,2585838,00:43:06.667,2586667,
+123124,5.15_loc,5,15,158,loc,3,B,B,en deze staat in het midden,00:43:07.983,2587983,00:43:09.879,2589879,en deze staat in het midden
+123124,5.15_loc,5,15,158,loc,3,B,A,hmhm,00:43:09.831,2589831,00:43:10.210,2590210,hmhm
+123124,5.15_loc,5,15,158,loc,3,B,B,iets naar links en iets naar onder,00:43:10.533,2590533,00:43:14.460,2594460,iets naar links en iets naar onder
+123124,5.15_loc,5,15,158,loc,3,B,A,hm,00:43:13.560,2593560,00:43:13.920,2593920,hm
+123124,5.15_loc,5,15,158,loc,3,B,A,ja,00:43:14.535,2594535,00:43:14.976,2594976,ja
+123124,5.15_loc,5,15,158,loc,3,B,A,zelfde plek,00:43:15.101,2595101,00:43:15.801,2595801,zelfde plek
+123124,5.15_loc,5,15,158,loc,3,B,A,rood,00:43:15.838,2595838,00:43:16.559,2596559,rood
+123124,5.16_ref,5,16,159,ref,2,A,A,uh de piramide,00:43:17.519,2597519,00:43:18.875,2598875,uh de piramide
+123124,5.16_loc,5,16,160,loc,2,A,A,is helemaal linksboven staat die bij mij,00:43:18.948,2598948,00:43:20.290,2600290,is helemaal linksboven staat die bij mij
+123124,5.16_loc,5,16,160,loc,2,A,B,ja dat is #G#,00:43:21.669,2601669,00:43:23.159,2603159,ja dat is
+123124,5.16_loc,5,16,160,loc,2,A,B,jij zei helemaal linksboven,00:43:23.720,2603720,00:43:25.190,2605190,jij zei helemaal linksboven
+123124,5.16_loc,5,16,160,loc,2,A,A,ja,00:43:24.904,2604904,00:43:25.397,2605397,ja
+123124,5.16_loc,5,16,160,loc,2,A,B,hij staat best wel eenzaam,00:43:25.234,2605234,00:43:26.433,2606433,hij staat best wel eenzaam
+123124,5.16_loc,5,16,160,loc,2,A,A,ja,00:43:26.716,2606716,00:43:27.137,2607137,ja
+123124,5.16_loc,5,16,160,loc,2,A,B,uh ja dan klopt het dan is het rood *click of the computer*,00:43:27.454,2607454,00:43:29.745,2609745,uh ja dan klopt het dan is het rood
+123124,5.16_loc,5,16,160,loc,2,A,A,rood,00:43:28.203,2608203,00:43:28.885,2608885,rood
+123124,5.16_loc,5,16,160,loc,2,A,A,ja,00:43:29.348,2609348,00:43:29.694,2609694,ja
+123124,6.1_ref,6,1,161,ref,10,B,B,uh dit is de hamer met het plateau boekje erachter,00:43:30.830,2610830,00:43:34.284,2614284,uh dit is de hamer met het plateau boekje erachter
+123124,6.1_ref,6,1,161,ref,10,B,A,ja,00:43:34.076,2614076,00:43:34.531,2614531,ja
+123124,6.1_ref,6,1,161,ref,10,B,A,mmm pfff huh?,00:43:34.682,2614682,00:43:38.535,2618535,mmm pfff huh
+123124,6.1_ref,6,1,161,ref,10,B,A,waar staat die bij jou?,00:43:39.219,2619219,00:43:40.123,2620123,waar staat die bij jou
+123124,6.1_ref,6,1,161,ref,10,B,B,bij mij staat die in het midden,00:43:40.354,2620354,00:43:41.905,2621905,bij mij staat die in het midden
+123124,6.1_ref,6,1,161,ref,10,B,B,en dan een stukje naar onder,00:43:42.065,2622065,00:43:43.480,2623480,en dan een stukje naar onder
+123124,6.1_ref,6,1,161,ref,10,B,A,ja,00:43:43.058,2623058,00:43:43.546,2623546,ja
+123124,6.1_ref,6,1,161,ref,10,B,A,#vijf#,00:43:43.783,2623783,00:43:44.578,2624578,
+123124,6.1_loc,6,1,162,loc,10,B,A,en dat klopt ook dus dan is het rood *click of the computer*,00:43:45.249,2625249,00:43:47.567,2627567,en dat klopt ook dus dan is het rood
+123124,6.2_ref,6,2,163,ref,11,A,A,um zonder neus piercing zonder neus,00:43:49.333,2629333,00:43:52.332,2632332,um zonder neus piercing zonder neus
+123124,6.2_ref,6,2,163,ref,11,A,B,piercing zonder neus dat is #J#,00:43:51.865,2631865,00:43:54.184,2634184,piercing zonder neus dat is
+123124,6.2_loc,6,2,164,loc,11,A,A,en hij staat in het midden van het rechterbovenvak,00:43:55.095,2635095,00:43:58.398,2638398,en hij staat in het midden van het rechterbovenvak
+123124,6.2_loc,6,2,164,loc,11,A,B,nee dat is niet hetzelfde dus dan geel,00:43:59.047,2639047,00:44:01.534,2641534,nee dat is niet hetzelfde dus dan geel
+123124,6.2_loc,6,2,164,loc,11,A,A,ja,00:44:01.460,2641460,00:44:01.816,2641816,ja
+123124,6.3_ref,6,3,165,ref,8,B,B,uh karatepoppetje,00:44:03.831,2643831,00:44:05.527,2645527,uh karatepoppetje
+123124,6.3_ref,6,3,165,ref,8,B,A,hmhm,00:44:05.517,2645517,00:44:06.617,2646617,hmhm
+123124,6.3_ref,6,3,165,ref,8,B,A,staat die bij jou links?,00:44:06.779,2646779,00:44:08.470,2648470,staat die bij jou links
+123124,6.3_ref,6,3,165,ref,8,B,A,ook,00:44:08.660,2648660,00:44:09.316,2649316,ook
+123124,6.3_ref,6,3,165,ref,8,B,B,ja hij staat bij mij helemaal links in het midden,00:44:08.819,2648819,00:44:11.262,2651262,ja hij staat bij mij helemaal links in het midden
+123124,6.3_ref,6,3,165,ref,8,B,A,#veertien#,00:44:09.419,2649419,00:44:10.833,2650833,
+123124,6.3_loc,6,3,166,loc,8,B,A,uh in het midden f] qua hoogte bedoel je,00:44:12.351,2652351,00:44:16.743,2656743,uh in het midden qua hoogte bedoel je
+123124,6.3_loc,6,3,166,loc,8,B,B,ja qua hoogte,00:44:16.928,2656928,00:44:17.991,2657991,ja qua hoogte
+123124,6.3_loc,6,3,166,loc,8,B,A,nee hij staat bij mij wel iets omlaag,00:44:18.367,2658367,00:44:19.847,2659847,nee hij staat bij mij wel iets omlaag
+123124,6.3_loc,6,3,166,loc,8,B,B,nee,00:44:19.695,2659695,00:44:20.135,2660135,nee
+123124,6.3_loc,6,3,166,loc,8,B,B,dat is niet hetzelfde denk ik,00:44:20.310,2660310,00:44:21.778,2661778,dat is niet hetzelfde denk ik
+123124,6.3_loc,6,3,166,loc,8,B,A,oké,00:44:20.358,2660358,00:44:20.666,2660666,oké
+123124,6.3_loc,6,3,166,loc,8,B,A,geel *click of the computer*,00:44:21.246,2661246,00:44:21.871,2661871,geel
+123124,6.4_ref,6,4,167,ref,7,A,A,uh het schapje,00:44:23.302,2663302,00:44:24.172,2664172,uh het schapje
+123124,6.4_ref,6,4,167,ref,7,A,B,het schapje,00:44:24.555,2664555,00:44:25.825,2665825,het schapje
+123124,6.4_ref,6,4,167,ref,7,A,B,dat is #D# *click of the computer*,00:44:27.050,2667050,00:44:28.401,2668401,dat is
+123124,6.4_loc,6,4,168,loc,7,A,A,en het staat uh bijna helemaal naar rechts,00:44:28.980,2668980,00:44:31.444,2671444,en het staat uh bijna helemaal naar rechts
+123124,6.4_loc,6,4,168,loc,7,A,A,tikje omhoog is niet het meest rechter figuurtje,00:44:31.789,2671789,00:44:33.937,2673937,tikje omhoog is niet het meest rechter figuurtje
+123124,6.4_loc,6,4,168,loc,7,A,B,staat die is het wel het meest hoge figuurtje?,00:44:34.575,2674575,00:44:37.579,2677579,staat die is het wel het meest hoge figuurtje
+123124,6.4_loc,6,4,168,loc,7,A,A,nee ook niet,00:44:37.269,2677269,00:44:38.243,2678243,nee ook niet
+123124,6.4_loc,6,4,168,loc,7,A,B,dan klopt het niet dan is het geel,00:44:38.234,2678234,00:44:40.500,2680500,dan klopt het niet dan is het geel
+123124,6.4_loc,6,4,168,loc,7,A,A,geel,00:44:39.673,2679673,00:44:40.141,2680141,geel
+123124,6.5_ref,6,5,169,ref,4,B,B,uh kip,00:44:42.368,2682368,00:44:43.501,2683501,uh kip
+123124,6.5_ref,6,5,169,ref,4,B,A,uh #zes#,00:44:44.109,2684109,00:44:45.119,2685119,uh
+123124,6.5_loc,6,5,170,loc,4,B,B,en de kip staat in het midden,00:44:46.891,2686891,00:44:49.118,2689118,en de kip staat in het midden
+123124,6.5_loc,6,5,170,loc,4,B,B,en dan een stukje naar links,00:44:49.338,2689338,00:44:51.885,2691885,en dan een stukje naar links
+123124,6.5_loc,6,5,170,loc,4,B,A,ja,00:44:52.297,2692297,00:44:52.732,2692732,ja
+123124,6.5_loc,6,5,170,loc,4,B,A,uh zelfde plek,00:44:53.124,2693124,00:44:54.553,2694553,uh zelfde plek
+123124,6.6_ref,6,6,171,ref,3,A,A,uh de beker,00:44:55.889,2695889,00:44:57.108,2697108,uh de beker
+123124,6.6_ref,6,6,171,ref,3,A,B,uh dat is #F#,00:44:58.118,2698118,00:45:00.734,2700734,uh dat is
+123124,6.6_loc,6,6,172,loc,3,A,A,en hij staat *breath* heel erg centraal heel klein beetje naar rechtsboven,00:45:01.276,2701276,00:45:05.966,2705966,en hij staat heel erg centraal heel klein beetje naar rechtsboven
+123124,6.6_loc,6,6,172,loc,3,A,A,echt een heel klein beetje,00:45:06.588,2706588,00:45:07.649,2707649,echt een heel klein beetje
+123124,6.6_loc,6,6,172,loc,3,A,B,nee bij mij staat die echt in het midden en dan wel één stap omhoog en dan één stap naar links,00:45:08.622,2708622,00:45:12.688,2712688,nee bij mij staat die echt in het midden en dan wel één stap omhoog en dan één stap naar links
+123124,6.6_loc,6,6,172,loc,3,A,A,naar links?,00:45:13.143,2713143,00:45:13.740,2713740,naar links
+123124,6.6_loc,6,6,172,loc,3,A,B,naar uh zei jij rechts?,00:45:13.929,2713929,00:45:15.381,2715381,naar uh zei jij rechts
+123124,6.6_loc,6,6,172,loc,3,A,A,ja,00:45:15.013,2715013,00:45:15.491,2715491,ja
+123124,6.6_loc,6,6,172,loc,3,A,B,nee hij staat bij mij naar links dus dat klopt dan sowieso al niet,00:45:15.651,2715651,00:45:18.339,2718339,nee hij staat bij mij naar links dus dat klopt dan sowieso al niet
+123124,6.6_loc,6,6,172,loc,3,A,A,oh nee dan uh nee,00:45:16.697,2716697,00:45:17.985,2717985,oh nee dan uh nee
+123124,6.6_loc,6,6,172,loc,3,A,A,geel,00:45:18.182,2718182,00:45:18.688,2718688,geel
+123124,6.6_loc,6,6,172,loc,3,A,B,geel,00:45:18.573,2718573,00:45:19.142,2719142,geel
+123124,6.6_loc,6,6,172,loc,3,A,A,ja,00:45:19.235,2719235,00:45:19.455,2719455,ja
+123124,6.7_ref,6,7,173,ref,14,B,B,uh de omhelzing,00:45:21.345,2721345,00:45:22.689,2722689,uh de omhelzing
+123124,6.7_ref,6,7,173,ref,14,B,A,uh ja #drie#,00:45:23.375,2723375,00:45:26.142,2726142,uh ja
+123124,6.7_loc,6,7,174,loc,14,B,B,en deze staat in het midden en dan het meest rechtse figuur,00:45:27.946,2727946,00:45:31.812,2731812,en deze staat in het midden en dan het meest rechtse figuur
+123124,6.7_loc,6,7,174,loc,14,B,A,ja,00:45:31.853,2731853,00:45:32.420,2732420,ja
+123124,6.7_loc,6,7,174,loc,14,B,A,uh rood *click of the computer*,00:45:33.077,2733077,00:45:34.286,2734286,uh rood
+123124,6.8_ref,6,8,175,ref,13,A,A,uh Pippi Langkous,00:45:35.527,2735527,00:45:36.832,2736832,uh pippi langkous
+123124,6.8_ref,6,8,175,ref,13,A,B,en dat is #L#,00:45:36.915,2736915,00:45:37.978,2737978,en dat is
+123124,6.8_loc,6,8,176,loc,13,A,A,en hij staat um stukje omhoog stukje naar links,00:45:38.886,2738886,00:45:42.470,2742470,en hij staat um stukje omhoog stukje naar links
+123124,6.8_loc,6,8,176,loc,13,A,B,ja,00:45:43.125,2743125,00:45:43.502,2743502,ja
+123124,6.8_loc,6,8,176,loc,13,A,B,dus dat klopt is rood,00:45:43.639,2743639,00:45:45.429,2745429,dus dat klopt is rood
+123124,6.8_loc,6,8,176,loc,13,A,A,ja,00:45:45.191,2745191,00:45:45.495,2745495,ja
+123124,6.9_ref,6,9,177,ref,2,B,B,uh piramide op het hoofd en kogel,00:45:47.015,2747015,00:45:49.661,2749661,uh piramide op het hoofd en kogel
+123124,6.9_ref,6,9,177,ref,2,B,B,die er bijna doorheen gaat,00:45:49.772,2749772,00:45:50.914,2750914,die er bijna doorheen gaat
+123124,6.9_ref,6,9,177,ref,2,B,A,*searching sound* *smack one's lips* *breath* #tien#,00:45:51.301,2751301,00:45:53.605,2753605,
+123124,6.9_loc,6,9,178,loc,2,B,B,en deze staat in het midden,00:45:55.214,2755214,00:45:56.851,2756851,en deze staat in het midden
+123124,6.9_loc,6,9,178,loc,2,B,A,hmhm,00:45:56.777,2756777,00:45:57.281,2757281,hmhm
+123124,6.9_loc,6,9,178,loc,2,B,B,en dan best een stuk naar rechts en een stukje naar onder,00:45:57.359,2757359,00:45:59.712,2759712,en dan best een stuk naar rechts en een stukje naar onder
+123124,6.9_loc,6,9,178,loc,2,B,A,ja,00:45:59.697,2759697,00:46:00.038,2760038,ja
+123124,6.9_loc,6,9,178,loc,2,B,A,klopt rood *click of the computer*,00:46:00.355,2760355,00:46:01.371,2761371,klopt rood
+123124,6.10_ref,6,10,179,ref,9,A,A,um Pippi Langkous met kuifje en cirkeltje,00:46:02.553,2762553,00:46:05.773,2765773,um pippi langkous met kuifje en cirkeltje
+123124,6.10_ref,6,10,179,ref,9,A,A,of uh sorry Pippi Langkous Pinokkio *laugh*,00:46:06.040,2766040,00:46:08.295,2768295,of uh sorry pippi langkous pinokkio
+123124,6.10_ref,6,10,179,ref,9,A,B,Pinokkio hadden we ook nog,00:46:07.939,2767939,00:46:09.233,2769233,pinokkio hadden we ook nog
+123124,6.10_ref,6,10,179,ref,9,A,B,uh Pinokkio met kuifje en een cirkeltje,00:46:09.300,2769300,00:46:12.576,2772576,uh pinokkio met kuifje en een cirkeltje
+123124,6.10_ref,6,10,179,ref,9,A,A,hij staat bij mij rechtsboven,00:46:12.386,2772386,00:46:13.918,2773918,hij staat bij mij rechtsboven
+123124,6.10_ref,6,10,179,ref,9,A,B,uh dat is #C#,00:46:15.671,2775671,00:46:17.313,2777313,uh dat is
+123124,6.10_loc,6,10,180,loc,9,A,A,ja,00:46:18.293,2778293,00:46:18.588,2778588,ja
+123124,6.10_loc,6,10,180,loc,9,A,B,en staat die bij jou is het het mee] het bovenste figuur?,00:46:18.606,2778606,00:46:21.835,2781835,en staat die bij jou is het het het bovenste figuur
+123124,6.10_loc,6,10,180,loc,9,A,A,ja,00:46:21.793,2781793,00:46:22.218,2782218,ja
+123124,6.10_loc,6,10,180,loc,9,A,B,nee bij mij niet,00:46:22.109,2782109,00:46:23.045,2783045,nee bij mij niet
+123124,6.10_loc,6,10,180,loc,9,A,B,dan is het g] geel,00:46:23.351,2783351,00:46:26.940,2786940,dan is het geel
+123124,6.10_loc,6,10,180,loc,9,A,A,geel,00:46:26.088,2786088,00:46:26.423,2786423,geel
+123124,6.10_loc,6,10,180,loc,9,A,B,ja even nadenken,00:46:26.956,2786956,00:46:28.462,2788462,ja even nadenken
+123124,6.10_loc,6,10,180,loc,9,A,A,we zijn denk ik bijna op het einde *laugh*,00:46:28.500,2788500,00:46:30.359,2790359,we zijn denk ik bijna op het einde
+123124,6.10_loc,6,10,180,loc,9,A,A,bij mij *breath* ik merk ook het uh,00:46:30.528,2790528,00:46:32.828,2792828,bij mij ik merk ook het uh
+123124,6.10_loc,6,10,180,loc,9,A,B,nu gaat het niet meer g] heel geautomatiseerd uh,00:46:32.748,2792748,00:46:35.334,2795334,nu gaat het niet meer heel geautomatiseerd uh
+123124,6.10_loc,6,10,180,loc,9,A,A,nee *laugh*,00:46:34.570,2794570,00:46:35.877,2795877,nee
+123124,6.11_ref,6,11,181,ref,6,B,B,um *smack one's lips* dit is uh het piercingpoppetje,00:46:35.470,2795470,00:46:38.033,2798033,um dit is uh het piercingpoppetje
+123124,6.11_ref,6,11,181,ref,6,B,A,ja,00:46:38.032,2798032,00:46:38.565,2798565,ja
+123124,6.11_ref,6,11,181,ref,6,B,A,#vijftien#,00:46:38.765,2798765,00:46:39.515,2799515,
+123124,6.11_loc,6,11,182,loc,6,B,B,dan in het midden,00:46:40.714,2800714,00:46:41.811,2801811,dan in het midden
+123124,6.11_loc,6,11,182,loc,6,B,B,uh stuk naar rechts en een stukje omhoog,00:46:42.874,2802874,00:46:45.000,2805000,uh stuk naar rechts en een stukje omhoog
+123124,6.11_loc,6,11,182,loc,6,B,A,mmm,00:46:46.513,2806513,00:46:47.361,2807361,mmm
+123124,6.11_loc,6,11,182,loc,6,B,A,nee bij mij staat die wel echt in het midden dus,00:46:48.189,2808189,00:46:50.169,2810169,nee bij mij staat die wel echt in het midden dus
+123124,6.12_ref,6,12,183,ref,1,A,A,uh ruimteschip,00:46:52.186,2812186,00:46:53.223,2813223,uh ruimteschip
+123124,6.12_ref,6,12,183,ref,1,A,B,uh met voor een vierkant vlak hè?,00:46:54.848,2814848,00:46:56.879,2816879,uh met voor een vierkant vlak hè
+123124,6.12_ref,6,12,183,ref,1,A,A,ja,00:46:56.860,2816860,00:46:57.267,2817267,ja
+123124,6.12_ref,6,12,183,ref,1,A,B,dat is #B#,00:46:57.233,2817233,00:46:58.301,2818301,dat is
+123124,6.12_loc,6,12,184,loc,1,A,A,en hij staat helemaal omlaag klein tikje naar rechts,00:46:59.523,2819523,00:47:02.687,2822687,en hij staat helemaal omlaag klein tikje naar rechts
+123124,6.12_loc,6,12,184,loc,1,A,B,is er nog een figuurtje op het scherm wat nog iets lager staat?,00:47:03.347,2823347,00:47:05.844,2825844,is er nog een figuurtje op het scherm wat nog iets lager staat
+123124,6.12_loc,6,12,184,loc,1,A,A,nee,00:47:05.545,2825545,00:47:06.023,2826023,nee
+123124,6.12_loc,6,12,184,loc,1,A,A,oh ja helemaal links onderin maar uh,00:47:06.306,2826306,00:47:09.370,2829370,oh ja helemaal links onderin maar uh
+123124,6.12_loc,6,12,184,loc,1,A,B,ja,00:47:08.826,2828826,00:47:09.155,2829155,ja
+123124,6.12_loc,6,12,184,loc,1,A,B,nee dan klopt het dan is het goed dus dan is het rood,00:47:09.287,2829287,00:47:11.654,2831654,nee dan klopt het dan is het goed dus dan is het rood
+123124,6.12_loc,6,12,184,loc,1,A,A,ja,00:47:10.115,2830115,00:47:10.474,2830474,ja
+123124,6.12_loc,6,12,184,loc,1,A,A,ja,00:47:11.536,2831536,00:47:11.794,2831794,ja
+123124,6.13_ref,6,13,185,ref,16,B,B,uh joystick boven joystick links,00:47:13.983,2833983,00:47:16.532,2836532,uh joystick boven joystick links
+123124,6.13_ref,6,13,185,ref,16,B,A,#vier#,00:47:16.389,2836389,00:47:16.835,2836835,
+123124,6.13_loc,6,13,186,loc,16,B,B,en hij staat uh helemaal links bovenin,00:47:18.661,2838661,00:47:22.619,2842619,en hij staat uh helemaal links bovenin
+123124,6.13_loc,6,13,186,loc,16,B,A,ja,00:47:22.557,2842557,00:47:22.877,2842877,ja
+123124,6.13_loc,6,13,186,loc,16,B,A,rood,00:47:23.444,2843444,00:47:24.157,2844157,rood
+123124,6.14_ref,6,14,187,ref,5,A,A,um WALL-E,00:47:25.118,2845118,00:47:27.213,2847213,um walle
+123124,6.14_ref,6,14,187,ref,5,A,B,mmm WALL-E is staat die bij jou ook h] links onderin?,00:47:27.817,2847817,00:47:32.031,2852031,mmm walle is staat die bij jou ook links onderin
+123124,6.14_ref,6,14,187,ref,5,A,A,ja helemaal linksonder,00:47:31.224,2851224,00:47:32.383,2852383,ja helemaal linksonder
+123124,6.14_ref,6,14,187,ref,5,A,A,ja,00:47:32.541,2852541,00:47:32.829,2852829,ja
+123124,6.14_loc,6,14,188,loc,5,A,B,en helemaal links onderin,00:47:32.962,2852962,00:47:34.441,2854441,en helemaal links onderin
+123124,6.14_loc,6,14,188,loc,5,A,A,ja,00:47:34.398,2854398,00:47:34.775,2854775,ja
+123124,6.14_loc,6,14,188,loc,5,A,B,dus dan is het rood *click of the computer*,00:47:35.145,2855145,00:47:36.172,2856172,dus dan is het rood
+123124,6.14_loc,6,14,188,loc,5,A,A,rood,00:47:35.773,2855773,00:47:36.180,2856180,rood
+123124,6.14_loc,6,14,188,loc,5,A,A,ja,00:47:36.215,2856215,00:47:36.503,2856503,ja
+123124,6.15_ref,6,15,189,ref,12,B,B,uh dit is uh Eiffeltoren in de omgevouwen C *breath/laugh*,00:47:37.596,2857596,00:47:41.541,2861541,uh dit is uh eiffeltoren in de omgevouwen c
+123124,6.15_ref,6,15,189,ref,12,B,A,ja #dertien#,00:47:41.417,2861417,00:47:42.552,2862552,ja
+123124,6.15_loc,6,15,190,loc,12,B,B,dan in het midden,00:47:43.885,2863885,00:47:44.928,2864928,dan in het midden
+123124,6.15_loc,6,15,190,loc,12,B,B,toch wel een stuk naar *breath* links en een beetje naar onder,00:47:45.550,2865550,00:47:49.077,2869077,toch wel een stuk naar links en een beetje naar onder
+123124,6.15_loc,6,15,190,loc,12,B,A,hij staat bij mij helemaal links dus dat is *click of the computer*,00:47:48.960,2868960,00:47:51.964,2871964,hij staat bij mij helemaal links dus dat is
+123124,6.15_loc,6,15,190,loc,12,B,B,nee,00:47:50.250,2870250,00:47:50.788,2870788,nee
+123124,6.16_ref,6,16,191,ref,15,A,A,uh olifantje met armpje,00:47:52.451,2872451,00:47:54.825,2874825,uh olifantje met armpje
+123124,6.16_ref,6,16,191,ref,15,A,B,olifantje met een armpje,00:47:54.989,2874989,00:47:56.880,2876880,olifantje met een armpje
+123124,6.16_ref,6,16,191,ref,15,A,A,zit bij mij midden boven,00:47:57.407,2877407,00:47:58.679,2878679,zit bij mij midden boven
+123124,6.16_ref,6,16,191,ref,15,A,B,uh ja bij mij ook ja,00:47:59.194,2879194,00:48:00.478,2880478,uh ja bij mij ook ja
+123124,6.16_ref,6,16,191,ref,15,A,B,uh *breath* dat is #N# *click of the computer*,00:48:00.605,2880605,00:48:02.945,2882945,uh dat is
+123124,6.16_loc,6,16,192,loc,15,A,B,en midden boven maar dan wel een stukje naar rechts?,00:48:03.255,2883255,00:48:06.056,2886056,en midden boven maar dan wel een stukje naar rechts
+123124,6.16_loc,6,16,192,loc,15,A,B,een tikje naar rechts?,00:48:06.098,2886098,00:48:07.384,2887384,een tikje naar rechts
+123124,6.16_loc,6,16,192,loc,15,A,A,ja ja,00:48:06.613,2886613,00:48:07.472,2887472,ja ja
+123124,6.16_loc,6,16,192,loc,15,A,B,accent naar rechts?,00:48:07.584,2887584,00:48:08.591,2888591,accent naar rechts
+123124,6.16_loc,6,16,192,loc,15,A,A,accent naar rechts ja,00:48:08.413,2888413,00:48:09.963,2889963,accent naar rechts ja

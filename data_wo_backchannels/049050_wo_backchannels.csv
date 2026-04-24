@@ -1,0 +1,1027 @@
+pair,trial,round,trial_nr,trial_id,task,target,director,participant,speech,onset,onset_msec,offset,offset_msec,speech_clean
+49050,1.1_ref,1,1,1,ref,9,B,B,oh hij staat bij mij eromheen,00:00:05.233,5233,00:00:07.032,7032,oh hij staat bij mij eromheen
+49050,1.1_ref,1,1,1,ref,9,B,B,um *sniff* *smack one's lips* even kijken hoor hij heeft aan de linkerkant zo'n soort van um kleine ronde staaf,00:00:07.725,7725,00:00:15.511,15511,um even kijken hoor hij heeft aan de linkerkant zon soort van um kleine ronde staaf
+49050,1.1_ref,1,1,1,ref,9,B,B,vast aan het midden van de zijkant van het kopje zeg maar,00:00:15.511,15511,00:00:18.985,18985,vast aan het midden van de zijkant van het kopje zeg maar
+49050,1.1_ref,1,1,1,ref,9,B,B,en dan daarachter zit zie je zeg maar de helft van een cirkel die daaraan vastzit,00:00:19.843,19843,00:00:24.335,24335,en dan daarachter zit zie je zeg maar de helft van een cirkel die daaraan vastzit
+49050,1.1_ref,1,1,1,ref,9,B,B,en dan daarbovenop nog zit zo'n *breath* soort van uh rond staafachtig dingetje,00:00:24.767,24767,00:00:31.726,31726,en dan daarbovenop nog zit zon soort van uh rond staafachtig dingetje
+49050,1.1_ref,1,1,1,ref,9,B,B,en aan de onderkant heeft die nog *breath* uh soort van rond rechthoekige soort van standaardje of zo,00:00:31.870,31870,00:00:40.563,40563,en aan de onderkant heeft die nog uh soort van rond rechthoekige soort van standaardje of zo
+49050,1.1_ref,1,1,1,ref,9,B,B,en dat was eigenlijk alles wat die heeft,00:00:41.340,41340,00:00:44.600,44600,en dat was eigenlijk alles wat die heeft
+49050,1.1_ref,1,1,1,ref,9,B,A,ja nee dat uh snap ik wel,00:00:43.296,43296,00:00:45.173,45173,ja nee dat uh snap ik wel
+49050,1.1_ref,1,1,1,ref,9,B,A,dus dan uh *laugh*,00:00:45.768,45768,00:00:47.734,47734,dus dan uh
+49050,1.1_ref,1,1,1,ref,9,B,B,dan moet jij het nummer zeggen denk ik,00:00:46.702,46702,00:00:48.523,48523,dan moet jij het nummer zeggen denk ik
+49050,1.1_ref,1,1,1,ref,9,B,A,#dertien#,00:00:48.291,48291,00:00:49.090,49090,
+49050,1.1_loc,1,1,2,loc,9,B,B,um bij mij staat die *breath* ongeveer in het midden zeg maar,00:00:52.870,52870,00:00:57.144,57144,um bij mij staat die ongeveer in het midden zeg maar
+49050,1.1_loc,1,1,2,loc,9,B,B,en dan meer naar de onderkant toe,00:00:57.508,57508,00:01:00.898,60898,en dan meer naar de onderkant toe
+49050,1.1_loc,1,1,2,loc,9,B,B,maar niet helemaal aan de onderkant,00:01:01.132,61132,00:01:02.881,62881,maar niet helemaal aan de onderkant
+49050,1.1_loc,1,1,2,loc,9,B,A,nee maa] jij zie jij ook dat ze zo *breath* zo drie in zo'n boogje staan?,00:01:02.392,62392,00:01:06.585,66585,nee jij zie jij ook dat ze zo zo drie in zon boogje staan
+49050,1.1_loc,1,1,2,loc,9,B,A,soort van boogje of niet?,00:01:06.885,66885,00:01:08.389,68389,soort van boogje of niet
+49050,1.1_loc,1,1,2,loc,9,B,B,um niet echt,00:01:08.794,68794,00:01:11.022,71022,um niet echt
+49050,1.1_loc,1,1,2,loc,9,B,B,zeg maar um *breath* um als je van links naar rechts kijkt dan is het wel het midden van links en rechts zeg maar,00:01:12.774,72774,00:01:20.500,80500,zeg maar um um als je van links naar rechts kijkt dan is het wel het midden van links en rechts zeg maar
+49050,1.1_loc,1,1,2,loc,9,B,B,maar niet van boven en onder dan is die meer richting de onderkant,00:01:20.907,80907,00:01:24.362,84362,maar niet van boven en onder dan is die meer richting de onderkant
+49050,1.1_loc,1,1,2,loc,9,B,B,maar dan niet helemaal onderin,00:01:25.067,85067,00:01:27.098,87098,maar dan niet helemaal onderin
+49050,1.1_loc,1,1,2,loc,9,B,A,nee oké net iets daarboven,00:01:28.334,88334,00:01:29.935,89935,nee oké net iets daarboven
+49050,1.1_loc,1,1,2,loc,9,B,A,en daar ongeveer naast zit ook nog eentje,00:01:30.174,90174,00:01:32.325,92325,en daar ongeveer naast zit ook nog eentje
+49050,1.1_loc,1,1,2,loc,9,B,B,bij mij wel maar waarschijnlijk is dat bij jou anders,00:01:32.880,92880,00:01:35.355,95355,bij mij wel maar waarschijnlijk is dat bij jou anders
+49050,1.1_loc,1,1,2,loc,9,B,A,ja weet niet misschien zien we ze wel hetzelfde,00:01:36.601,96601,00:01:38.608,98608,ja weet niet misschien zien we ze wel hetzelfde
+49050,1.1_loc,1,1,2,loc,9,B,A,maar ik denk wel dat die op dezelfde plek zit eigenlijk,00:01:39.618,99618,00:01:42.113,102113,maar ik denk wel dat die op dezelfde plek zit eigenlijk
+49050,1.1_loc,1,1,2,loc,9,B,B,want,00:01:39.621,99621,00:01:40.303,100303,want
+49050,1.1_loc,1,1,2,loc,9,B,B,dan moet je op de gele knop,00:01:43.784,103784,00:01:45.274,105274,dan moet je op de gele knop
+49050,1.1_loc,1,1,2,loc,9,B,A,want ik heb er ja hier eentje,00:01:44.270,104270,00:01:46.038,106038,want ik heb er ja hier eentje
+49050,1.1_loc,1,1,2,loc,9,B,A,daar eentje en dan zitten er twee zo daarboven,00:01:46.868,106868,00:01:49.028,109028,daar eentje en dan zitten er twee zo daarboven
+49050,1.1_loc,1,1,2,loc,9,B,A,en dan is het die die in het midden,00:01:49.151,109151,00:01:50.831,110831,en dan is het die die in het midden
+49050,1.1_loc,1,1,2,loc,9,B,B,ik denk dat het dan wel dezelfde plek is,00:01:53.586,113586,00:01:55.373,115373,ik denk dat het dan wel dezelfde plek is
+49050,1.1_loc,1,1,2,loc,9,B,B,geel,00:01:57.000,117000,00:01:57.457,117457,geel
+49050,1.2_ref,1,2,3,ref,6,A,A,ik heb uh dat dat kopje,00:02:00.516,120516,00:02:02.314,122314,ik heb uh dat dat kopje
+49050,1.2_ref,1,2,3,ref,6,A,A,en daar heb je dan zo aan de voorkant zit zo'n bolletje,00:02:02.495,122495,00:02:05.096,125096,en daar heb je dan zo aan de voorkant zit zon bolletje
+49050,1.2_ref,1,2,3,ref,6,A,A,en dat bolletje heeft dan zo'n vierkante staaf erdoorheen,00:02:05.418,125418,00:02:08.636,128636,en dat bolletje heeft dan zon vierkante staaf erdoorheen
+49050,1.2_ref,1,2,3,ref,6,A,A,met zo'n plat ding aan de einde van de staaf en dan dat gekke *breath* ja piekje bovenop,00:02:08.766,128766,00:02:14.515,134515,met zon plat ding aan de einde van de staaf en dan dat gekke ja piekje bovenop
+49050,1.2_ref,1,2,3,ref,6,A,B,ik zie hem,00:02:15.120,135120,00:02:15.682,135682,ik zie hem
+49050,1.2_ref,1,2,3,ref,6,A,B,dat is bij mij #F#,00:02:15.958,135958,00:02:17.071,137071,dat is bij mij
+49050,1.2_loc,1,2,4,loc,6,A,A,en hij staat um ja een beetje aan de rechterkant,00:02:20.467,140467,00:02:23.576,143576,en hij staat um ja een beetje aan de rechterkant
+49050,1.2_loc,1,2,4,loc,6,A,A,ja eigenlijk ja in het midden van qua boven beneden in het midden,00:02:24.392,144392,00:02:28.800,148800,ja eigenlijk ja in het midden van qua boven beneden in het midden
+49050,1.2_loc,1,2,4,loc,6,A,A,en dan rechts,00:02:28.859,148859,00:02:29.761,149761,en dan rechts
+49050,1.2_loc,1,2,4,loc,6,A,A,maar niet het meest rechtse,00:02:30.002,150002,00:02:31.156,151156,maar niet het meest rechtse
+49050,1.2_loc,1,2,4,loc,6,A,A,net eentje daarnaast,00:02:31.304,151304,00:02:32.417,152417,net eentje daarnaast
+49050,1.2_loc,1,2,4,loc,6,A,B,bij mij ook,00:02:33.865,153865,00:02:34.666,154666,bij mij ook
+49050,1.2_loc,1,2,4,loc,6,A,B,en bij mij staat er geen ander dingetje daar rechts van,00:02:35.030,155030,00:02:38.319,158319,en bij mij staat er geen ander dingetje daar rechts van
+49050,1.2_loc,1,2,4,loc,6,A,A,bij mij staat er nog wel iets rechts van,00:02:39.647,159647,00:02:41.481,161481,bij mij staat er nog wel iets rechts van
+49050,1.2_loc,1,2,4,loc,6,A,B,ja bij mij zou daar nog wel eentje naast passen,00:02:42.401,162401,00:02:45.110,165110,ja bij mij zou daar nog wel eentje naast passen
+49050,1.2_loc,1,2,4,loc,6,A,B,maar daar staat bij mij niks *laugh*,00:02:45.509,165509,00:02:47.082,167082,maar daar staat bij mij niks
+49050,1.2_loc,1,2,4,loc,6,A,B,dus hij zit niet helemaal tegen de rand aan maar wel *breath* in het midden van boven en beneden,00:02:47.373,167373,00:02:51.811,171811,dus hij zit niet helemaal tegen de rand aan maar wel in het midden van boven en beneden
+49050,1.2_loc,1,2,4,loc,6,A,B,en rechts,00:02:52.635,172635,00:02:54.175,174175,en rechts
+49050,1.2_loc,1,2,4,loc,6,A,B,dus ik denk dat het wel dezelfde plek is,00:02:56.124,176124,00:02:59.342,179342,dus ik denk dat het wel dezelfde plek is
+49050,1.2_loc,1,2,4,loc,6,A,A,ja ik heb er wel ja ik heb er wel iets naast,00:02:59.906,179906,00:03:01.866,181866,ja ik heb er wel ja ik heb er wel iets naast
+49050,1.2_loc,1,2,4,loc,6,A,A,heb jij daar links iets naast of niet?,00:03:01.931,181931,00:03:03.387,183387,heb jij daar links iets naast of niet
+49050,1.2_loc,1,2,4,loc,6,A,A,dan denk ik niet dat het helemaal dezelfde is,00:03:04.194,184194,00:03:06.020,186020,dan denk ik niet dat het helemaal dezelfde is
+49050,1.2_loc,1,2,4,loc,6,A,A,ik heb er nog wel één rechts naast en daarnaast nog een strook ruimte,00:03:06.777,186777,00:03:10.797,190797,ik heb er nog wel één rechts naast en daarnaast nog een strook ruimte
+49050,1.2_loc,1,2,4,loc,6,A,B,veels veel ruimte?,00:03:11.759,191759,00:03:13.569,193569,veels veel ruimte
+49050,1.2_loc,1,2,4,loc,6,A,B,want je mag ook,00:03:15.937,195937,00:03:16.844,196844,want je mag ook
+49050,1.2_loc,1,2,4,loc,6,A,A,zoiets,00:03:16.599,196599,00:03:17.534,197534,zoiets
+49050,1.2_loc,1,2,4,loc,6,A,B,ja want bij mij,00:03:19.015,199015,00:03:20.740,200740,ja want bij mij
+49050,1.2_loc,1,2,4,loc,6,A,A,en dan het plaatje en dan mijn plaatje *laugh*,00:03:20.441,200441,00:03:23.336,203336,en dan het plaatje en dan mijn plaatje
+49050,1.2_loc,1,2,4,loc,6,A,B,oh nee dan is het denk ik niet hetzelfde want bij mij is er *breath* naast dat plaatje en de rand van de computer nog zo'n stuk,00:03:22.847,202847,00:03:29.445,209445,oh nee dan is het denk ik niet hetzelfde want bij mij is er naast dat plaatje en de rand van de computer nog zon stuk
+49050,1.2_loc,1,2,4,loc,6,A,B,dus,00:03:30.648,210648,00:03:31.317,211317,dus
+49050,1.2_loc,1,2,4,loc,6,A,A,ik denk niet helemaal,00:03:30.840,210840,00:03:32.052,212052,ik denk niet helemaal
+49050,1.2_loc,1,2,4,loc,6,A,B,oké dan rood,00:03:32.258,212258,00:03:33.876,213876,oké dan rood
+49050,1.3_ref,1,3,5,ref,15,B,B,oké um *breath* het plaatje heeft,00:03:36.442,216442,00:03:41.368,221368,oké um het plaatje heeft
+49050,1.3_ref,1,3,5,ref,15,B,B,zeg maar zo'n plat vierkant ding dwars door het onder] ja tegen de onderkant aan van het kopje,00:03:41.368,221368,00:03:48.181,228181,zeg maar zon plat vierkant ding dwars door het ja tegen de onderkant aan van het kopje
+49050,1.3_ref,1,3,5,ref,15,B,B,en dan zit er nog een soort van ronde buis aan de voorkant,00:03:48.844,228844,00:03:51.931,231931,en dan zit er nog een soort van ronde buis aan de voorkant
+49050,1.3_ref,1,3,5,ref,15,B,B,en aan de linkerkant zit er nog een vierkante staaf met een hoek erin,00:03:52.607,232607,00:03:56.552,236552,en aan de linkerkant zit er nog een vierkante staaf met een hoek erin
+49050,1.3_ref,1,3,5,ref,15,B,B,en aan de bovenkant zitten nog twee van die ministaafjes,00:03:56.954,236954,00:04:00.546,240546,en aan de bovenkant zitten nog twee van die ministaafjes
+49050,1.3_ref,1,3,5,ref,15,B,A,ja dat plaatje gaat er wel doorheen dan toch?,00:04:01.674,241674,00:04:04.077,244077,ja dat plaatje gaat er wel doorheen dan toch
+49050,1.3_ref,1,3,5,ref,15,B,B,zeg maar ja d] dwars of hoe noem je dat?,00:04:04.512,244512,00:04:06.949,246949,zeg maar ja dwars of hoe noem je dat
+49050,1.3_ref,1,3,5,ref,15,B,B,zo erdoorheen,00:04:07.062,247062,00:04:08.353,248353,zo erdoorheen
+49050,1.3_ref,1,3,5,ref,15,B,A,oké dat is dan #zes#,00:04:08.724,248724,00:04:10.539,250539,oké dat is dan
+49050,1.3_loc,1,3,6,loc,15,B,B,um bij mij staat die *breath* qua boven en ben] nee qua links en rechts *breath* uh niet in het midden maar net rechts van het midden,00:04:13.218,253218,00:04:22.576,262576,um bij mij staat die qua boven en nee qua links en rechts uh niet in het midden maar net rechts van het midden
+49050,1.3_loc,1,3,6,loc,15,B,B,en dan bijna tegen de rand van de bovenkant aan,00:04:23.442,263442,00:04:26.545,266545,en dan bijna tegen de rand van de bovenkant aan
+49050,1.3_loc,1,3,6,loc,15,B,B,met nog zo'n ruimte tegen de rand erboven,00:04:26.746,266746,00:04:29.840,269840,met nog zon ruimte tegen de rand erboven
+49050,1.3_loc,1,3,6,loc,15,B,A,ja bij mij staat die ook iets naar rechts en inderdaad bijna helemaal boven,00:04:31.352,271352,00:04:35.188,275188,ja bij mij staat die ook iets naar rechts en inderdaad bijna helemaal boven
+49050,1.3_loc,1,3,6,loc,15,B,B,maar hoeveel ruimte zit er nog bij jou aan de bovenkant?,00:04:36.893,276893,00:04:39.682,279682,maar hoeveel ruimte zit er nog bij jou aan de bovenkant
+49050,1.3_loc,1,3,6,loc,15,B,A,zoiets,00:04:39.503,279503,00:04:40.451,280451,zoiets
+49050,1.3_loc,1,3,6,loc,15,B,B,ja bij mij ook,00:04:40.896,280896,00:04:41.929,281929,ja bij mij ook
+49050,1.3_loc,1,3,6,loc,15,B,B,en zeg maar,00:04:42.591,282591,00:04:43.741,283741,en zeg maar
+49050,1.3_loc,1,3,6,loc,15,B,A,net iets rechts naast het midden,00:04:44.113,284113,00:04:45.846,285846,net iets rechts naast het midden
+49050,1.3_loc,1,3,6,loc,15,B,B,bij mij is er nog ruimte echt precies in het midden voor een plaatje,00:04:46.290,286290,00:04:49.738,289738,bij mij is er nog ruimte echt precies in het midden voor een plaatje
+49050,1.3_loc,1,3,6,loc,15,B,A,ik denk wel dat het hetzelfde is dan,00:04:51.852,291852,00:04:53.766,293766,ik denk wel dat het hetzelfde is dan
+49050,1.3_loc,1,3,6,loc,15,B,B,ik denk het ook,00:04:53.676,293676,00:04:54.486,294486,ik denk het ook
+49050,1.4_ref,1,4,7,ref,14,A,A,oké uh *breath* het is een ja kopje en daarvoor zit zo'n zo'n verticale vierkante staaf en dan *breath* bovenop een balletje,00:04:57.149,297149,00:05:06.396,306396,oké uh het is een ja kopje en daarvoor zit zon zon verticale vierkante staaf en dan bovenop een balletje
+49050,1.4_ref,1,4,7,ref,14,A,A,en dan links en rechts beide een een ro] een ronde staafje met een knikje erin,00:05:06.915,306915,00:05:11.851,311851,en dan links en rechts beide een een een ronde staafje met een knikje erin
+49050,1.4_ref,1,4,7,ref,14,A,B,dat is uh #D#,00:05:12.519,312519,00:05:13.805,313805,dat is uh
+49050,1.4_loc,1,4,8,loc,14,A,A,en hij staat um ja op de onderste ja rij,00:05:17.421,317421,00:05:21.394,321394,en hij staat um ja op de onderste ja rij
+49050,1.4_loc,1,4,8,loc,14,A,A,en dan ja net iets links van het midden,00:05:22.113,322113,00:05:23.985,323985,en dan ja net iets links van het midden
+49050,1.4_loc,1,4,8,loc,14,A,B,ja bij mij ook en bij mij zit nog zo'n stuk ruimte tot de rand van de onderkant,00:05:25.014,325014,00:05:28.896,328896,ja bij mij ook en bij mij zit nog zon stuk ruimte tot de rand van de onderkant
+49050,1.4_loc,1,4,8,loc,14,A,B,en echt ja echt net links van het midden bij mij,00:05:30.635,330635,00:05:35.623,335623,en echt ja echt net links van het midden bij mij
+49050,1.4_loc,1,4,8,loc,14,A,A,ja net links naast het midden *laugh*,00:05:32.827,332827,00:05:34.777,334777,ja net links naast het midden
+49050,1.4_loc,1,4,8,loc,14,A,A,bij mij ook,00:05:36.415,336415,00:05:37.079,337079,bij mij ook
+49050,1.4_loc,1,4,8,loc,14,A,B,dat is wel zelfde denk ik,00:05:36.757,336757,00:05:38.259,338259,dat is wel zelfde denk ik
+49050,1.4_loc,1,4,8,loc,14,A,B,oh dan moet ik op gele knop drukken *click of the computer*,00:05:38.538,338538,00:05:40.259,340259,oh dan moet ik op gele knop drukken
+49050,1.5_ref,1,5,9,ref,13,B,B,um het kopje staat op een vierkant uh plateauachtig iets,00:05:42.204,342204,00:05:47.906,347906,um het kopje staat op een vierkant uh plateauachtig iets
+49050,1.5_ref,1,5,9,ref,13,B,B,dat is eigenlijk de enige die op iets staat,00:05:48.041,348041,00:05:49.936,349936,dat is eigenlijk de enige die op iets staat
+49050,1.5_ref,1,5,9,ref,13,B,B,plat ding,00:05:50.222,350222,00:05:50.982,350982,plat ding
+49050,1.5_ref,1,5,9,ref,13,B,B,met um *smack one's lips* allemaal van die bolletjes dingetjes erachter,00:05:51.359,351359,00:05:56.493,356493,met um allemaal van die bolletjes dingetjes erachter
+49050,1.5_ref,1,5,9,ref,13,B,B,ja en dan (nog) een een cirkel aan de voorkant en dan nog een boogje ernaast en aan de andere kant ook zo'n boogje ernaast,00:05:57.399,357399,00:06:04.994,364994,ja en dan een een cirkel aan de voorkant en dan nog een boogje ernaast en aan de andere kant ook zon boogje ernaast
+49050,1.5_loc,1,5,10,loc,13,B,B,uh ja bij mij staat die *smack one's lips* *breath* um als je zeg maar het zo doormidden deelt,00:06:10.463,370463,00:06:17.945,377945,uh ja bij mij staat die um als je zeg maar het zo doormidden deelt
+49050,1.5_loc,1,5,10,loc,13,B,B,en dan aan de linkerkant daar weer de helft van,00:06:18.437,378437,00:06:21.367,381367,en dan aan de linkerkant daar weer de helft van
+49050,1.5_loc,1,5,10,loc,13,B,B,in die rij,00:06:21.610,381610,00:06:22.619,382619,in die rij
+49050,1.5_loc,1,5,10,loc,13,B,B,is voor jou dan eigenlijk aan die kant,00:06:22.902,382902,00:06:24.755,384755,is voor jou dan eigenlijk aan die kant
+49050,1.5_loc,1,5,10,loc,13,B,B,en dan qua boven en onder is die net onder het midden,00:06:25.415,385415,00:06:30.077,390077,en dan qua boven en onder is die net onder het midden
+49050,1.5_loc,1,5,10,loc,13,B,B,en bij mij staat er nog een plaatje naast aan de linkerkant,00:06:32.914,392914,00:06:36.539,396539,en bij mij staat er nog een plaatje naast aan de linkerkant
+49050,1.5_loc,1,5,10,loc,13,B,B,en dan daarnaast is er nog zo'n ruimte tot de rand,00:06:36.761,396761,00:06:39.202,399202,en dan daarnaast is er nog zon ruimte tot de rand
+49050,1.5_loc,1,5,10,loc,13,B,A,nee bij mij staat er geen plaatje naast hij staat zoiets van de rand,00:06:41.831,401831,00:06:46.979,406979,nee bij mij staat er geen plaatje naast hij staat zoiets van de rand
+49050,1.5_loc,1,5,10,loc,13,B,A,maar er staat niks nog naast,00:06:47.174,407174,00:06:49.902,409902,maar er staat niks nog naast
+49050,1.5_loc,1,5,10,loc,13,B,B,oh als ik zeg maar de ruimte van het plaatje ernaast meeneem dan *breath* is het zo ver tot de rand,00:06:50.085,410085,00:06:56.923,416923,oh als ik zeg maar de ruimte van het plaatje ernaast meeneem dan is het zo ver tot de rand
+49050,1.5_loc,1,5,10,loc,13,B,B,dat lijkt wel meer dan bij jou,00:07:01.352,421352,00:07:02.992,422992,dat lijkt wel meer dan bij jou
+49050,1.5_loc,1,5,10,loc,13,B,B,zeg maar vanaf *breath* uh het rode vierkant,00:07:03.447,423447,00:07:06.952,426952,zeg maar vanaf uh het rode vierkant
+49050,1.5_loc,1,5,10,loc,13,B,B,tot de rand van het scherm is zo,00:07:07.721,427721,00:07:10.226,430226,tot de rand van het scherm is zo
+49050,1.5_loc,1,5,10,loc,13,B,A,nou dat is wel meer,00:07:10.057,430057,00:07:11.242,431242,nou dat is wel meer
+49050,1.5_loc,1,5,10,loc,13,B,A,ik heb zoiets,00:07:11.751,431751,00:07:12.741,432741,ik heb zoiets
+49050,1.5_loc,1,5,10,loc,13,B,B,dus dat is denk ik net niet hetzelfde dan,00:07:15.961,435961,00:07:18.467,438467,dus dat is denk ik net niet hetzelfde dan
+49050,1.5_loc,1,5,10,loc,13,B,A,de rode?,00:07:21.220,441220,00:07:22.046,442046,de rode
+49050,1.6_ref,1,6,11,ref,16,A,A,uh *breath* ja het is een bekertje en dan aan de ja voorkant beetje zijkant zit dan *breath* zo'n vierkant wat steeds,00:07:25.944,445944,00:07:34.469,454469,uh ja het is een bekertje en dan aan de ja voorkant beetje zijkant zit dan zon vierkant wat steeds
+49050,1.6_ref,1,6,11,ref,16,A,A,groter wordt naarmate die verdergaat,00:07:34.469,454469,00:07:36.265,456265,groter wordt naarmate die verdergaat
+49050,1.6_ref,1,6,11,ref,16,A,A,en bovenop zo'n *breath* ja ovale pluim en aan de zijkant ook en daarachter zit nog een ja een r] een ronde staaf,00:07:36.494,456494,00:07:46.182,466182,en bovenop zon ja ovale pluim en aan de zijkant ook en daarachter zit nog een ja een een ronde staaf
+49050,1.6_ref,1,6,11,ref,16,A,B,en dat vierkant ding zit aan de rechterkant toch?,00:07:47.748,467748,00:07:50.313,470313,en dat vierkant ding zit aan de rechterkant toch
+49050,1.6_ref,1,6,11,ref,16,A,B,dat is bij mij #E#,00:07:51.668,471668,00:07:52.994,472994,dat is bij mij
+49050,1.6_loc,1,6,12,loc,16,A,A,ja hij staat *breath* best wel ja rechts,00:07:57.424,477424,00:08:01.674,481674,ja hij staat best wel ja rechts
+49050,1.6_loc,1,6,12,loc,16,A,A,meeste rechterbaan en wel in het midden ongeveer best wel in het midden,00:08:01.887,481887,00:08:07.119,487119,meeste rechterbaan en wel in het midden ongeveer best wel in het midden
+49050,1.6_loc,1,6,12,loc,16,A,A,net iets boven het midden maar,00:08:08.023,488023,00:08:10.103,490103,net iets boven het midden maar
+49050,1.6_loc,1,6,12,loc,16,A,B,uh staat die bij bij jou helemaal rechts?,00:08:10.182,490182,00:08:12.625,492625,uh staat die bij bij jou helemaal rechts
+49050,1.6_loc,1,6,12,loc,16,A,B,oké bij mij staat die meer um *breath* op de helft van het rechterdeel zeg maar,00:08:13.328,493328,00:08:18.571,498571,oké bij mij staat die meer um op de helft van het rechterdeel zeg maar
+49050,1.6_loc,1,6,12,loc,16,A,A,ja hij staat wel ja r] meer rechts dan de helft *laugh*,00:08:20.470,500470,00:08:24.935,504935,ja hij staat wel ja meer rechts dan de helft
+49050,1.6_loc,1,6,12,loc,16,A,B,nee dat is bij mij niet,00:08:25.452,505452,00:08:26.748,506748,nee dat is bij mij niet
+49050,1.6_loc,1,6,12,loc,16,A,B,ik heb zo'n stuk tot de rechterrand van het scherm,00:08:27.300,507300,00:08:30.181,510181,ik heb zon stuk tot de rechterrand van het scherm
+49050,1.6_loc,1,6,12,loc,16,A,A,nee zo'n stukkie,00:08:30.136,510136,00:08:31.144,511144,nee zon stukkie
+49050,1.6_loc,1,6,12,loc,16,A,B,oh dan is het sowieso niet hetzelfde,00:08:31.022,511022,00:08:32.566,512566,oh dan is het sowieso niet hetzelfde
+49050,1.7_ref,1,7,13,ref,11,B,B,um *breath* heeft een bolletje aan de voor ja rechtsvoorkant,00:08:35.222,515222,00:08:40.155,520155,um heeft een bolletje aan de voor ja rechtsvoorkant
+49050,1.7_ref,1,7,13,ref,11,B,B,en aan de bovenkant zit (ee]/uh) een rechte s] rechthoekige staaf maar daarnaast *breath* een meer hoe] rondere vorm,00:08:40.725,520725,00:08:49.113,529113,en aan de bovenkant zit een rechte rechthoekige staaf maar daarnaast een meer rondere vorm
+49050,1.7_ref,1,7,13,ref,11,B,B,uh langer dingetje *laugh*,00:08:49.113,529113,00:08:51.304,531304,uh langer dingetje
+49050,1.7_ref,1,7,13,ref,11,B,A,een soort kegelachtig iets bedoel je,00:08:50.878,530878,00:08:52.891,532891,een soort kegelachtig iets bedoel je
+49050,1.7_ref,1,7,13,ref,11,B,B,ja en dan aan de zijkant van het kopje zit nog een driehoekige staafje,00:08:51.884,531884,00:08:56.182,536182,ja en dan aan de zijkant van het kopje zit nog een driehoekige staafje
+49050,1.7_loc,1,7,14,loc,11,B,B,en bij mij staat die um net rechts van het *breath* midden,00:09:02.288,542288,00:09:08.278,548278,en bij mij staat die um net rechts van het midden
+49050,1.7_loc,1,7,14,loc,11,B,B,en dan *smack one's lips* *breath* mmm als je hem zo deelt,00:09:09.425,549425,00:09:16.203,556203,en dan mmm als je hem zo deelt
+49050,1.7_loc,1,7,14,loc,11,B,B,er weer net onder,00:09:16.475,556475,00:09:17.673,557673,er weer net onder
+49050,1.7_loc,1,7,14,loc,11,B,B,niet net maar wel *sounds of the microphone* ja,00:09:18.411,558411,00:09:21.708,561708,niet net maar wel ja
+49050,1.7_loc,1,7,14,loc,11,B,B,zeg maar ik heb zo'n stuk eronder nog,00:09:22.795,562795,00:09:25.445,565445,zeg maar ik heb zon stuk eronder nog
+49050,1.7_loc,1,7,14,loc,11,B,A,ja ik ook,00:09:25.693,565693,00:09:26.882,566882,ja ik ook
+49050,1.7_loc,1,7,14,loc,11,B,B,tot de onderste rand,00:09:25.774,565774,00:09:27.113,567113,tot de onderste rand
+49050,1.7_loc,1,7,14,loc,11,B,A,dus ik denk dat het wel dezelfde plek is en dan rechts naast het midden,00:09:29.174,569174,00:09:32.199,572199,dus ik denk dat het wel dezelfde plek is en dan rechts naast het midden
+49050,1.7_loc,1,7,14,loc,11,B,B,ja echt precies naast het midden zeg maar,00:09:32.254,572254,00:09:35.467,575467,ja echt precies naast het midden zeg maar
+49050,1.7_loc,1,7,14,loc,11,B,B,rechts,00:09:35.921,575921,00:09:36.705,576705,rechts
+49050,1.7_loc,1,7,14,loc,11,B,A,denk wel dat dat hetzelfde is,00:09:37.537,577537,00:09:38.972,578972,denk wel dat dat hetzelfde is
+49050,1.8_ref,1,8,15,ref,8,A,A,um dit is het is het kopje en dan bovenop zit dan een ruit met een vierkante staaf erdoorheen die ook steeds groter wordt naar aan de buitenkant,00:09:44.312,584312,00:09:53.846,593846,um dit is het is het kopje en dan bovenop zit dan een ruit met een vierkante staaf erdoorheen die ook steeds groter wordt naar aan de buitenkant
+49050,1.8_ref,1,8,15,ref,8,A,A,en dan uh aan de rechterkant zit een een staaf met een knik en aan de voorkant zit ook een staaf en aan de onderkant zit ook (zo'n soort) van pootje met een knik,00:09:54.246,594246,00:10:02.964,602964,en dan uh aan de rechterkant zit een een staaf met een knik en aan de voorkant zit ook een staaf en aan de onderkant zit ook van pootje met een knik
+49050,1.8_ref,1,8,15,ref,8,A,B,dat is bij mij #M#,00:10:03.350,603350,00:10:04.547,604547,dat is bij mij
+49050,1.8_loc,1,8,16,loc,8,A,B,waar staat die bij jou? *breath/laugh*,00:10:10.352,610352,00:10:11.650,611650,waar staat die bij jou
+49050,1.8_loc,1,8,16,loc,8,A,A,hij staat *breath* ja als je de linkerhelft dan ook weer in twee delen deelt ongeveer precies op de ja een kwart,00:10:11.690,611690,00:10:18.058,618058,hij staat ja als je de linkerhelft dan ook weer in twee delen deelt ongeveer precies op de ja een kwart
+49050,1.8_loc,1,8,16,loc,8,A,A,en uh ja net iets onder het midden,00:10:20.073,620073,00:10:22.634,622634,en uh ja net iets onder het midden
+49050,1.8_loc,1,8,16,loc,8,A,A,aan de onderkant heb ik nog zo,00:10:24.182,624182,00:10:25.823,625823,aan de onderkant heb ik nog zo
+49050,1.8_loc,1,8,16,loc,8,A,B,nee dat is echt uh niet n] nee,00:10:26.288,626288,00:10:29.914,629914,nee dat is echt uh niet nee
+49050,1.8_loc,1,8,16,loc,8,A,B,bij mij zit die meer um aan de bovenhelft van dit midden,00:10:30.748,630748,00:10:34.479,634479,bij mij zit die meer um aan de bovenhelft van dit midden
+49050,1.8_loc,1,8,16,loc,8,A,A,nee hij zit wel aan de onderhelft bij mij,00:10:34.651,634651,00:10:36.459,636459,nee hij zit wel aan de onderhelft bij mij
+49050,1.8_loc,1,8,16,loc,8,A,A,houdt het op *laugh*,00:10:38.150,638150,00:10:39.094,639094,houdt het op
+49050,1.8_loc,1,8,16,loc,8,A,B,dan rood *breath/laugh*,00:10:39.137,639137,00:10:40.812,640812,dan rood
+49050,1.9_ref,1,9,17,ref,3,B,B,um *breath* ja het plaatje is uh die op een mannetje lijkt *laugh* met um *breath*,00:10:42.064,642064,00:10:48.922,648922,um ja het plaatje is uh die op een mannetje lijkt met um
+49050,1.9_ref,1,9,17,ref,3,B,B,soort van kronkelstaaf aan de onderkant die eindigt op een piramide niet piramide maar een driehoekige 3D-dingetje,00:10:48.922,648922,00:10:57.753,657753,soort van kronkelstaaf aan de onderkant die eindigt op een piramide niet piramide maar een driehoekige 3ddingetje
+49050,1.9_ref,1,9,17,ref,3,B,B,en aan de bovenkant een *breath* kubus en daar rechts van ook weer een kubus en daar l] helemaal links *breath* ja het is niet echt *stutter* een kubus maar,00:10:57.979,657979,00:11:06.676,666676,en aan de bovenkant een kubus en daar rechts van ook weer een kubus en daar helemaal links ja het is niet echt een kubus maar
+49050,1.9_ref,1,9,17,ref,3,B,A,een soort driehoek of zo,00:11:06.379,666379,00:11:07.733,667733,een soort driehoek of zo
+49050,1.9_ref,1,9,17,ref,3,B,B,ja zoiets,00:11:07.390,667390,00:11:08.538,668538,ja zoiets
+49050,1.9_ref,1,9,17,ref,3,B,A,maar in ieder geval die kronkel en dan op die driehoek,00:11:09.083,669083,00:11:11.100,671100,maar in ieder geval die kronkel en dan op die driehoek
+49050,1.9_loc,1,9,18,loc,3,B,B,bij mij staat die in de rechterhoek,00:11:15.381,675381,00:11:17.512,677512,bij mij staat die in de rechterhoek
+49050,1.9_loc,1,9,18,loc,3,B,B,um *cough* met no] zo'n stuk van de bovenkant af,00:11:18.234,678234,00:11:22.023,682023,um met zon stuk van de bovenkant af
+49050,1.9_loc,1,9,18,loc,3,B,B,en zo'n stuk van de zijkant af,00:11:22.224,682224,00:11:23.686,683686,en zon stuk van de zijkant af
+49050,1.9_loc,1,9,18,loc,3,B,A,ja bij mij staat die wel meer naar meer naar midden,00:11:24.327,684327,00:11:28.151,688151,ja bij mij staat die wel meer naar meer naar midden
+49050,1.9_loc,1,9,18,loc,3,B,A,er zit nog zo'n stuk boven en nog zeker zo'n stuk aan de zijkant,00:11:28.271,688271,00:11:31.537,691537,er zit nog zon stuk boven en nog zeker zon stuk aan de zijkant
+49050,1.9_loc,1,9,18,loc,3,B,A,dus hij zit meer naar,00:11:32.190,692190,00:11:33.850,693850,dus hij zit meer naar
+49050,1.9_loc,1,9,18,loc,3,B,B,dan is het niet hetzelfde denk ik,00:11:32.590,692590,00:11:34.350,694350,dan is het niet hetzelfde denk ik
+49050,1.10_ref,1,10,19,ref,10,A,A,ja dit is uh ik vind het een beetje op een gieter lijken dat kopje en aan de ene kant zo'n staaf met een bolletje aan de ij] zijkant,00:11:38.420,698420,00:11:44.942,704942,ja dit is uh ik vind het een beetje op een gieter lijken dat kopje en aan de ene kant zon staaf met een bolletje aan de zijkant
+49050,1.10_ref,1,10,19,ref,10,A,A,en aan de andere kant ook datzelfde stukje staaf met dat bolletje,00:11:45.077,705077,00:11:48.644,708644,en aan de andere kant ook datzelfde stukje staaf met dat bolletje
+49050,1.10_ref,1,10,19,ref,10,A,A,en aan de achterkant nog een soort van *breath* ja schuin vierkant met daaronder nog een staaf,00:11:49.129,709129,00:11:54.027,714027,en aan de achterkant nog een soort van ja schuin vierkant met daaronder nog een staaf
+49050,1.10_ref,1,10,19,ref,10,A,B,um is zeg maar alsof dat ding erdoorheen gaat,00:11:56.951,716951,00:12:00.199,720199,um is zeg maar alsof dat ding erdoorheen gaat
+49050,1.10_ref,1,10,19,ref,10,A,A,ja beetje wel,00:12:00.158,720158,00:12:01.554,721554,ja beetje wel
+49050,1.10_ref,1,10,19,ref,10,A,A,ja vooral die twee ja soort van platte bolletjes aan de zijkant,00:12:02.443,722443,00:12:05.656,725656,ja vooral die twee ja soort van platte bolletjes aan de zijkant
+49050,1.10_ref,1,10,19,ref,10,A,B,dat is #K# bij mij,00:12:06.514,726514,00:12:07.694,727694,dat is bij mij
+49050,1.10_loc,1,10,20,loc,10,A,A,en hij staat ja het meest linksbovenplaatje,00:12:09.667,729667,00:12:13.167,733167,en hij staat ja het meest linksbovenplaatje
+49050,1.10_loc,1,10,20,loc,10,A,A,zo'n stukje van de bovenkant zoiets van de zijkant,00:12:14.585,734585,00:12:18.050,738050,zon stukje van de bovenkant zoiets van de zijkant
+49050,1.10_loc,1,10,20,loc,10,A,B,ja bij mij is er meer ruimte,00:12:19.838,739838,00:12:21.343,741343,ja bij mij is er meer ruimte
+49050,1.10_loc,1,10,20,loc,10,A,B,uh bij mij staat die ook linksboven maar boven heb ik *breath* nog zo'n stuk,00:12:21.793,741793,00:12:25.813,745813,uh bij mij staat die ook linksboven maar boven heb ik nog zon stuk
+49050,1.10_loc,1,10,20,loc,10,A,B,en links heb ik zo'n stuk,00:12:26.165,746165,00:12:28.383,748383,en links heb ik zon stuk
+49050,1.10_loc,1,10,20,loc,10,A,A,ja links heb ik ook wel zo,00:12:29.479,749479,00:12:31.092,751092,ja links heb ik ook wel zo
+49050,1.10_loc,1,10,20,loc,10,A,B,en boven zou er nog zeg maar zo'n plaatje boven passen,00:12:31.751,751751,00:12:35.458,755458,en boven zou er nog zeg maar zon plaatje boven passen
+49050,1.10_loc,1,10,20,loc,10,A,A,ja net wel net niet,00:12:36.174,756174,00:12:37.813,757813,ja net wel net niet
+49050,1.10_loc,1,10,20,loc,10,A,A,hangt een beetje van de vorm af *laugh*,00:12:39.501,759501,00:12:41.734,761734,hangt een beetje van de vorm af
+49050,1.10_loc,1,10,20,loc,10,A,B,zoiets,00:12:42.566,762566,00:12:43.520,763520,zoiets
+49050,1.10_loc,1,10,20,loc,10,A,A,wel zoiets,00:12:44.589,764589,00:12:45.451,765451,wel zoiets
+49050,1.10_loc,1,10,20,loc,10,A,A,denk wel dat het wel dezelfde,00:12:46.403,766403,00:12:47.980,767980,denk wel dat het wel dezelfde
+49050,1.10_loc,1,10,20,loc,10,A,B,ja daarnaast past daarnaast past sowieso uh nog een plaatje,00:12:48.674,768674,00:12:52.361,772361,ja daarnaast past daarnaast past sowieso uh nog een plaatje
+49050,1.10_loc,1,10,20,loc,10,A,A,ja dat denk ik ook wel,00:12:51.351,771351,00:12:52.595,772595,ja dat denk ik ook wel
+49050,1.10_loc,1,10,20,loc,10,A,B,ja ik denk dat dat wel dezelfde plek is,00:12:52.994,772994,00:12:54.812,774812,ja ik denk dat dat wel dezelfde plek is
+49050,1.11_ref,1,11,21,ref,5,B,B,um dit kopje heeft aan de bovenkant een balk zeg maar h] horizontaal,00:12:57.589,777589,00:13:03.725,783725,um dit kopje heeft aan de bovenkant een balk zeg maar horizontaal
+49050,1.11_ref,1,11,21,ref,5,B,B,en dan aan de rechtervoorkant zit een uh dun uh rond staafje met een half doorzichtig,00:13:04.743,784743,00:13:14.731,794731,en dan aan de rechtervoorkant zit een uh dun uh rond staafje met een half doorzichtig
+49050,1.11_ref,1,11,21,ref,5,B,B,en dan aan helemaal links daarvan zit een soort van uh conische vorm of zo,00:13:19.449,799449,00:13:26.328,806328,en dan aan helemaal links daarvan zit een soort van uh conische vorm of zo
+49050,1.11_ref,1,11,21,ref,5,B,B,en aan de rechterkant ook die zie je dan nog net zeg maar,00:13:27.357,807357,00:13:31.111,811111,en aan de rechterkant ook die zie je dan nog net zeg maar
+49050,1.11_ref,1,11,21,ref,5,B,A,volgens mij ja dat denk dat ik weet met die driehoek en dan daarop dat dunne pinnetje,00:13:31.943,811943,00:13:38.414,818414,volgens mij ja dat denk dat ik weet met die driehoek en dan daarop dat dunne pinnetje
+49050,1.11_ref,1,11,21,ref,5,B,B,ja dat is ook de enige met een balk aan de bovenkant,00:13:36.971,816971,00:13:39.926,819926,ja dat is ook de enige met een balk aan de bovenkant
+49050,1.11_ref,1,11,21,ref,5,B,A,dat is uh #acht#,00:13:40.736,820736,00:13:41.874,821874,dat is uh
+49050,1.11_loc,1,11,22,loc,5,B,B,bij mij staat die bijna precies in het midden,00:13:44.197,824197,00:13:46.850,826850,bij mij staat die bijna precies in het midden
+49050,1.11_loc,1,11,22,loc,5,B,A,ja net iets links,00:13:48.025,828025,00:13:49.721,829721,ja net iets links
+49050,1.11_loc,1,11,22,loc,5,B,B,net net er links van,00:13:48.209,828209,00:13:49.898,829898,net net er links van
+49050,1.11_loc,1,11,22,loc,5,B,A,maar wel het midden,00:13:50.806,830806,00:13:51.657,831657,maar wel het midden
+49050,1.11_loc,1,11,22,loc,5,B,B,ja net er links van en dan zo en misschien net erboven of zo,00:13:55.176,835176,00:13:59.422,839422,ja net er links van en dan zo en misschien net erboven of zo
+49050,1.11_loc,1,11,22,loc,5,B,A,ja bij mij ook,00:13:59.879,839879,00:14:00.797,840797,ja bij mij ook
+49050,1.11_loc,1,11,22,loc,5,B,B,ja dat is wel dezelfde,00:14:01.635,841635,00:14:02.805,842805,ja dat is wel dezelfde
+49050,1.11_loc,1,11,22,loc,5,B,A,denk wel dat dat dezelfde is,00:14:01.685,841685,00:14:03.456,843456,denk wel dat dat dezelfde is
+49050,1.12_ref,1,12,23,ref,4,A,A,dit i] ja ik vind het een beetje op een vogel lijken met twee staafjes aan de rechterkant,00:14:06.070,846070,00:14:09.462,849462,dit ja ik vind het een beetje op een vogel lijken met twee staafjes aan de rechterkant
+49050,1.12_ref,1,12,23,ref,4,A,A,soort van bek en dan bovenop zo'n punt,00:14:10.126,850126,00:14:12.831,852831,soort van bek en dan bovenop zon punt
+49050,1.12_ref,1,12,23,ref,4,A,B,ik vind die ook op een vogel lijken,00:14:12.860,852860,00:14:14.597,854597,ik vind die ook op een vogel lijken
+49050,1.12_ref,1,12,23,ref,4,A,A,en dan zo'n ja zo'n staafje naar links en dan dat *breath* ja gekronkelde staafje aan de onderkant,00:14:14.697,854697,00:14:20.232,860232,en dan zon ja zon staafje naar links en dan dat ja gekronkelde staafje aan de onderkant
+49050,1.12_ref,1,12,23,ref,4,A,B,dat is #I# bij mij,00:14:20.317,860317,00:14:21.695,861695,dat is bij mij
+49050,1.12_loc,1,12,24,loc,4,A,A,en hij staat ja *smack one's lips* links van de helft net daarnaast,00:14:24.688,864688,00:14:30.498,870498,en hij staat ja links van de helft net daarnaast
+49050,1.12_loc,1,12,24,loc,4,A,A,en ja aan de bovenkant,00:14:30.808,870808,00:14:32.853,872853,en ja aan de bovenkant
+49050,1.12_loc,1,12,24,loc,4,A,A,ja een beetje halverwege de bovenkant,00:14:33.908,873908,00:14:36.967,876967,ja een beetje halverwege de bovenkant
+49050,1.12_loc,1,12,24,loc,4,A,A,als je het midden door de helft doet en dan daar in het midden aan de bovenkant,00:14:38.360,878360,00:14:42.279,882279,als je het midden door de helft doet en dan daar in het midden aan de bovenkant
+49050,1.12_loc,1,12,24,loc,4,A,B,die weer door de helft,00:14:40.529,880529,00:14:41.872,881872,die weer door de helft
+49050,1.12_loc,1,12,24,loc,4,A,B,bij mij ook,00:14:42.499,882499,00:14:43.153,883153,bij mij ook
+49050,1.12_loc,1,12,24,loc,4,A,B,even kijken hoor,00:14:43.309,883309,00:14:43.971,883971,even kijken hoor
+49050,1.12_loc,1,12,24,loc,4,A,B,links van het midden,00:14:44.049,884049,00:14:45.299,885299,links van het midden
+49050,1.12_loc,1,12,24,loc,4,A,B,net links van het midden,00:14:45.587,885587,00:14:46.767,886767,net links van het midden
+49050,1.12_loc,1,12,24,loc,4,A,B,dan zo als je die weer door de helft deelt dan waa] daar weer de helft van,00:14:47.726,887726,00:14:52.430,892430,dan zo als je die weer door de helft deelt dan daar weer de helft van
+49050,1.12_loc,1,12,24,loc,4,A,B,dat is wel hetzelfde denk ik,00:14:52.901,892901,00:14:54.302,894302,dat is wel hetzelfde denk ik
+49050,1.13_ref,1,13,25,ref,7,B,B,um *cough* deze lijkt alsof die een soort van halve tafel aan de voorkant heeft dwars doorheen,00:14:57.213,897213,00:15:03.580,903580,um deze lijkt alsof die een soort van halve tafel aan de voorkant heeft dwars doorheen
+49050,1.13_ref,1,13,25,ref,7,B,B,met twee pootjes,00:15:03.976,903976,00:15:05.058,905058,met twee pootjes
+49050,1.13_ref,1,13,25,ref,7,B,B,en dan daarop staat *breath* f] een f] ja een vie] nee ja piramidevorm eigenlijk op zijn kop,00:15:05.481,905481,00:15:13.042,913042,en dan daarop staat een ja een nee ja piramidevorm eigenlijk op zijn kop
+49050,1.13_ref,1,13,25,ref,7,B,A,maar dan op zijn kop,00:15:11.910,911910,00:15:12.980,912980,maar dan op zijn kop
+49050,1.13_ref,1,13,25,ref,7,B,B,en aan de achterkant nog een soort van staartje,00:15:13.364,913364,00:15:15.301,915301,en aan de achterkant nog een soort van staartje
+49050,1.13_ref,1,13,25,ref,7,B,A,dat is uh #zestien#,00:15:15.954,915954,00:15:17.620,917620,dat is uh
+49050,1.13_loc,1,13,26,loc,7,B,B,bij mij staat die zeg maar rechterhelft,00:15:20.103,920103,00:15:25.570,925570,bij mij staat die zeg maar rechterhelft
+49050,1.13_loc,1,13,26,loc,7,B,B,en dan daar eigenlijk weer de helft van,00:15:26.583,926583,00:15:29.209,929209,en dan daar eigenlijk weer de helft van
+49050,1.13_loc,1,13,26,loc,7,B,B,en dan zo misschien net iets onder het midden of precies het midden,00:15:31.288,931288,00:15:35.609,935609,en dan zo misschien net iets onder het midden of precies het midden
+49050,1.13_loc,1,13,26,loc,7,B,A,oké nou bij mij staat die in de rechterbovenhoek *laugh*,00:15:35.736,935736,00:15:38.499,938499,oké nou bij mij staat die in de rechterbovenhoek
+49050,1.13_loc,1,13,26,loc,7,B,B,dat is sowieso niet,00:15:39.225,939225,00:15:40.251,940251,dat is sowieso niet
+49050,1.13_loc,1,13,26,loc,7,B,A,gewoon best wel heel erg rechts en best wel heel erg boven,00:15:39.589,939589,00:15:42.012,942012,gewoon best wel heel erg rechts en best wel heel erg boven
+49050,1.14_ref,1,14,27,ref,2,A,A,ja dit is uh *breath* met de superscherpe punt aan de bovenkant,00:15:45.347,945347,00:15:49.874,949874,ja dit is uh met de superscherpe punt aan de bovenkant
+49050,1.14_ref,1,14,27,ref,2,A,A,en aan de voorkant *breath* ja ook een soort van kubus maar niet een gelijke kubus aan de rechterkant en dan *breath* aan de linkerkant dat ja,00:15:50.948,950948,00:15:58.321,958321,en aan de voorkant ja ook een soort van kubus maar niet een gelijke kubus aan de rechterkant en dan aan de linkerkant dat ja
+49050,1.14_ref,1,14,27,ref,2,A,A,ja puntachtig,00:15:58.321,958321,00:16:02.129,962129,ja puntachtig
+49050,1.14_ref,1,14,27,ref,2,A,A,ja maar dan wel met vlakken aan de buitenkant en dan *breath* linksonder nog een cirkel,00:16:02.940,962940,00:16:06.999,966999,ja maar dan wel met vlakken aan de buitenkant en dan linksonder nog een cirkel
+49050,1.14_ref,1,14,27,ref,2,A,B,dat is #J# bij mij,00:16:07.760,967760,00:16:09.100,969100,dat is bij mij
+49050,1.14_loc,1,14,28,loc,2,A,A,en hij staat um ja als je weer het midden hebt en dan daar de helft van op die lijn,00:16:11.376,971376,00:16:18.083,978083,en hij staat um ja als je weer het midden hebt en dan daar de helft van op die lijn
+49050,1.14_loc,1,14,28,loc,2,A,B,ja bij mij ook,00:16:18.010,978010,00:16:19.334,979334,ja bij mij ook
+49050,1.14_loc,1,14,28,loc,2,A,A,en helemaal onderaan,00:16:18.481,978481,00:16:19.648,979648,en helemaal onderaan
+49050,1.14_loc,1,14,28,loc,2,A,B,bij mij ook,00:16:19.865,979865,00:16:20.525,980525,bij mij ook
+49050,1.14_loc,1,14,28,loc,2,A,B,misschien nog zo'n stukje tot de onderrand?,00:16:21.493,981493,00:16:23.761,983761,misschien nog zon stukje tot de onderrand
+49050,1.14_loc,1,14,28,loc,2,A,A,ja inderdaad,00:16:23.199,983199,00:16:24.450,984450,ja inderdaad
+49050,1.14_loc,1,14,28,loc,2,A,B,rechts ja,00:16:25.594,985594,00:16:26.805,986805,rechts ja
+49050,1.14_loc,1,14,28,loc,2,A,A,ja rechts,00:16:26.691,986691,00:16:27.617,987617,ja rechts
+49050,1.14_loc,1,14,28,loc,2,A,B,dan precies die midden,00:16:27.023,987023,00:16:28.440,988440,dan precies die midden
+49050,1.14_loc,1,14,28,loc,2,A,B,zeg maar,00:16:28.647,988647,00:16:29.298,989298,zeg maar
+49050,1.14_loc,1,14,28,loc,2,A,B,dat is wel hetzelfde denk ik,00:16:30.377,990377,00:16:31.700,991700,dat is wel hetzelfde denk ik
+49050,1.14_loc,1,14,28,loc,2,A,A,yes ik denk het ook,00:16:32.114,992114,00:16:33.241,993241,yes ik denk het ook
+49050,1.15_ref,1,15,29,ref,1,B,B,um *breath* deze heeft soort van paddenstoel aan de bovenkant *laugh*,00:16:34.083,994083,00:16:38.766,998766,um deze heeft soort van paddenstoel aan de bovenkant
+49050,1.15_ref,1,15,29,ref,1,B,B,kleine,00:16:39.605,999605,00:16:40.137,1000137,kleine
+49050,1.15_ref,1,15,29,ref,1,B,B,en dan zo'n vierkant aan de voorkant en dan links heeft die twee van die *breath* uh vierkan] het lijken net ogen of zo,00:16:40.501,1000501,00:16:49.316,1009316,en dan zon vierkant aan de voorkant en dan links heeft die twee van die uh het lijken net ogen of zo
+49050,1.15_ref,1,15,29,ref,1,B,B,zeg maar die gr] kleiner worden zeg maar naar het kopje toe,00:16:49.973,1009973,00:16:54.289,1014289,zeg maar die kleiner worden zeg maar naar het kopje toe
+49050,1.15_ref,1,15,29,ref,1,B,B,dat was het eigenlijk,00:16:55.414,1015414,00:16:56.465,1016465,dat was het eigenlijk
+49050,1.15_loc,1,15,30,loc,1,B,B,bij mij staat die op de onderste rij,00:17:00.899,1020899,00:17:04.066,1024066,bij mij staat die op de onderste rij
+49050,1.15_loc,1,15,30,loc,1,B,B,en dan links linkerhelft en dan als je daar weer het midden van pakt eigenlijk precies die lijn,00:17:04.798,1024798,00:17:12.627,1032627,en dan links linkerhelft en dan als je daar weer het midden van pakt eigenlijk precies die lijn
+49050,1.15_loc,1,15,30,loc,1,B,A,ja bij mij staat die veel meer naar links en ook hoger,00:17:13.500,1033500,00:17:17.380,1037380,ja bij mij staat die veel meer naar links en ook hoger
+49050,1.15_loc,1,15,30,loc,1,B,A,dus dat ja hij staat bij ja half bijna op het midden,00:17:18.130,1038130,00:17:21.673,1041673,dus dat ja hij staat bij ja half bijna op het midden
+49050,1.15_loc,1,15,30,loc,1,B,B,nee dat is niet hetzelfde *laugh*,00:17:21.553,1041553,00:17:23.095,1043095,nee dat is niet hetzelfde
+49050,1.15_loc,1,15,30,loc,1,B,A,dus *laugh*,00:17:22.378,1042378,00:17:23.243,1043243,dus
+49050,1.16_ref,1,16,31,ref,12,A,A,ja dit is uh het kopje en aan de rechterkant heeft die ja een horizontale ronde schijf,00:17:25.011,1045011,00:17:31.534,1051534,ja dit is uh het kopje en aan de rechterkant heeft die ja een horizontale ronde schijf
+49050,1.16_ref,1,16,31,ref,12,A,A,en aan de linkerkant heeft die ja een soort van achtvormige buis staaf,00:17:32.432,1052432,00:17:37.573,1057573,en aan de linkerkant heeft die ja een soort van achtvormige buis staaf
+49050,1.16_ref,1,16,31,ref,12,A,B,staaf ja,00:17:36.464,1056464,00:17:37.595,1057595,staaf ja
+49050,1.16_ref,1,16,31,ref,12,A,A,en daarop zo'n zo'n driehoek met een plat vierkant aan de andere zijde,00:17:37.884,1057884,00:17:42.872,1062872,en daarop zon zon driehoek met een plat vierkant aan de andere zijde
+49050,1.16_ref,1,16,31,ref,12,A,B,ja dat is de enige denk ik met zo'n rond dingetje,00:17:47.793,1067793,00:17:51.312,1071312,ja dat is de enige denk ik met zon rond dingetje
+49050,1.16_ref,1,16,31,ref,12,A,B,rechts,00:17:51.919,1071919,00:17:52.615,1072615,rechts
+49050,1.16_ref,1,16,31,ref,12,A,B,dat is bij mij #L#,00:17:52.946,1072946,00:17:54.067,1074067,dat is bij mij
+49050,1.16_loc,1,16,32,loc,12,A,A,en hij staat bij mij ja als je het midden hebt *breath* en aan de linkerkant *breath* daar weer de helft van daar en dan de onderste rij,00:17:57.045,1077045,00:18:04.056,1084056,en hij staat bij mij ja als je het midden hebt en aan de linkerkant daar weer de helft van daar en dan de onderste rij
+49050,1.16_loc,1,16,32,loc,12,A,B,nee bij mij niet bij mij *breath* wel linkerhelft,00:18:06.122,1086122,00:18:08.937,1088937,nee bij mij niet bij mij wel linkerhelft
+49050,1.16_loc,1,16,32,loc,12,A,B,maar um niet helemaal onderste rij,00:18:10.892,1090892,00:18:14.049,1094049,maar um niet helemaal onderste rij
+49050,1.16_loc,1,16,32,loc,12,A,B,daarboven nog,00:18:14.193,1094193,00:18:15.222,1095222,daarboven nog
+49050,1.16_loc,1,16,32,loc,12,A,A,nee hij staat bij mij wel helemaal onderaan,00:18:16.080,1096080,00:18:17.611,1097611,nee hij staat bij mij wel helemaal onderaan
+49050,1.16_loc,1,16,32,loc,12,A,A,op zo'n stukje,00:18:17.757,1097757,00:18:18.900,1098900,op zon stukje
+49050,1.16_loc,1,16,32,loc,12,A,B,dan is het *breath* niet hetzelfde,00:18:18.192,1098192,00:18:20.271,1100271,dan is het niet hetzelfde
+49050,2.1_ref,2,1,33,ref,14,B,B,um *breath* deze heeft een uh bolletje aan de bovenkant liggen,00:18:22.967,1102967,00:18:28.046,1108046,um deze heeft een uh bolletje aan de bovenkant liggen
+49050,2.1_ref,2,1,33,ref,14,B,B,en dan zo'n vierkante staaf aan de voorkant,00:18:29.265,1109265,00:18:34.635,1114635,en dan zon vierkante staaf aan de voorkant
+49050,2.1_ref,2,1,33,ref,14,B,B,en dan die hebben we al gehad trouwens en aan de linkerkant zo'n um rond buisje aan de rechterkant ook maar dan afgekapt,00:18:35.504,1115504,00:18:43.643,1123643,en dan die hebben we al gehad trouwens en aan de linkerkant zon um rond buisje aan de rechterkant ook maar dan afgekapt
+49050,2.1_ref,2,1,33,ref,14,B,A,ja met die verticale st] buis,00:18:44.762,1124762,00:18:47.737,1127737,ja met die verticale buis
+49050,2.1_ref,2,1,33,ref,14,B,B,buis,00:18:46.509,1126509,00:18:47.181,1127181,buis
+49050,2.1_ref,2,1,33,ref,14,B,B,staaf,00:18:48.346,1128346,00:18:49.129,1129129,staaf
+49050,2.1_ref,2,1,33,ref,14,B,A,dat is uh #vijftien#,00:18:50.620,1130620,00:18:52.186,1132186,dat is uh
+49050,2.1_loc,2,1,34,loc,14,B,B,bij mij staat die helemaal rechtsonder met nog zo'n stukje van beide randen af denk ik,00:18:53.807,1133807,00:18:58.822,1138822,bij mij staat die helemaal rechtsonder met nog zon stukje van beide randen af denk ik
+49050,2.1_loc,2,1,34,loc,14,B,A,ja bij mij staat die *breath* in het midden van de rechterhelft dus veel meer naar links toe,00:19:00.796,1140796,00:19:06.158,1146158,ja bij mij staat die in het midden van de rechterhelft dus veel meer naar links toe
+49050,2.1_loc,2,1,34,loc,14,B,A,dus niet dezelfde plek,00:19:07.291,1147291,00:19:09.202,1149202,dus niet dezelfde plek
+49050,2.1_loc,2,1,34,loc,14,B,B,is niet hetzelfde,00:19:07.894,1147894,00:19:08.918,1148918,is niet hetzelfde
+49050,2.2_ref,2,2,35,ref,9,A,A,ja volgens mij zijn we weer met de herhaling bezig want deze dat is dat kopje met de *breath* ja halve cirkel aan de achterkant,00:19:13.215,1153215,00:19:20.079,1160079,ja volgens mij zijn we weer met de herhaling bezig want deze dat is dat kopje met de ja halve cirkel aan de achterkant
+49050,2.2_ref,2,2,35,ref,9,A,A,en dan links die die zeshoekige buis en dan dat pluimbje boven en dan die *breath* langwerpige ovale ding aan de onderkant,00:19:20.552,1160552,00:19:29.747,1169747,en dan links die die zeshoekige buis en dan dat pluimbje boven en dan die langwerpige ovale ding aan de onderkant
+49050,2.2_ref,2,2,35,ref,9,A,B,dat is #O#,00:19:29.894,1169894,00:19:30.975,1170975,dat is
+49050,2.2_loc,2,2,36,loc,9,A,A,en hij staat bij mij *breath* net iets rechts van het midden,00:19:33.264,1173264,00:19:37.456,1177456,en hij staat bij mij net iets rechts van het midden
+49050,2.2_loc,2,2,36,loc,9,A,A,en net iets boven het midden,00:19:37.875,1177875,00:19:40.508,1180508,en net iets boven het midden
+49050,2.2_loc,2,2,36,loc,9,A,B,bij mij staat die echt inderdaad r] net rechts van het midden,00:19:43.821,1183821,00:19:46.409,1186409,bij mij staat die echt inderdaad net rechts van het midden
+49050,2.2_loc,2,2,36,loc,9,A,B,maar dan zo er net onder,00:19:46.647,1186647,00:19:50.746,1190746,maar dan zo er net onder
+49050,2.2_loc,2,2,36,loc,9,A,A,eronder?,00:19:51.108,1191108,00:19:51.860,1191860,eronder
+49050,2.2_loc,2,2,36,loc,9,A,B,ja als je als je hem zo door de helft tilt,00:19:52.464,1192464,00:19:54.851,1194851,ja als je als je hem zo door de helft tilt
+49050,2.2_loc,2,2,36,loc,9,A,A,nee bij mij staat die er wel echt echt boven,00:19:54.281,1194281,00:19:56.294,1196294,nee bij mij staat die er wel echt echt boven
+49050,2.2_loc,2,2,36,loc,9,A,B,dan is die niet hetzelfde denk ik,00:19:56.905,1196905,00:19:58.802,1198802,dan is die niet hetzelfde denk ik
+49050,2.2_loc,2,2,36,loc,9,A,A,nee ik denk het ook niet,00:19:58.495,1198495,00:19:59.870,1199870,nee ik denk het ook niet
+49050,2.3_ref,2,3,37,ref,16,B,B,um deze *breath* heeft zo'n ronde pluim aan de bovenkant,00:20:02.486,1202486,00:20:11.261,1211261,um deze heeft zon ronde pluim aan de bovenkant
+49050,2.3_ref,2,3,37,ref,16,B,B,en dan dezelfde maar dan links van het kopje,00:20:11.461,1211461,00:20:14.037,1214037,en dan dezelfde maar dan links van het kopje
+49050,2.3_ref,2,3,37,ref,16,B,B,en dan daarachter een soort van staartje en dan aan de rechtervoorkant *breath* die kubus die zo steeds kleiner wordt naar het kopje toe,00:20:14.761,1214761,00:20:23.168,1223168,en dan daarachter een soort van staartje en dan aan de rechtervoorkant die kubus die zo steeds kleiner wordt naar het kopje toe
+49050,2.3_ref,2,3,37,ref,16,B,A,dat is #elf#,00:20:24.492,1224492,00:20:25.575,1225575,dat is
+49050,2.3_loc,2,3,38,loc,16,B,B,bij mij staat die net links van het midden,00:20:27.785,1227785,00:20:30.275,1230275,bij mij staat die net links van het midden
+49050,2.3_loc,2,3,38,loc,16,B,B,ja iets boven *breath* iets boven die horizontale middenlijn,00:20:35.750,1235750,00:20:42.948,1242948,ja iets boven iets boven die horizontale middenlijn
+49050,2.3_loc,2,3,38,loc,16,B,A,ja bij mij ook,00:20:43.897,1243897,00:20:45.058,1245058,ja bij mij ook
+49050,2.3_loc,2,3,38,loc,16,B,A,ja ik denk dat het zelfde is *click of the computer*,00:20:50.130,1250130,00:20:51.928,1251928,ja ik denk dat het zelfde is
+49050,2.4_ref,2,4,39,ref,3,A,A,ja dit is die uh op dat uh driehoekig platformpje met die kringel omhoog,00:20:53.686,1253686,00:20:58.996,1258996,ja dit is die uh op dat uh driehoekig platformpje met die kringel omhoog
+49050,2.4_ref,2,4,39,ref,3,A,A,en dan die twee kubussen bovenop en aan de linkerkant dat driehoekje,00:20:59.709,1259709,00:21:04.378,1264378,en dan die twee kubussen bovenop en aan de linkerkant dat driehoekje
+49050,2.4_ref,2,4,39,ref,3,A,B,dat is bij mij #A#,00:21:05.060,1265060,00:21:06.059,1266059,dat is bij mij
+49050,2.4_loc,2,4,40,loc,3,A,A,en hij staat bij mij als je de linkerhelft weer in twee deelt precies op het midden,00:21:08.472,1268472,00:21:13.846,1273846,en hij staat bij mij als je de linkerhelft weer in twee deelt precies op het midden
+49050,2.4_loc,2,4,40,loc,3,A,B,bij mij niet,00:21:16.203,1276203,00:21:16.941,1276941,bij mij niet
+49050,2.4_loc,2,4,40,loc,3,A,A,ja in het midden dan ja net iets onder het midden,00:21:18.454,1278454,00:21:21.836,1281836,ja in het midden dan ja net iets onder het midden
+49050,2.4_loc,2,4,40,loc,3,A,B,oh nee bij mij is het bij allebei zeg maar tegengesteld,00:21:22.421,1282421,00:21:25.250,1285250,oh nee bij mij is het bij allebei zeg maar tegengesteld
+49050,2.4_loc,2,4,40,loc,3,A,B,bij mij is het um *smack one's lips* *breath* juist meer naar links toe,00:21:25.982,1285982,00:21:29.887,1289887,bij mij is het um juist meer naar links toe
+49050,2.4_loc,2,4,40,loc,3,A,A,ja zei ik niet links?,00:21:31.041,1291041,00:21:32.332,1292332,ja zei ik niet links
+49050,2.4_loc,2,4,40,loc,3,A,B,oh jawel maar je zei het midden van het linkerdeel,00:21:33.550,1293550,00:21:36.117,1296117,oh jawel maar je zei het midden van het linkerdeel
+49050,2.4_loc,2,4,40,loc,3,A,B,bij mij staat die daar nog links van,00:21:36.336,1296336,00:21:38.077,1298077,bij mij staat die daar nog links van
+49050,2.4_loc,2,4,40,loc,3,A,A,oh helemaal links,00:21:39.115,1299115,00:21:40.230,1300230,oh helemaal links
+49050,2.4_loc,2,4,40,loc,3,A,B,en dan boven die horizontale lijn nog,00:21:40.914,1300914,00:21:44.651,1304651,en dan boven die horizontale lijn nog
+49050,2.4_loc,2,4,40,loc,3,A,A,nee bij mij is die wel onder dus dan hebben we niet hetzelfde,00:21:44.889,1304889,00:21:47.849,1307849,nee bij mij is die wel onder dus dan hebben we niet hetzelfde
+49050,2.5_ref,2,5,41,ref,10,B,B,dit is die uh *breath* met soort knuppel door het midden *laugh*,00:21:49.509,1309509,00:21:53.452,1313452,dit is die uh met soort knuppel door het midden
+49050,2.5_ref,2,5,41,ref,10,B,B,met die ronde dingetjes aan de buitenkant,00:21:53.802,1313802,00:21:56.428,1316428,met die ronde dingetjes aan de buitenkant
+49050,2.5_ref,2,5,41,ref,10,B,B,en dan daarachter uh *breath* soort van plaat,00:21:57.667,1317667,00:22:00.501,1320501,en dan daarachter uh soort van plaat
+49050,2.5_ref,2,5,41,ref,10,B,B,met een uh dingetje eraan,00:22:01.077,1321077,00:22:03.958,1323958,met een uh dingetje eraan
+49050,2.5_ref,2,5,41,ref,10,B,A,dat is uh #negen#,00:22:05.511,1325511,00:22:06.754,1326754,dat is uh
+49050,2.5_loc,2,5,42,loc,10,B,B,um bij mij staat die *breath* rechts van het midden,00:22:09.128,1329128,00:22:13.396,1333396,um bij mij staat die rechts van het midden
+49050,2.5_loc,2,5,42,loc,10,B,B,ongeveer daar de helft weer van,00:22:14.952,1334952,00:22:16.624,1336624,ongeveer daar de helft weer van
+49050,2.5_loc,2,5,42,loc,10,B,B,en dan,00:22:17.939,1337939,00:22:18.981,1338981,en dan
+49050,2.5_loc,2,5,42,loc,10,B,A,net iets meer naar rechts of niet?,00:22:18.832,1338832,00:22:20.713,1340713,net iets meer naar rechts of niet
+49050,2.5_loc,2,5,42,loc,10,B,B,en dan boven boven die horizontale middenlijn,00:22:24.077,1344077,00:22:31.674,1351674,en dan boven boven die horizontale middenlijn
+49050,2.5_loc,2,5,42,loc,10,B,B,beetje op het midden daar weer van,00:22:32.655,1352655,00:22:34.892,1354892,beetje op het midden daar weer van
+49050,2.5_loc,2,5,42,loc,10,B,B,denk ik,00:22:35.708,1355708,00:22:36.513,1356513,denk ik
+49050,2.5_loc,2,5,42,loc,10,B,A,dat heb ik uh,00:22:36.871,1356871,00:22:37.866,1357866,dat heb ik uh
+49050,2.5_loc,2,5,42,loc,10,B,B,met zo'n stuk nog rechts over,00:22:36.993,1356993,00:22:39.817,1359817,met zon stuk nog rechts over
+49050,2.5_loc,2,5,42,loc,10,B,A,ja dat heb ik ook,00:22:39.811,1359811,00:22:41.249,1361249,ja dat heb ik ook
+49050,2.6_ref,2,6,43,ref,11,A,A,ja dit is het kopje met het bolletje aan de voorkant,00:22:46.275,1366275,00:22:49.912,1369912,ja dit is het kopje met het bolletje aan de voorkant
+49050,2.6_ref,2,6,43,ref,11,A,A,en bovenin een *breath* vierkant staafje en een *breath* kegelstaafje en links dan nog dat driehoekige staafje,00:22:50.098,1370098,00:22:57.814,1377814,en bovenin een vierkant staafje en een kegelstaafje en links dan nog dat driehoekige staafje
+49050,2.6_ref,2,6,43,ref,11,A,B,dat is #N#,00:22:57.893,1377893,00:22:59.086,1379086,dat is
+49050,2.6_loc,2,6,44,loc,11,A,A,hij staat ja helemaal links,00:23:03.379,1383379,00:23:06.163,1386163,hij staat ja helemaal links
+49050,2.6_loc,2,6,44,loc,11,A,A,en net iets boven het midden,00:23:06.988,1386988,00:23:08.663,1388663,en net iets boven het midden
+49050,2.6_loc,2,6,44,loc,11,A,B,helemaal links?,00:23:09.013,1389013,00:23:10.018,1390018,helemaal links
+49050,2.6_loc,2,6,44,loc,11,A,B,dat is niet hetzelfde als mijne,00:23:13.675,1393675,00:23:15.105,1395105,dat is niet hetzelfde als mijne
+49050,2.6_loc,2,6,44,loc,11,A,B,bij mij staat die echt in het midden van de linkerhelft,00:23:15.638,1395638,00:23:17.975,1397975,bij mij staat die echt in het midden van de linkerhelft
+49050,2.6_loc,2,6,44,loc,11,A,A,nee hij staat wel helemaal links,00:23:18.423,1398423,00:23:19.877,1399877,nee hij staat wel helemaal links
+49050,2.6_loc,2,6,44,loc,11,A,B,niet hetzelfde,00:23:20.803,1400803,00:23:21.821,1401821,niet hetzelfde
+49050,2.7_ref,2,7,45,ref,12,B,B,um dit is die met dat ronde horizontale plateautje aan de rechterkant,00:23:22.918,1402918,00:23:27.868,1407868,um dit is die met dat ronde horizontale plateautje aan de rechterkant
+49050,2.7_ref,2,7,45,ref,12,B,B,en dan links zo'n staaf met zo'n deuk erin en dan *breath*,00:23:28.529,1408529,00:23:35.883,1415883,en dan links zon staaf met zon deuk erin en dan
+49050,2.7_ref,2,7,45,ref,12,B,B,een um uiteenlopend staafje naar een vierkant,00:23:35.883,1415883,00:23:39.857,1419857,een um uiteenlopend staafje naar een vierkant
+49050,2.7_ref,2,7,45,ref,12,B,A,dat is #zeven#,00:23:40.372,1420372,00:23:41.601,1421601,dat is
+49050,2.7_loc,2,7,46,loc,12,B,B,hij staat aan de linkerhelft net net naast het midden,00:23:44.012,1424012,00:23:47.582,1427582,hij staat aan de linkerhelft net net naast het midden
+49050,2.7_loc,2,7,46,loc,12,B,B,en dan uh meer richting de bovenkant,00:23:48.935,1428935,00:23:53.285,1433285,en dan uh meer richting de bovenkant
+49050,2.7_loc,2,7,46,loc,12,B,B,alleen zit er nog wel zo'n stuk uh boo] erboven tot de rand,00:23:53.510,1433510,00:23:57.253,1437253,alleen zit er nog wel zon stuk uh erboven tot de rand
+49050,2.7_loc,2,7,46,loc,12,B,A,maar net naast het midden zei je,00:23:57.282,1437282,00:23:59.234,1439234,maar net naast het midden zei je
+49050,2.7_loc,2,7,46,loc,12,B,B,net links naast het midden,00:23:59.726,1439726,00:24:01.038,1441038,net links naast het midden
+49050,2.7_loc,2,7,46,loc,12,B,A,bij mij staat die ja wel ongeveer op de helft van de linkerkant,00:24:01.372,1441372,00:24:04.313,1444313,bij mij staat die ja wel ongeveer op de helft van de linkerkant
+49050,2.7_loc,2,7,46,loc,12,B,A,en nog wel zo'n stuk boven,00:24:05.223,1445223,00:24:07.125,1447125,en nog wel zon stuk boven
+49050,2.7_loc,2,7,46,loc,12,B,A,dus dat is dan *click of the computer* niet hetzelfde,00:24:08.356,1448356,00:24:10.736,1450736,dus dat is dan niet hetzelfde
+49050,2.7_loc,2,7,46,loc,12,B,B,nee niet hetzelfd],00:24:08.923,1448923,00:24:09.977,1449977,nee niet
+49050,2.8_ref,2,8,47,ref,7,A,A,ja dit is dat kopje met dat ja tafeltje met die twee pootjes,00:24:11.980,1451980,00:24:16.398,1456398,ja dit is dat kopje met dat ja tafeltje met die twee pootjes
+49050,2.8_ref,2,8,47,ref,7,A,A,en die omgekeerde piramide erop,00:24:16.991,1456991,00:24:19.064,1459064,en die omgekeerde piramide erop
+49050,2.8_ref,2,8,47,ref,7,A,A,en achterin nog dat *breath* haakje,00:24:19.518,1459518,00:24:21.984,1461984,en achterin nog dat haakje
+49050,2.8_ref,2,8,47,ref,7,A,B,dat is #P#,00:24:22.010,1462010,00:24:23.004,1463004,dat is
+49050,2.8_loc,2,8,48,loc,7,A,A,hij staat ja *breath* best wel in het midden van de rechterhelft,00:24:27.036,1467036,00:24:32.101,1472101,hij staat ja best wel in het midden van de rechterhelft
+49050,2.8_loc,2,8,48,loc,7,A,A,en best wel in het midden,00:24:32.479,1472479,00:24:34.595,1474595,en best wel in het midden
+49050,2.8_loc,2,8,48,loc,7,A,A,op de middellijn denk ik van boven en onder,00:24:34.792,1474792,00:24:36.978,1476978,op de middellijn denk ik van boven en onder
+49050,2.8_loc,2,8,48,loc,7,A,B,bij mij ook,00:24:36.904,1476904,00:24:37.654,1477654,bij mij ook
+49050,2.8_loc,2,8,48,loc,7,A,B,bij mij zit er nog zo'n stuk rechts naast,00:24:39.551,1479551,00:24:42.817,1482817,bij mij zit er nog zon stuk rechts naast
+49050,2.8_loc,2,8,48,loc,7,A,A,bij mij ook,00:24:43.667,1483667,00:24:44.516,1484516,bij mij ook
+49050,2.8_loc,2,8,48,loc,7,A,B,ik denk dat het wel dezelfde plek is,00:24:45.019,1485019,00:24:46.605,1486605,ik denk dat het wel dezelfde plek is
+49050,2.9_ref,2,9,49,ref,6,B,B,um *breath* deze heeft een bolletje aan de voorkant met nog een vierkante staaf doorheen,00:24:49.305,1489305,00:24:54.336,1494336,um deze heeft een bolletje aan de voorkant met nog een vierkante staaf doorheen
+49050,2.9_ref,2,9,49,ref,6,B,B,met daar weer een platte ronde ding eraan,00:24:54.485,1494485,00:24:57.213,1497213,met daar weer een platte ronde ding eraan
+49050,2.9_ref,2,9,49,ref,6,B,B,en dan een pluimpje bovenop,00:24:57.672,1497672,00:24:58.866,1498866,en dan een pluimpje bovenop
+49050,2.9_loc,2,9,50,loc,6,B,B,um hij staat op de linkerhelft,00:25:02.783,1502783,00:25:05.831,1505831,um hij staat op de linkerhelft
+49050,2.9_loc,2,9,50,loc,6,B,B,um en daar weer de helft van maar daar weer net rechts van *laugh*,00:25:06.912,1506912,00:25:12.264,1512264,um en daar weer de helft van maar daar weer net rechts van
+49050,2.9_loc,2,9,50,loc,6,B,B,en dan *breath* uh iets boven de horizontale middenlijn,00:25:13.751,1513751,00:25:19.439,1519439,en dan uh iets boven de horizontale middenlijn
+49050,2.9_loc,2,9,50,loc,6,B,A,ja bij mij staat die veel dichter naar het midden,00:25:24.151,1524151,00:25:27.119,1527119,ja bij mij staat die veel dichter naar het midden
+49050,2.9_loc,2,9,50,loc,6,B,A,en meer naar boven,00:25:27.440,1527440,00:25:29.915,1529915,en meer naar boven
+49050,2.9_loc,2,9,50,loc,6,B,A,hij zit wel *breath* op het uh ja als je de boven- en onderkant verdeelt het midden van de bovenkant,00:25:30.079,1530079,00:25:37.718,1537718,hij zit wel op het uh ja als je de boven en onderkant verdeelt het midden van de bovenkant
+49050,2.9_loc,2,9,50,loc,6,B,A,en net iets links van het midden niet op de helft,00:25:41.959,1541959,00:25:45.371,1545371,en net iets links van het midden niet op de helft
+49050,2.9_loc,2,9,50,loc,6,B,B,van uh h] het hele midden of het midden van het linkerdeel?,00:25:48.115,1548115,00:25:51.024,1551024,van uh het hele midden of het midden van het linkerdeel
+49050,2.9_loc,2,9,50,loc,6,B,A,uh van het hele midden zit die net iets naar links,00:25:53.029,1553029,00:25:55.622,1555622,uh van het hele midden zit die net iets naar links
+49050,2.9_loc,2,9,50,loc,6,B,A,en van boven en beneden zit die op het midden van boven,00:25:58.294,1558294,00:26:01.404,1561404,en van boven en beneden zit die op het midden van boven
+49050,2.9_loc,2,9,50,loc,6,B,A,boven is nog *breath* zo'n stukje,00:26:01.787,1561787,00:26:04.073,1564073,boven is nog zon stukje
+49050,2.9_loc,2,9,50,loc,6,B,B,oh bij mij zo tot de rand,00:26:04.710,1564710,00:26:07.077,1567077,oh bij mij zo tot de rand
+49050,2.9_loc,2,9,50,loc,6,B,A,dat is wel iets meer,00:26:08.886,1568886,00:26:10.223,1570223,dat is wel iets meer
+49050,2.9_loc,2,9,50,loc,6,B,B,bij mij past er nog zo'n plaatje boven,00:26:13.026,1573026,00:26:14.989,1574989,bij mij past er nog zon plaatje boven
+49050,2.9_loc,2,9,50,loc,6,B,A,nou bij mij niet echt,00:26:15.517,1575517,00:26:16.731,1576731,nou bij mij niet echt
+49050,2.9_loc,2,9,50,loc,6,B,B,dan is die niet hetzelfde denk ik,00:26:17.410,1577410,00:26:18.733,1578733,dan is die niet hetzelfde denk ik
+49050,2.10_ref,2,10,51,ref,13,A,A,ja dit is dat kopje wat *breath* volledig op het plaatje staat vierkant plaatje,00:26:21.231,1581231,00:26:25.738,1585738,ja dit is dat kopje wat volledig op het plaatje staat vierkant plaatje
+49050,2.10_ref,2,10,51,ref,13,A,A,met uh ja de ruitsprietjes aan de zijkant en het rondje aan de voorkant en de boogjes *laugh*,00:26:25.858,1585858,00:26:33.080,1593080,met uh ja de ruitsprietjes aan de zijkant en het rondje aan de voorkant en de boogjes
+49050,2.10_ref,2,10,51,ref,13,A,B,dat is de #J#,00:26:32.899,1592899,00:26:33.977,1593977,dat is de
+49050,2.10_loc,2,10,52,loc,13,A,A,en hij staat helemaal rechts onderin,00:26:36.355,1596355,00:26:38.073,1598073,en hij staat helemaal rechts onderin
+49050,2.10_loc,2,10,52,loc,13,A,A,ja aan beide kanten kan je er nog net een vinger tussen doen,00:26:39.676,1599676,00:26:42.196,1602196,ja aan beide kanten kan je er nog net een vinger tussen doen
+49050,2.10_loc,2,10,52,loc,13,A,B,oh dat is niet hetzelfde,00:26:42.287,1602287,00:26:43.526,1603526,oh dat is niet hetzelfde
+49050,2.10_loc,2,10,52,loc,13,A,B,bij mij *breath* staat die onderin maar is ernaast (o]) echt zo'n stuk ruimte,00:26:43.581,1603581,00:26:47.316,1607316,bij mij staat die onderin maar is ernaast echt zon stuk ruimte
+49050,2.10_loc,2,10,52,loc,13,A,A,bij mij is wel bij de rand,00:26:48.229,1608229,00:26:49.538,1609538,bij mij is wel bij de rand
+49050,2.11_ref,2,11,53,ref,2,B,B,um *breath* deze heeft zo'n um driehoek aan de bovenkant,00:26:50.084,1610084,00:26:54.802,1614802,um deze heeft zon um driehoek aan de bovenkant
+49050,2.11_ref,2,11,53,ref,2,B,B,um en aan de voorkant soort van *breath* kubus maar dan breder aan de onderkant,00:26:55.949,1615949,00:27:01.416,1621416,um en aan de voorkant soort van kubus maar dan breder aan de onderkant
+49050,2.11_ref,2,11,53,ref,2,B,B,en dan links nog soort van *breath* klein puntje,00:27:02.087,1622087,00:27:05.909,1625909,en dan links nog soort van klein puntje
+49050,2.11_ref,2,11,53,ref,2,B,B,pluimpje en dan linksonder nog een cirkel,00:27:06.701,1626701,00:27:09.093,1629093,pluimpje en dan linksonder nog een cirkel
+49050,2.11_loc,2,11,54,loc,2,B,B,uh hij staat op de *breath* rechterhelft,00:27:14.005,1634005,00:27:19.568,1639568,uh hij staat op de rechterhelft
+49050,2.11_loc,2,11,54,loc,2,B,B,uh en daar weer de helft van die lijn,00:27:21.112,1641112,00:27:25.437,1645437,uh en daar weer de helft van die lijn
+49050,2.11_loc,2,11,54,loc,2,B,B,en dan um als je hem horizontaal verdeelt dan daar weer de helft van *breath/laugh*,00:27:27.309,1647309,00:27:36.780,1656780,en dan um als je hem horizontaal verdeelt dan daar weer de helft van
+49050,2.11_loc,2,11,54,loc,2,B,A,ja aan de *breath* onderkant nog ongeveer zoiets,00:27:38.754,1658754,00:27:42.137,1662137,ja aan de onderkant nog ongeveer zoiets
+49050,2.11_loc,2,11,54,loc,2,B,B,ja en rechts ook zoiets,00:27:42.088,1662088,00:27:43.734,1663734,ja en rechts ook zoiets
+49050,2.11_loc,2,11,54,loc,2,B,A,ja dan is het wel dezelfde,00:27:43.804,1663804,00:27:45.151,1665151,ja dan is het wel dezelfde
+49050,2.12_ref,2,12,55,ref,15,A,A,dit is het uh *breath* ja het kopje met op één derde van de onderkant zo'n vierkant plateau,00:27:48.337,1668337,00:27:54.573,1674573,dit is het uh ja het kopje met op één derde van de onderkant zon vierkant plateau
+49050,2.12_ref,2,12,55,ref,15,A,A,en aan de voorkant zo'n ronde *breath* staaf,00:27:55.029,1675029,00:27:58.281,1678281,en aan de voorkant zon ronde staaf
+49050,2.12_ref,2,12,55,ref,15,A,A,aan de bovenkant twee van die puntjes en dan dat haakje aan de rechterkant,00:27:58.493,1678493,00:28:02.495,1682495,aan de bovenkant twee van die puntjes en dan dat haakje aan de rechterkant
+49050,2.12_ref,2,12,55,ref,15,A,B,oh ja aan de bovenkant twee,00:27:58.566,1678566,00:28:00.106,1680106,oh ja aan de bovenkant twee
+49050,2.12_ref,2,12,55,ref,15,A,B,dat is #C#,00:28:02.489,1682489,00:28:03.385,1683385,dat is
+49050,2.12_ref,2,12,55,ref,15,A,A,linkerkant trouwens,00:28:02.801,1682801,00:28:04.195,1684195,linkerkant trouwens
+49050,2.12_ref,2,12,55,ref,15,A,B,#C#,00:28:04.626,1684626,00:28:05.402,1685402,
+49050,2.12_loc,2,12,56,loc,15,A,A,en hij staat *breath* als je de rechterkant hebt op het midden van de rechterkant en *breath* helemaal bovenaan,00:28:07.325,1687325,00:28:14.691,1694691,en hij staat als je de rechterkant hebt op het midden van de rechterkant en helemaal bovenaan
+49050,2.12_loc,2,12,56,loc,15,A,B,ja bij mij ook,00:28:18.177,1698177,00:28:19.294,1699294,ja bij mij ook
+49050,2.12_loc,2,12,56,loc,15,A,B,met nog zo'n stukje erboven,00:28:19.451,1699451,00:28:22.067,1702067,met nog zon stukje erboven
+49050,2.12_loc,2,12,56,loc,15,A,B,rechts,00:28:23.585,1703585,00:28:24.350,1704350,rechts
+49050,2.12_loc,2,12,56,loc,15,A,B,midden van rechterdeel,00:28:24.565,1704565,00:28:26.168,1706168,midden van rechterdeel
+49050,2.12_loc,2,12,56,loc,15,A,B,dat is hetzelfde denk ik *click of the computer*,00:28:27.089,1707089,00:28:28.472,1708472,dat is hetzelfde denk ik
+49050,2.13_ref,2,13,57,ref,8,B,B,um *smack one's lips* *breath* dit is die aan de rechtervoorkant heeft die zo'n ronde staaf,00:28:29.797,1709797,00:28:38.042,1718042,um dit is die aan de rechtervoorkant heeft die zon ronde staaf
+49050,2.13_ref,2,13,57,ref,8,B,B,um als soort van neus *laugh* en aan de onderkant *breath* heeft die zo'n vierkante haakje,00:28:38.967,1718967,00:28:45.332,1725332,um als soort van neus en aan de onderkant heeft die zon vierkante haakje
+49050,2.13_ref,2,13,57,ref,8,B,B,en rechts ook,00:28:46.483,1726483,00:28:47.590,1727590,en rechts ook
+49050,2.13_ref,2,13,57,ref,8,B,B,en dan bovenop heeft die een diamantvorm met die kubusdingen erdoorheen,00:28:49.150,1729150,00:28:53.597,1733597,en dan bovenop heeft die een diamantvorm met die kubusdingen erdoorheen
+49050,2.13_loc,2,13,58,loc,8,B,B,en hij staat bij mij op de onderste rij,00:28:59.614,1739614,00:29:01.652,1741652,en hij staat bij mij op de onderste rij
+49050,2.13_loc,2,13,58,loc,8,B,B,en dan iets links van het midden,00:29:02.554,1742554,00:29:06.225,1746225,en dan iets links van het midden
+49050,2.13_loc,2,13,58,loc,8,B,A,ja een beetje ja ja in het midden tussen het midden van links en het midden,00:29:08.088,1748088,00:29:16.607,1756607,ja een beetje ja ja in het midden tussen het midden van links en het midden
+49050,2.13_loc,2,13,58,loc,8,B,A,ja ik denk wel dat die op dezelfde plek staat,00:29:25.169,1765169,00:29:26.819,1766819,ja ik denk wel dat die op dezelfde plek staat
+49050,2.14_ref,2,14,59,ref,1,A,A,dit is uh *breath* ja het kopje met bovenop de de paddenstoel *laugh*,00:29:29.499,1769499,00:29:33.755,1773755,dit is uh ja het kopje met bovenop de de paddenstoel
+49050,2.14_ref,2,14,59,ref,1,A,A,en het vierkantje aan de rechtervoorkant en die twee *breath* kubussen die kleiner worden,00:29:33.988,1773988,00:29:39.415,1779415,en het vierkantje aan de rechtervoorkant en die twee kubussen die kleiner worden
+49050,2.14_ref,2,14,59,ref,1,A,B,dat is #G#,00:29:39.363,1779363,00:29:40.571,1780571,dat is
+49050,2.14_loc,2,14,60,loc,1,A,A,en hij staat ja net iets links van het midden,00:29:44.915,1784915,00:29:48.163,1788163,en hij staat ja net iets links van het midden
+49050,2.14_loc,2,14,60,loc,1,A,A,en net iets *breath* onder het midden,00:29:48.462,1788462,00:29:50.965,1790965,en net iets onder het midden
+49050,2.14_loc,2,14,60,loc,1,A,B,ja bij mij ook *laugh*,00:29:52.145,1792145,00:29:53.373,1793373,ja bij mij ook
+49050,2.14_loc,2,14,60,loc,1,A,B,denk dat het wel hetzelfde is,00:29:55.108,1795108,00:29:56.435,1796435,denk dat het wel hetzelfde is
+49050,2.15_ref,2,15,61,ref,4,B,B,dit is die op een vogel lijkt *laugh*,00:29:58.299,1798299,00:30:00.115,1800115,dit is die op een vogel lijkt
+49050,2.15_ref,2,15,61,ref,4,B,A,ja die twee staafjes en dat puntje,00:30:03.188,1803188,00:30:05.244,1805244,ja die twee staafjes en dat puntje
+49050,2.15_ref,2,15,61,ref,4,B,A,het staartje en de vleugel,00:30:06.015,1806015,00:30:07.899,1807899,het staartje en de vleugel
+49050,2.15_ref,2,15,61,ref,4,B,A,dat is #twee#,00:30:08.801,1808801,00:30:09.868,1809868,dat is
+49050,2.15_loc,2,15,62,loc,4,B,B,bij mij staat die um in de linkeronderste hoek,00:30:11.595,1811595,00:30:16.570,1816570,bij mij staat die um in de linkeronderste hoek
+49050,2.15_loc,2,15,62,loc,4,B,B,maar wel nog met best wel veel ruimte links en onder,00:30:16.946,1816946,00:30:20.281,1820281,maar wel nog met best wel veel ruimte links en onder
+49050,2.15_loc,2,15,62,loc,4,B,B,zo'n stuk links,00:30:21.962,1821962,00:30:24.257,1824257,zon stuk links
+49050,2.15_loc,2,15,62,loc,4,B,B,zo'n stuk nog eronder,00:30:24.671,1824671,00:30:26.111,1826111,zon stuk nog eronder
+49050,2.15_loc,2,15,62,loc,4,B,A,ja dat heb ik ook,00:30:25.892,1825892,00:30:26.743,1826743,ja dat heb ik ook
+49050,2.15_loc,2,15,62,loc,4,B,A,dus dat is hetzelfde,00:30:26.805,1826805,00:30:28.073,1828073,dus dat is hetzelfde
+49050,2.16_ref,2,16,63,ref,5,A,A,ja dit is *breath/laugh* ja ik noem het altijd de andere vogel met die horizontale balk boven en dan *breath* dat gekke driehoekje met dat,00:30:31.271,1831271,00:30:39.177,1839177,ja dit is ja ik noem het altijd de andere vogel met die horizontale balk boven en dan dat gekke driehoekje met dat
+49050,2.16_ref,2,16,63,ref,5,A,A,ja dunne staafje erop en dan *breath* aan de zijkanten nog die ja oh die uitlopende driehoeken,00:30:39.177,1839177,00:30:48.460,1848460,ja dunne staafje erop en dan aan de zijkanten nog die ja oh die uitlopende driehoeken
+49050,2.16_ref,2,16,63,ref,5,A,A,die met die die horizontale staaf boven,00:30:50.225,1850225,00:30:52.609,1852609,die met die die horizontale staaf boven
+49050,2.16_ref,2,16,63,ref,5,A,B,even kijken hoor waar is die?,00:30:54.415,1854415,00:30:56.168,1856168,even kijken hoor waar is die
+49050,2.16_ref,2,16,63,ref,5,A,B,oh die balk bovenop?,00:30:57.100,1857100,00:30:58.651,1858651,oh die balk bovenop
+49050,2.16_ref,2,16,63,ref,5,A,B,oh en dan het zijn net twee van die vleugeltjes aan de zijkanten,00:31:00.307,1860307,00:31:03.224,1863224,oh en dan het zijn net twee van die vleugeltjes aan de zijkanten
+49050,2.16_ref,2,16,63,ref,5,A,A,ja en dan ja een neus met nog zo'n staafje erbovenop,00:31:02.870,1862870,00:31:06.442,1866442,ja en dan ja een neus met nog zon staafje erbovenop
+49050,2.16_loc,2,16,64,loc,5,A,A,ja hij staat net iets rechts van het midden,00:31:09.575,1869575,00:31:12.639,1872639,ja hij staat net iets rechts van het midden
+49050,2.16_loc,2,16,64,loc,5,A,B,bij mij ook,00:31:12.545,1872545,00:31:13.601,1873601,bij mij ook
+49050,2.16_loc,2,16,64,loc,5,A,A,en net iets onder het midden,00:31:12.918,1872918,00:31:14.372,1874372,en net iets onder het midden
+49050,2.16_loc,2,16,64,loc,5,A,B,bij mij staat die boven,00:31:14.702,1874702,00:31:16.088,1876088,bij mij staat die boven
+49050,2.16_loc,2,16,64,loc,5,A,B,erboven,00:31:17.983,1877983,00:31:18.738,1878738,erboven
+49050,2.16_loc,2,16,64,loc,5,A,A,nee hij staat bij mij wel echt onder,00:31:18.935,1878935,00:31:20.459,1880459,nee hij staat bij mij wel echt onder
+49050,2.16_loc,2,16,64,loc,5,A,B,nee dan is het niet hetzelfde,00:31:20.641,1880641,00:31:21.991,1881991,nee dan is het niet hetzelfde
+49050,3.1_ref,3,1,65,ref,9,B,B,um *breath* dit is die met die verborgen cirkel erachter,00:31:23.904,1883904,00:31:30.703,1890703,um dit is die met die verborgen cirkel erachter
+49050,3.1_ref,3,1,65,ref,9,B,B,en dan links heeft die um soort van staaf als neus *laugh*,00:31:31.034,1891034,00:31:34.513,1894513,en dan links heeft die um soort van staaf als neus
+49050,3.1_ref,3,1,65,ref,9,B,B,en dan nog een pluimpje bovenop,00:31:35.607,1895607,00:31:37.344,1897344,en dan nog een pluimpje bovenop
+49050,3.1_ref,3,1,65,ref,9,B,B,en daaronder nog een soort van uh standaard,00:31:37.543,1897543,00:31:40.256,1900256,en daaronder nog een soort van uh standaard
+49050,3.1_loc,3,1,66,loc,9,B,B,staat bij mij in uh rechterbovenste hoek,00:31:44.899,1904899,00:31:47.502,1907502,staat bij mij in uh rechterbovenste hoek
+49050,3.1_loc,3,1,66,loc,9,B,B,met zo'n stukje aan de bovenkant nog,00:31:47.641,1907641,00:31:50.029,1910029,met zon stukje aan de bovenkant nog
+49050,3.1_loc,3,1,66,loc,9,B,B,en zo'n stuk rechts ervan,00:31:50.820,1910820,00:31:52.590,1912590,en zon stuk rechts ervan
+49050,3.1_loc,3,1,66,loc,9,B,A,(ja) hij staat ook best wel alleen of niet?,00:31:52.437,1912437,00:31:54.363,1914363,hij staat ook best wel alleen of niet
+49050,3.1_loc,3,1,66,loc,9,B,B,ja bij mij ook,00:31:54.125,1914125,00:31:55.084,1915084,ja bij mij ook
+49050,3.1_loc,3,1,66,loc,9,B,A,ja dan is het dezelfde,00:31:55.049,1915049,00:31:57.491,1917491,ja dan is het dezelfde
+49050,3.2_ref,3,2,67,ref,10,A,A,ja dit is uh *breath* ja die gekke gieter weer met die staaf erdoorheen aan de achterkant met aan de beide kanten die balletjes,00:31:58.465,1918465,00:32:05.082,1925082,ja dit is uh ja die gekke gieter weer met die staaf erdoorheen aan de achterkant met aan de beide kanten die balletjes
+49050,3.2_ref,3,2,67,ref,10,A,A,en dan daarachter weer dat schuine plateau met dat haakje er balkje eronder,00:32:05.892,1925892,00:32:11.029,1931029,en dan daarachter weer dat schuine plateau met dat haakje er balkje eronder
+49050,3.2_ref,3,2,67,ref,10,A,B,dat is #F#,00:32:10.841,1930841,00:32:11.796,1931796,dat is
+49050,3.2_loc,3,2,68,loc,10,A,A,en hij staat *breath* ja *breath* links,00:32:14.278,1934278,00:32:18.781,1938781,en hij staat ja links
+49050,3.2_loc,3,2,68,loc,10,A,A,best wel in het midden van de linkerhelft net iets daar rechts van,00:32:20.215,1940215,00:32:23.514,1943514,best wel in het midden van de linkerhelft net iets daar rechts van
+49050,3.2_loc,3,2,68,loc,10,A,A,en ja ook wel ongeveer op de middellijn net iets daaronder,00:32:24.790,1944790,00:32:28.547,1948547,en ja ook wel ongeveer op de middellijn net iets daaronder
+49050,3.2_loc,3,2,68,loc,10,A,B,bij mij staat die echt net links van de m] van de middellijn,00:32:29.414,1949414,00:32:33.367,1953367,bij mij staat die echt net links van de van de middellijn
+49050,3.2_loc,3,2,68,loc,10,A,A,nee bij mij staat die wel meer naar links dit,00:32:34.170,1954170,00:32:36.383,1956383,nee bij mij staat die wel meer naar links dit
+49050,3.2_loc,3,2,68,loc,10,A,A,nou *breath* tot de middellijn wel zo'n stuk laat maar zeggen,00:32:38.515,1958515,00:32:43.220,1963220,nou tot de middellijn wel zon stuk laat maar zeggen
+49050,3.2_loc,3,2,68,loc,10,A,B,oh nee dan is het niet hetzelfde,00:32:43.668,1963668,00:32:45.135,1965135,oh nee dan is het niet hetzelfde
+49050,3.3_ref,3,3,69,ref,15,B,B,uh dit is die met de vierkante plaat er dwars doorheen,00:32:47.128,1967128,00:32:52.509,1972509,uh dit is die met de vierkante plaat er dwars doorheen
+49050,3.3_ref,3,3,69,ref,15,B,B,en dan twee van die puntjes bovenop,00:32:53.491,1973491,00:32:55.452,1975452,en dan twee van die puntjes bovenop
+49050,3.3_ref,3,3,69,ref,15,B,B,en aan de voorkant nog een uh ronde staaf en links nog een hoekige ding,00:32:55.518,1975518,00:33:00.548,1980548,en aan de voorkant nog een uh ronde staaf en links nog een hoekige ding
+49050,3.3_ref,3,3,69,ref,15,B,A,dat is uh #dertien#,00:33:00.991,1980991,00:33:02.236,1982236,dat is uh
+49050,3.3_loc,3,3,70,loc,15,B,B,bij mij staat die helemaal links bovenin,00:33:04.548,1984548,00:33:06.179,1986179,bij mij staat die helemaal links bovenin
+49050,3.3_loc,3,3,70,loc,15,B,B,en zo'n stuk aan de bovenkant nog en zo'n stuk links ervan,00:33:06.910,1986910,00:33:10.640,1990640,en zon stuk aan de bovenkant nog en zon stuk links ervan
+49050,3.3_loc,3,3,70,loc,15,B,A,nee bij mij staat die veel lager,00:33:11.037,1991037,00:33:12.640,1992640,nee bij mij staat die veel lager
+49050,3.3_loc,3,3,70,loc,15,B,A,wel op dezelfde hoogte aan de linkerkant maar meer op het midden,00:33:12.703,1992703,00:33:16.751,1996751,wel op dezelfde hoogte aan de linkerkant maar meer op het midden
+49050,3.4_ref,3,4,71,ref,12,A,A,dit is die uh ja met die ronde schijf aan de rechterkant die platte ronde schijf en dan *breath* die staaf met die inham en dan dat,00:33:19.616,1999616,00:33:28.206,2008206,dit is die uh ja met die ronde schijf aan de rechterkant die platte ronde schijf en dan die staaf met die inham en dan dat
+49050,3.4_ref,3,4,71,ref,12,A,A,uitlopende driehoekje met het plaatje,00:33:28.206,2008206,00:33:30.516,2010516,uitlopende driehoekje met het plaatje
+49050,3.4_ref,3,4,71,ref,12,A,B,dat is #C#,00:33:30.431,2010431,00:33:31.341,2011341,dat is
+49050,3.4_loc,3,4,72,loc,12,A,A,en hij staat net iets rechts van het midden,00:33:33.199,2013199,00:33:35.394,2015394,en hij staat net iets rechts van het midden
+49050,3.4_loc,3,4,72,loc,12,A,A,en ja boven het midden,00:33:35.757,2015757,00:33:38.326,2018326,en ja boven het midden
+49050,3.4_loc,3,4,72,loc,12,A,B,oh bij mij staat die onder,00:33:39.557,2019557,00:33:40.764,2020764,oh bij mij staat die onder
+49050,3.4_loc,3,4,72,loc,12,A,A,nee hij staat wel echt boven *laugh*,00:33:42.329,2022329,00:33:44.035,2024035,nee hij staat wel echt boven
+49050,3.4_loc,3,4,72,loc,12,A,B,oké is niet hetzelfde *laugh*,00:33:43.632,2023632,00:33:45.040,2025040,oké is niet hetzelfde
+49050,3.5_ref,3,5,73,ref,1,B,B,dit is die met die paddenstoel,00:33:46.505,2026505,00:33:47.845,2027845,dit is die met die paddenstoel
+49050,3.5_ref,3,5,73,ref,1,B,A,en dat plaatje en die,00:33:49.656,2029656,00:33:51.116,2031116,en dat plaatje en die
+49050,3.5_ref,3,5,73,ref,1,B,B,die ogen *laugh*,00:33:51.780,2031780,00:33:52.962,2032962,die ogen
+49050,3.5_ref,3,5,73,ref,1,B,A,dat is #negen#,00:33:53.252,2033252,00:33:54.236,2034236,dat is
+49050,3.5_loc,3,5,74,loc,1,B,B,hij staat net links van het midden,00:33:55.792,2035792,00:33:58.754,2038754,hij staat net links van het midden
+49050,3.5_loc,3,5,74,loc,1,B,B,en dan um midden van de onderste helft zeg maar,00:34:00.016,2040016,00:34:09.118,2049118,en dan um midden van de onderste helft zeg maar
+49050,3.5_loc,3,5,74,loc,1,B,A,onder,00:34:07.591,2047591,00:34:08.333,2048333,onder
+49050,3.5_loc,3,5,74,loc,1,B,A,ja dat heb ik ook,00:34:10.605,2050605,00:34:11.453,2051453,ja dat heb ik ook
+49050,3.6_ref,3,6,75,ref,4,A,A,ja dit is de de vogel met de snavel en de driehoek en het uh *breath* ja krulstaartje aan de linkeronderkant en,00:34:14.636,2054636,00:34:23.388,2063388,ja dit is de de vogel met de snavel en de driehoek en het uh ja krulstaartje aan de linkeronderkant en
+49050,3.6_ref,3,6,75,ref,4,A,B,dat is #M#,00:34:23.499,2063499,00:34:24.214,2064214,dat is
+49050,3.6_loc,3,6,76,loc,4,A,A,en hij staat um ja op de onderste rij bij mij,00:34:25.806,2065806,00:34:28.780,2068780,en hij staat um ja op de onderste rij bij mij
+49050,3.6_loc,3,6,76,loc,4,A,A,net iets ja de middellijn en dan de linkerhelft en dan links van het midden van de linkerhelft,00:34:30.111,2070111,00:34:37.152,2077152,net iets ja de middellijn en dan de linkerhelft en dan links van het midden van de linkerhelft
+49050,3.6_loc,3,6,76,loc,4,A,B,ja bij mij ook bij mij zit nog zo'n stuk links,00:34:39.311,2079311,00:34:41.591,2081591,ja bij mij ook bij mij zit nog zon stuk links
+49050,3.6_loc,3,6,76,loc,4,A,A,ja mij ook,00:34:42.306,2082306,00:34:43.294,2083294,ja mij ook
+49050,3.6_loc,3,6,76,loc,4,A,B,en zo'n stuk eronder,00:34:42.851,2082851,00:34:44.220,2084220,en zon stuk eronder
+49050,3.7_ref,3,7,77,ref,7,B,B,dit is die met die uh soort tafel met twee pootjes en omgekeerde piramide *laugh*,00:34:47.780,2087780,00:34:52.595,2092595,dit is die met die uh soort tafel met twee pootjes en omgekeerde piramide
+49050,3.7_ref,3,7,77,ref,7,B,A,even zoeken,00:34:54.586,2094586,00:34:55.154,2095154,even zoeken
+49050,3.7_ref,3,7,77,ref,7,B,A,ik kan hem niet vinden,00:34:55.367,2095367,00:34:56.312,2096312,ik kan hem niet vinden
+49050,3.7_loc,3,7,78,loc,7,B,B,bij mij staat die op de onderste rij,00:35:00.872,2100872,00:35:02.431,2102431,bij mij staat die op de onderste rij
+49050,3.7_loc,3,7,78,loc,7,B,B,bijna precies in het midden,00:35:03.737,2103737,00:35:05.278,2105278,bijna precies in het midden
+49050,3.7_loc,3,7,78,loc,7,B,A,net iets links of niet?,00:35:05.769,2105769,00:35:07.499,2107499,net iets links of niet
+49050,3.7_loc,3,7,78,loc,7,B,B,ja net iets links,00:35:06.945,2106945,00:35:08.317,2108317,ja net iets links
+49050,3.7_loc,3,7,78,loc,7,B,A,ja daar staat de mijne ook,00:35:08.405,2108405,00:35:10.169,2110169,ja daar staat de mijne ook
+49050,3.8_ref,3,8,79,ref,16,A,A,ja dit is die met het uh *breath* het krimpende vierkant aan de rechterkant,00:35:12.442,2112442,00:35:17.099,2117099,ja dit is die met het uh het krimpende vierkant aan de rechterkant
+49050,3.8_ref,3,8,79,ref,16,A,A,de pluim aan de bovenkant en aan de linkerkant en achter dat ronde staartje,00:35:17.730,2117730,00:35:21.478,2121478,de pluim aan de bovenkant en aan de linkerkant en achter dat ronde staartje
+49050,3.8_ref,3,8,79,ref,16,A,B,dat is #J#,00:35:21.421,2121421,00:35:22.399,2122399,dat is
+49050,3.8_loc,3,8,80,loc,16,A,A,hij staat het midden van de rechterhelft,00:35:24.617,2124617,00:35:27.638,2127638,hij staat het midden van de rechterhelft
+49050,3.8_loc,3,8,80,loc,16,A,A,en dan *breath* ja best wel ongeveer op de middellijn,00:35:28.409,2128409,00:35:30.862,2130862,en dan ja best wel ongeveer op de middellijn
+49050,3.8_loc,3,8,80,loc,16,A,B,bij mij staat die bijna in het midden,00:35:31.345,2131345,00:35:33.586,2133586,bij mij staat die bijna in het midden
+49050,3.8_loc,3,8,80,loc,16,A,A,dit het midden midden,00:35:35.236,2135236,00:35:36.542,2136542,dit het midden midden
+49050,3.8_loc,3,8,80,loc,16,A,B,net,00:35:35.481,2135481,00:35:36.124,2136124,net
+49050,3.8_loc,3,8,80,loc,16,A,B,ja net rechts van het midden,00:35:36.201,2136201,00:35:37.699,2137699,ja net rechts van het midden
+49050,3.8_loc,3,8,80,loc,16,A,A,nee bij mij staat die wel een stukje verder naar rechts denk ik,00:35:38.311,2138311,00:35:42.943,2142943,nee bij mij staat die wel een stukje verder naar rechts denk ik
+49050,3.8_loc,3,8,80,loc,16,A,B,dan is het niet hetzelfde,00:35:42.578,2142578,00:35:43.567,2143567,dan is het niet hetzelfde
+49050,3.9_ref,3,9,81,ref,13,B,B,dit is die uh staat op zo'n uh vierkante plateau met *breath* ruitjes aan de achterkant en zo'n cirkel aan de voorkant,00:35:45.336,2145336,00:35:52.489,2152489,dit is die uh staat op zon uh vierkante plateau met ruitjes aan de achterkant en zon cirkel aan de voorkant
+49050,3.9_ref,3,9,81,ref,13,B,A,dat is #elf#,00:35:54.000,2154000,00:35:55.213,2155213,dat is
+49050,3.9_loc,3,9,82,loc,13,B,B,hij staat um *breath* zeg maar links,00:35:57.389,2157389,00:36:03.639,2163639,hij staat um zeg maar links
+49050,3.9_loc,3,9,82,loc,13,B,B,als je daar weer de helft van pakt daar net rechts van *laugh*,00:36:04.062,2164062,00:36:08.067,2168067,als je daar weer de helft van pakt daar net rechts van
+49050,3.9_loc,3,9,82,loc,13,B,B,dus eigenlijk meer de helft zeg maar ja,00:36:09.487,2169487,00:36:17.131,2177131,dus eigenlijk meer de helft zeg maar ja
+49050,3.9_loc,3,9,82,loc,13,B,B,hoe leg je dat uit?,00:36:17.246,2177246,00:36:18.192,2178192,hoe leg je dat uit
+49050,3.9_loc,3,9,82,loc,13,B,B,dus linkerkant *breath* als je die weer door de helft deelt daar net rechts van,00:36:22.553,2182553,00:36:26.993,2186993,dus linkerkant als je die weer door de helft deelt daar net rechts van
+49050,3.9_loc,3,9,82,loc,13,B,B,en dan zo bijna precies midden,00:36:27.676,2187676,00:36:31.357,2191357,en dan zo bijna precies midden
+49050,3.9_loc,3,9,82,loc,13,B,A,ja bij mij staat die meer naar het midden,00:36:32.035,2192035,00:36:34.425,2194425,ja bij mij staat die meer naar het midden
+49050,3.9_loc,3,9,82,loc,13,B,A,hij staat echt bijna op de middellijn van het midden midden,00:36:34.493,2194493,00:36:37.492,2197492,hij staat echt bijna op de middellijn van het midden midden
+49050,3.9_loc,3,9,82,loc,13,B,B,nee dan is het niet hetzelfde,00:36:37.793,2197793,00:36:38.806,2198806,nee dan is het niet hetzelfde
+49050,3.10_ref,3,10,83,ref,2,A,A,ja dit is die met die hele scherpe driehoekpunt boven,00:36:41.005,2201005,00:36:44.654,2204654,ja dit is die met die hele scherpe driehoekpunt boven
+49050,3.10_ref,3,10,83,ref,2,A,A,en die kubus,00:36:45.137,2205137,00:36:46.268,2206268,en die kubus
+49050,3.10_ref,3,10,83,ref,2,A,A,ja niet die niet rechte kubus en dat rondje linksonder en dat *breath* puntje links,00:36:46.459,2206459,00:36:51.705,2211705,ja niet die niet rechte kubus en dat rondje linksonder en dat puntje links
+49050,3.10_ref,3,10,83,ref,2,A,B,dat is #E#,00:36:51.296,2211296,00:36:52.149,2212149,dat is
+49050,3.10_loc,3,10,84,loc,2,A,A,en hij staat *breath* ja net iets rechts van het midden,00:36:54.713,2214713,00:36:58.312,2218312,en hij staat ja net iets rechts van het midden
+49050,3.10_loc,3,10,84,loc,2,A,B,net of? want bij mij staat die echt in het midden van het rechterdeel,00:36:58.685,2218685,00:37:03.121,2223121,net of want bij mij staat die echt in het midden van het rechterdeel
+49050,3.10_loc,3,10,84,loc,2,A,A,nee dat sowieso niet net,00:37:03.500,2223500,00:37:05.399,2225399,nee dat sowieso niet net
+49050,3.10_loc,3,10,84,loc,2,A,B,oh nee dan is het niet hetzelfde *breath/laugh*,00:37:05.219,2225219,00:37:06.797,2226797,oh nee dan is het niet hetzelfde
+49050,3.11_ref,3,11,85,ref,11,B,B,dit is die met het bolletje aan de rechtervoorkant en twee dingen aan de bovenkant eentje is *breath*,00:37:08.337,2228337,00:37:14.805,2234805,dit is die met het bolletje aan de rechtervoorkant en twee dingen aan de bovenkant eentje is
+49050,3.11_ref,3,11,85,ref,11,B,B,rechthoekig en de ander is uh kegelvorm en links nog een driehoekig staafje,00:37:14.805,2234805,00:37:19.208,2239208,rechthoekig en de ander is uh kegelvorm en links nog een driehoekig staafje
+49050,3.11_loc,3,11,86,loc,11,B,B,uh hij staat bijna op de helemaal linkerste ling] linkse rij,00:37:22.247,2242247,00:37:27.981,2247981,uh hij staat bijna op de helemaal linkerste linkse rij
+49050,3.11_loc,3,11,86,loc,11,B,B,en dan zo bijna het midden,00:37:30.186,2250186,00:37:34.714,2254714,en dan zo bijna het midden
+49050,3.11_loc,3,11,86,loc,11,B,A,het midden ja?,00:37:35.545,2255545,00:37:36.589,2256589,het midden ja
+49050,3.11_loc,3,11,86,loc,11,B,B,misschien net erboven,00:37:37.405,2257405,00:37:38.790,2258790,misschien net erboven
+49050,3.11_loc,3,11,86,loc,11,B,A,ja bij mij staat die helemaal boven met *breath* zo st] zo'n stukje boven *laugh*,00:37:39.492,2259492,00:37:44.078,2264078,ja bij mij staat die helemaal boven met zo zon stukje boven
+49050,3.11_loc,3,11,86,loc,11,B,B,nee dan uh is dat niet hetzelfde,00:37:42.507,2262507,00:37:44.321,2264321,nee dan uh is dat niet hetzelfde
+49050,3.12_ref,3,12,87,ref,6,A,A,ja dit is die met het bolletje aan de voorkant met die staaf erdoorheen en dan dat andere cirkeltje nog rechts,00:37:46.704,2266704,00:37:51.975,2271975,ja dit is die met het bolletje aan de voorkant met die staaf erdoorheen en dan dat andere cirkeltje nog rechts
+49050,3.12_ref,3,12,87,ref,6,A,A,en de pluim,00:37:52.263,2272263,00:37:52.992,2272992,en de pluim
+49050,3.12_ref,3,12,87,ref,6,A,B,dat is #A#,00:37:52.861,2272861,00:37:53.678,2273678,dat is
+49050,3.12_loc,3,12,88,loc,6,A,A,en hij staat ja in de rechterzijde en en in het midden,00:37:55.323,2275323,00:38:00.521,2280521,en hij staat ja in de rechterzijde en en in het midden
+49050,3.12_loc,3,12,88,loc,6,A,A,en aan de als je van boven beneden ook het midden van de onderkant,00:38:02.701,2282701,00:38:08.661,2288661,en aan de als je van boven beneden ook het midden van de onderkant
+49050,3.12_loc,3,12,88,loc,6,A,B,midden van de onderkant?,00:38:09.038,2289038,00:38:10.181,2290181,midden van de onderkant
+49050,3.12_loc,3,12,88,loc,6,A,B,bij mij juist precies het midden,00:38:10.631,2290631,00:38:12.471,2292471,bij mij juist precies het midden
+49050,3.12_loc,3,12,88,loc,6,A,A,nee nee wel echt aan de onderkant,00:38:15.270,2295270,00:38:17.708,2297708,nee nee wel echt aan de onderkant
+49050,3.12_loc,3,12,88,loc,6,A,B,nee dat is niet hetzelfde *click of the computer*,00:38:18.069,2298069,00:38:19.283,2299283,nee dat is niet hetzelfde
+49050,3.13_ref,3,13,89,ref,5,B,B,dit is die andere vogel *laugh* met die balk aan de bovenkant,00:38:20.792,2300792,00:38:23.907,2303907,dit is die andere vogel met die balk aan de bovenkant
+49050,3.13_ref,3,13,89,ref,5,B,A,dat is uh #één#,00:38:25.476,2305476,00:38:26.808,2306808,dat is uh
+49050,3.13_loc,3,13,90,loc,5,B,B,um hij staat bijna precies op deze middellijn,00:38:28.702,2308702,00:38:33.134,2313134,um hij staat bijna precies op deze middellijn
+49050,3.13_loc,3,13,90,loc,5,B,B,en dan bovenste rij met nog zo'n stukje aan de bovenkant over,00:38:33.806,2313806,00:38:37.249,2317249,en dan bovenste rij met nog zon stukje aan de bovenkant over
+49050,3.13_loc,3,13,90,loc,5,B,A,bij mij ook,00:38:38.982,2318982,00:38:39.622,2319622,bij mij ook
+49050,3.14_ref,3,14,91,ref,8,A,A,dit is de *breath* ja die met die die die ruit bovenop en dan die vierkant erdoorheen,00:38:42.431,2322431,00:38:48.782,2328782,dit is de ja die met die die die ruit bovenop en dan die vierkant erdoorheen
+49050,3.14_ref,3,14,91,ref,8,A,A,die die kleiner wordende groter wordende vierkanten en dan *breath* links ik bedoel rechts en aan de onderkant nog een haakje en aan de voorkant nog die neus,00:38:49.174,2329174,00:38:56.691,2336691,die die kleiner wordende groter wordende vierkanten en dan links ik bedoel rechts en aan de onderkant nog een haakje en aan de voorkant nog die neus
+49050,3.14_ref,3,14,91,ref,8,A,B,dat is #H#,00:38:56.195,2336195,00:38:57.124,2337124,dat is
+49050,3.14_loc,3,14,92,loc,8,A,A,en hij staat *breath* ja aan de linkerkant,00:38:58.933,2338933,00:39:03.049,2343049,en hij staat ja aan de linkerkant
+49050,3.14_loc,3,14,92,loc,8,A,A,net iets rechts van het m] midden van de linkerkant,00:39:04.689,2344689,00:39:07.529,2347529,net iets rechts van het midden van de linkerkant
+49050,3.14_loc,3,14,92,loc,8,A,A,en dan net ja aan de bovenkant ongeveer op de helft van de bovenkant net iets eronder denk ik,00:39:08.322,2348322,00:39:15.469,2355469,en dan net ja aan de bovenkant ongeveer op de helft van de bovenkant net iets eronder denk ik
+49050,3.14_loc,3,14,92,loc,8,A,B,ja bij mij ook,00:39:15.591,2355591,00:39:16.712,2356712,ja bij mij ook
+49050,3.14_loc,3,14,92,loc,8,A,B,ik denk dat het wel hetzelfde is,00:39:18.683,2358683,00:39:19.928,2359928,ik denk dat het wel hetzelfde is
+49050,3.14_loc,3,14,92,loc,8,A,A,ja denk het ook,00:39:19.512,2359512,00:39:20.934,2360934,ja denk het ook
+49050,3.15_ref,3,15,93,ref,3,B,B,dit is die op een mannetje lijkt met die uh kronkelbuis naar een driehoek,00:39:21.629,2361629,00:39:28.103,2368103,dit is die op een mannetje lijkt met die uh kronkelbuis naar een driehoek
+49050,3.15_ref,3,15,93,ref,3,B,B,en twee kubussen bovenop en een ander dingetje,00:39:28.376,2368376,00:39:30.730,2370730,en twee kubussen bovenop en een ander dingetje
+49050,3.15_loc,3,15,94,loc,3,B,B,uh hij staat op de onderste rij,00:39:34.317,2374317,00:39:35.998,2375998,uh hij staat op de onderste rij
+49050,3.15_loc,3,15,94,loc,3,B,B,en dan *breath* iets rechts van het midden weer daarvan,00:39:36.963,2376963,00:39:42.134,2382134,en dan iets rechts van het midden weer daarvan
+49050,3.15_loc,3,15,94,loc,3,B,B,dus ja als je die weer door de helft deelt daar iets rechts van,00:39:43.592,2383592,00:39:49.356,2389356,dus ja als je die weer door de helft deelt daar iets rechts van
+49050,3.15_loc,3,15,94,loc,3,B,A,ja ja bij mij ook,00:39:49.927,2389927,00:39:51.401,2391401,ja ja bij mij ook
+49050,3.15_loc,3,15,94,loc,3,B,A,denk dat dat wel hetzelfde is,00:39:51.547,2391547,00:39:53.123,2393123,denk dat dat wel hetzelfde is
+49050,3.16_ref,3,16,95,ref,14,A,A,dit is die uh *breath* met die verticale balk voorop,00:39:55.912,2395912,00:39:59.519,2399519,dit is die uh met die verticale balk voorop
+49050,3.16_ref,3,16,95,ref,14,A,A,bovenin dat balletje,00:39:59.739,2399739,00:40:01.112,2401112,bovenin dat balletje
+49050,3.16_ref,3,16,95,ref,14,A,A,en aan beide zijkanten zo'n gebogen ronde staafje,00:40:01.867,2401867,00:40:05.427,2405427,en aan beide zijkanten zon gebogen ronde staafje
+49050,3.16_ref,3,16,95,ref,14,A,B,dat is #L#,00:40:05.379,2405379,00:40:06.141,2406141,dat is
+49050,3.16_loc,3,16,96,loc,14,A,A,hij staat um *breath* *smack one's lips* als je het midden hebt links van het midden,00:40:08.728,2408728,00:40:14.021,2414021,hij staat um als je het midden hebt links van het midden
+49050,3.16_loc,3,16,96,loc,14,A,A,maar nog niet op de helft maar wel gewoon links,00:40:15.115,2415115,00:40:17.361,2417361,maar nog niet op de helft maar wel gewoon links
+49050,3.16_loc,3,16,96,loc,14,A,A,en als je van boven naar beneden kijkt het midden van de bovenste helft,00:40:18.102,2418102,00:40:22.234,2422234,en als je van boven naar beneden kijkt het midden van de bovenste helft
+49050,3.16_loc,3,16,96,loc,14,A,B,ja bij mij ook even kijken hoor,00:40:24.425,2424425,00:40:26.294,2426294,ja bij mij ook even kijken hoor
+49050,3.16_loc,3,16,96,loc,14,A,B,bij mij staat die wel op de helft van uh zo'n kwart zeg maar,00:40:28.998,2428998,00:40:34.199,2434199,bij mij staat die wel op de helft van uh zon kwart zeg maar
+49050,3.16_loc,3,16,96,loc,14,A,B,denk ik,00:40:35.754,2435754,00:40:36.376,2436376,denk ik
+49050,3.16_loc,3,16,96,loc,14,A,A,op de helft van de linkerhelft bedoel je?,00:40:39.935,2439935,00:40:42.247,2442247,op de helft van de linkerhelft bedoel je
+49050,3.16_loc,3,16,96,loc,14,A,A,in het midden van de linkerhelft of niet?,00:40:43.005,2443005,00:40:44.901,2444901,in het midden van de linkerhelft of niet
+49050,3.16_loc,3,16,96,loc,14,A,B,uh nee als je zeg maar weer die helft door de helft deelt,00:40:45.178,2445178,00:40:48.219,2448219,uh nee als je zeg maar weer die helft door de helft deelt
+49050,3.16_loc,3,16,96,loc,14,A,A,ja in het midden van zo'n zo'n zo'n kwart dan bedoel je,00:40:50.539,2450539,00:40:54.617,2454617,ja in het midden van zon zon zon kwart dan bedoel je
+49050,3.16_loc,3,16,96,loc,14,A,A,dat wel,00:40:56.344,2456344,00:40:57.099,2457099,dat wel
+49050,3.16_loc,3,16,96,loc,14,A,B,dan is het wel hetzelfde denk ik,00:40:57.165,2457165,00:40:58.719,2458719,dan is het wel hetzelfde denk ik
+49050,4.1_ref,4,1,97,ref,10,B,B,dit is die uh die jij op een gieter vindt lijken volgens mij,00:41:01.276,2461276,00:41:04.979,2464979,dit is die uh die jij op een gieter vindt lijken volgens mij
+49050,4.1_ref,4,1,97,ref,10,B,B,of met dat ding erdoorheen,00:41:05.265,2465265,00:41:06.458,2466458,of met dat ding erdoorheen
+49050,4.1_ref,4,1,97,ref,10,B,B,en die bolletjes aan de zijkant,00:41:06.824,2466824,00:41:08.766,2468766,en die bolletjes aan de zijkant
+49050,4.1_loc,4,1,98,loc,10,B,B,hij staat bij mij op de onderste rij,00:41:12.448,2472448,00:41:14.083,2474083,hij staat bij mij op de onderste rij
+49050,4.1_loc,4,1,98,loc,10,B,B,en dan linkerhelft,00:41:15.488,2475488,00:41:19.493,2479493,en dan linkerhelft
+49050,4.1_loc,4,1,98,loc,10,B,B,niet precies de helft maar daar net rechts van,00:41:20.207,2480207,00:41:22.611,2482611,niet precies de helft maar daar net rechts van
+49050,4.1_loc,4,1,98,loc,10,B,A,rechts van de he]?,00:41:23.244,2483244,00:41:24.826,2484826,rechts van de
+49050,4.1_loc,4,1,98,loc,10,B,A,van het van het midden?,00:41:26.495,2486495,00:41:27.589,2487589,van het van het midden
+49050,4.1_loc,4,1,98,loc,10,B,A,of de linkerhelft?,00:41:29.023,2489023,00:41:30.158,2490158,of de linkerhelft
+49050,4.1_loc,4,1,98,loc,10,B,B,nee van de van het linkerhelft,00:41:29.086,2489086,00:41:31.203,2491203,nee van de van het linkerhelft
+49050,4.1_loc,4,1,98,loc,10,B,A,en dan ja bij mij staat die links van de die helft,00:41:32.226,2492226,00:41:35.209,2495209,en dan ja bij mij staat die links van de die helft
+49050,4.1_loc,4,1,98,loc,10,B,B,bij mij zit er een best wel groot stuk links nog,00:41:39.657,2499657,00:41:41.683,2501683,bij mij zit er een best wel groot stuk links nog
+49050,4.1_loc,4,1,98,loc,10,B,A,bij mij dit,00:41:42.301,2502301,00:41:43.266,2503266,bij mij dit
+49050,4.1_loc,4,1,98,loc,10,B,B,dan is het niet hetzelfde *laugh*,00:41:43.382,2503382,00:41:44.801,2504801,dan is het niet hetzelfde
+49050,4.2_ref,4,2,99,ref,15,A,A,dit is die met dat *breath* horizontale vierkantje *breath* ja door de helft net,00:41:47.639,2507639,00:41:54.020,2514020,dit is die met dat horizontale vierkantje ja door de helft net
+49050,4.2_ref,4,2,99,ref,15,A,A,en dan die twee puntjes bovenop dat gehaakte dingetje aan de *breath* en die ronde staaf voorkant,00:41:54.214,2514214,00:42:00.326,2520326,en dan die twee puntjes bovenop dat gehaakte dingetje aan de en die ronde staaf voorkant
+49050,4.2_ref,4,2,99,ref,15,A,B,dat is #J#,00:42:00.579,2520579,00:42:01.490,2521490,dat is
+49050,4.2_loc,4,2,100,loc,15,A,A,en hij staat *breath* ja bijna op het midden net iets rechts ervan,00:42:04.268,2524268,00:42:08.024,2528024,en hij staat ja bijna op het midden net iets rechts ervan
+49050,4.2_loc,4,2,100,loc,15,A,A,en best wel aan de ja op de onderste rij,00:42:09.886,2529886,00:42:12.811,2532811,en best wel aan de ja op de onderste rij
+49050,4.2_loc,4,2,100,loc,15,A,B,bij mij ook,00:42:13.354,2533354,00:42:14.144,2534144,bij mij ook
+49050,4.2_loc,4,2,100,loc,15,A,B,nog zo'n stukje eronder?,00:42:14.416,2534416,00:42:15.619,2535619,nog zon stukje eronder
+49050,4.2_loc,4,2,100,loc,15,A,B,hetzelfde denk ik,00:42:18.186,2538186,00:42:19.363,2539363,hetzelfde denk ik
+49050,4.3_ref,4,3,101,ref,6,B,B,dit is die met het bolletje aan de voorkant met die staaf erdoorheen,00:42:21.356,2541356,00:42:24.553,2544553,dit is die met het bolletje aan de voorkant met die staaf erdoorheen
+49050,4.3_ref,4,3,101,ref,6,B,B,en het pluimpje,00:42:26.086,2546086,00:42:26.865,2546865,en het pluimpje
+49050,4.3_ref,4,3,101,ref,6,B,A,en die pluim,00:42:26.328,2546328,00:42:27.183,2547183,en die pluim
+49050,4.3_ref,4,3,101,ref,6,B,A,dat is #vijf#,00:42:27.722,2547722,00:42:29.060,2549060,dat is
+49050,4.3_loc,4,3,102,loc,6,B,B,um hij staat *breath* het rechterdeel,00:42:30.422,2550422,00:42:35.076,2555076,um hij staat het rechterdeel
+49050,4.3_loc,4,3,102,loc,6,B,B,en dan ja net naast er net naast en niet net maar ook weer niet het midden van (die) die helft,00:42:35.998,2555998,00:42:44.628,2564628,en dan ja net naast er net naast en niet net maar ook weer niet het midden van die helft
+49050,4.3_loc,4,3,102,loc,6,B,B,beetje tussenin,00:42:45.315,2565315,00:42:46.277,2566277,beetje tussenin
+49050,4.3_loc,4,3,102,loc,6,B,A,oké ja bij mij staat die wel aan de rechterkant van de helft van de rechterhelft *laugh*,00:42:48.810,2568810,00:42:54.133,2574133,oké ja bij mij staat die wel aan de rechterkant van de helft van de rechterhelft
+49050,4.3_loc,4,3,102,loc,6,B,B,dus meer naar de rand toe?,00:42:55.996,2575996,00:42:57.578,2577578,dus meer naar de rand toe
+49050,4.3_loc,4,3,102,loc,6,B,A,ja ja de rand is nog zoiets,00:42:57.725,2577725,00:43:00.170,2580170,ja ja de rand is nog zoiets
+49050,4.3_loc,4,3,102,loc,6,B,B,oh bij mij echt zo,00:42:59.844,2579844,00:43:01.723,2581723,oh bij mij echt zo
+49050,4.3_loc,4,3,102,loc,6,B,B,is niet hetzelf] *breath/laugh*,00:43:01.848,2581848,00:43:03.222,2583222,is niet
+49050,4.4_ref,4,4,103,ref,1,A,A,ja dit is die uh met de paddenstoel,00:43:06.221,2586221,00:43:08.431,2588431,ja dit is die uh met de paddenstoel
+49050,4.4_ref,4,4,103,ref,1,A,A,en de ogen en het vierkante,00:43:08.649,2588649,00:43:10.762,2590762,en de ogen en het vierkante
+49050,4.4_ref,4,4,103,ref,1,A,B,dat is *laugh* #D#,00:43:09.881,2589881,00:43:11.049,2591049,dat is
+49050,4.4_loc,4,4,104,loc,1,A,A,en hij staat mmm best wel in het midden,00:43:12.980,2592980,00:43:15.564,2595564,en hij staat mmm best wel in het midden
+49050,4.4_loc,4,4,104,loc,1,A,A,en ook zo best wel in het midden net iets erboven,00:43:16.409,2596409,00:43:19.953,2599953,en ook zo best wel in het midden net iets erboven
+49050,4.4_loc,4,4,104,loc,1,A,B,bij mij ook,00:43:18.703,2598703,00:43:19.483,2599483,bij mij ook
+49050,4.4_loc,4,4,104,loc,1,A,B,bij mij ook,00:43:20.265,2600265,00:43:20.887,2600887,bij mij ook
+49050,4.4_loc,4,4,104,loc,1,A,A,wel meer richting boven laat ik maar zeggen,00:43:20.391,2600391,00:43:21.955,2601955,wel meer richting boven laat ik maar zeggen
+49050,4.4_loc,4,4,104,loc,1,A,A,best wel in het midden,00:43:22.022,2602022,00:43:22.770,2602770,best wel in het midden
+49050,4.4_loc,4,4,104,loc,1,A,B,en ietsjes links van dees] dit midden,00:43:23.747,2603747,00:43:26.538,2606538,en ietsjes links van dit midden
+49050,4.4_loc,4,4,104,loc,1,A,A,ja ja net iets links,00:43:25.668,2605668,00:43:27.289,2607289,ja ja net iets links
+49050,4.4_loc,4,4,104,loc,1,A,B,zelfde,00:43:27.220,2607220,00:43:27.878,2607878,zelfde
+49050,4.5_ref,4,5,105,ref,16,B,B,dit is die um met dat kubusje die kleiner wordt aan de rechterkant,00:43:29.619,2609619,00:43:35.183,2615183,dit is die um met dat kubusje die kleiner wordt aan de rechterkant
+49050,4.5_ref,4,5,105,ref,16,B,B,en dan bovenop uh d] ja pluim kegelding en links ook en daarachter nog een staartje,00:43:35.835,2615835,00:43:41.776,2621776,en dan bovenop uh ja pluim kegelding en links ook en daarachter nog een staartje
+49050,4.5_loc,4,5,106,loc,16,B,B,hij staat ja soort van rechter uh onderste hoek maar dan wel met best wel grote stukken eronder en rechts ervan,00:43:46.508,2626508,00:43:55.437,2635437,hij staat ja soort van rechter uh onderste hoek maar dan wel met best wel grote stukken eronder en rechts ervan
+49050,4.5_loc,4,5,106,loc,16,B,A,nja bij mij staat die wel laat maar zeggen zo'n stuk *laugh*,00:43:57.997,2637997,00:44:01.833,2641833,nja bij mij staat die wel laat maar zeggen zon stuk
+49050,4.5_loc,4,5,106,loc,16,B,A,best wel in het midden,00:44:02.095,2642095,00:44:02.823,2642823,best wel in het midden
+49050,4.5_loc,4,5,106,loc,16,B,A,dus ik denk niet dat het zelfde is,00:44:03.063,2643063,00:44:04.384,2644384,dus ik denk niet dat het zelfde is
+49050,4.5_loc,4,5,106,loc,16,B,B,ja bij mij staat die wel bijna in het midden,00:44:05.586,2645586,00:44:07.277,2647277,ja bij mij staat die wel bijna in het midden
+49050,4.5_loc,4,5,106,loc,16,B,B,van,00:44:07.448,2647448,00:44:08.409,2648409,van
+49050,4.5_loc,4,5,106,loc,16,B,A,nee maar bij mij staat die ook op de middellijn van boven naar beneden,00:44:07.863,2647863,00:44:10.493,2650493,nee maar bij mij staat die ook op de middellijn van boven naar beneden
+49050,4.5_loc,4,5,106,loc,16,B,B,oh bij mij eronder,00:44:10.894,2650894,00:44:12.152,2652152,oh bij mij eronder
+49050,4.5_loc,4,5,106,loc,16,B,A,nee bij mij in het midden en,00:44:12.387,2652387,00:44:13.901,2653901,nee bij mij in het midden en
+49050,4.6_ref,4,6,107,ref,13,A,A,ja dit is diegene die op het uh plaatje staat met de driehoekjes diamantjes,00:44:18.489,2658489,00:44:23.887,2663887,ja dit is diegene die op het uh plaatje staat met de driehoekjes diamantjes
+49050,4.6_ref,4,6,107,ref,13,A,A,en de rondje aan de voorkant,00:44:24.171,2664171,00:44:26.128,2666128,en de rondje aan de voorkant
+49050,4.6_ref,4,6,107,ref,13,A,B,dat is #P# ja,00:44:24.413,2664413,00:44:25.323,2665323,dat is ja
+49050,4.6_loc,4,6,108,loc,13,A,A,en hij staat als je het midden hebt net iets rechts van het midden,00:44:28.818,2668818,00:44:32.067,2672067,en hij staat als je het midden hebt net iets rechts van het midden
+49050,4.6_loc,4,6,108,loc,13,A,B,net iets of?,00:44:32.438,2672438,00:44:33.563,2673563,net iets of
+49050,4.6_loc,4,6,108,loc,13,A,B,bij mij staat die *breath* weer in het midden van het rechterdeel,00:44:34.727,2674727,00:44:38.017,2678017,bij mij staat die weer in het midden van het rechterdeel
+49050,4.6_loc,4,6,108,loc,13,A,A,nee nee nee zo ver staat die niet,00:44:38.364,2678364,00:44:39.921,2679921,nee nee nee zo ver staat die niet
+49050,4.6_loc,4,6,108,loc,13,A,A,net iets,00:44:39.967,2679967,00:44:40.595,2680595,net iets
+49050,4.6_loc,4,6,108,loc,13,A,B,dan is het niet hetzel] *breath/laugh* *click of the computer*,00:44:40.867,2680867,00:44:42.467,2682467,dan is het niet
+49050,4.7_ref,4,7,109,ref,12,B,B,dit is die met het ronde horizontale plateautje aan de rechterkant van het kopje,00:44:43.959,2683959,00:44:48.654,2688654,dit is die met het ronde horizontale plateautje aan de rechterkant van het kopje
+49050,4.7_ref,4,7,109,ref,12,B,B,en dan dat staafding links,00:44:48.850,2688850,00:44:51.166,2691166,en dan dat staafding links
+49050,4.7_ref,4,7,109,ref,12,B,B,met uh dingetje ervan af,00:44:51.415,2691415,00:44:53.436,2693436,met uh dingetje ervan af
+49050,4.7_ref,4,7,109,ref,12,B,A,oh ja die staaf met die inkeping,00:44:55.337,2695337,00:44:57.196,2697196,oh ja die staaf met die inkeping
+49050,4.7_loc,4,7,110,loc,12,B,B,hij staat ja linkerdeel en dan zo'n stuk van de computerrand af,00:45:00.633,2700633,00:45:08.171,2708171,hij staat ja linkerdeel en dan zon stuk van de computerrand af
+49050,4.7_loc,4,7,110,loc,12,B,B,en dan iets nou misschien ietsjes onder dit midden,00:45:09.157,2709157,00:45:13.991,2713991,en dan iets nou misschien ietsjes onder dit midden
+49050,4.7_loc,4,7,110,loc,12,B,B,of juist precies dat midden,00:45:14.176,2714176,00:45:16.031,2716031,of juist precies dat midden
+49050,4.7_loc,4,7,110,loc,12,B,A,ja dat is die van mij ook,00:45:17.248,2717248,00:45:18.647,2718647,ja dat is die van mij ook
+49050,4.8_ref,4,8,111,ref,7,A,A,ja dit is die met die met dat tafeltje,00:45:21.888,2721888,00:45:24.068,2724068,ja dit is die met die met dat tafeltje
+49050,4.8_ref,4,8,111,ref,7,A,A,die twee pootjes en de omgekeerde piramide erop,00:45:24.231,2724231,00:45:26.922,2726922,die twee pootjes en de omgekeerde piramide erop
+49050,4.8_ref,4,8,111,ref,7,A,B,dat is #N#,00:45:27.419,2727419,00:45:28.479,2728479,dat is
+49050,4.8_loc,4,8,112,loc,7,A,A,en hij staat *breath* als je de linkerhelft hebt op het midden van de linkerhelft en *breath* ja middellijn net iets boven de middellijn,00:45:30.367,2730367,00:45:39.888,2739888,en hij staat als je de linkerhelft hebt op het midden van de linkerhelft en ja middellijn net iets boven de middellijn
+49050,4.8_loc,4,8,112,loc,7,A,B,bij mij ook,00:45:39.656,2739656,00:45:40.365,2740365,bij mij ook
+49050,4.9_ref,4,9,113,ref,2,B,B,dit is die met die scherpe driehoek aan de bovenkant,00:45:43.081,2743081,00:45:46.103,2746103,dit is die met die scherpe driehoek aan de bovenkant
+49050,4.9_ref,4,9,113,ref,2,B,B,kubusje kubusachtige aan de voorkant,00:45:46.195,2746195,00:45:49.316,2749316,kubusje kubusachtige aan de voorkant
+49050,4.9_ref,4,9,113,ref,2,B,B,cirkeltje en een pluimpje,00:45:49.579,2749579,00:45:51.934,2751934,cirkeltje en een pluimpje
+49050,4.9_ref,4,9,113,ref,2,B,A,dat is uh #tien#,00:45:52.007,2752007,00:45:53.105,2753105,dat is uh
+49050,4.9_loc,4,9,114,loc,2,B,B,hij staat bij mij *breath* links onderin,00:45:54.767,2754767,00:45:58.289,2758289,hij staat bij mij links onderin
+49050,4.9_loc,4,9,114,loc,2,B,B,met links wel wat meer ruimte,00:45:58.433,2758433,00:46:00.790,2760790,met links wel wat meer ruimte
+49050,4.9_loc,4,9,114,loc,2,B,B,voor nog een plaatje maar aan de onderkant nog zo'n stuk ruimte,00:46:01.516,2761516,00:46:05.110,2765110,voor nog een plaatje maar aan de onderkant nog zon stuk ruimte
+49050,4.9_loc,4,9,114,loc,2,B,A,je hebt er niet links van nog een plaatje,00:46:06.268,2766268,00:46:08.091,2768091,je hebt er niet links van nog een plaatje
+49050,4.9_loc,4,9,114,loc,2,B,B,maar daar zou wel een plaatje kunnen staan,00:46:08.700,2768700,00:46:10.326,2770326,maar daar zou wel een plaatje kunnen staan
+49050,4.9_loc,4,9,114,loc,2,B,A,ja die van mij zit nog wel zo'n soort zo'n stuk,00:46:10.584,2770584,00:46:13.348,2773348,ja die van mij zit nog wel zon soort zon stuk
+49050,4.9_loc,4,9,114,loc,2,B,A,dus die van mij staat meer naar naar het midden,00:46:14.376,2774376,00:46:17.920,2777920,dus die van mij staat meer naar naar het midden
+49050,4.9_loc,4,9,114,loc,2,B,B,midden,00:46:16.647,2776647,00:46:17.107,2777107,midden
+49050,4.9_loc,4,9,114,loc,2,B,A,denk niet dat het zelfde is,00:46:21.573,2781573,00:46:22.940,2782940,denk niet dat het zelfde is
+49050,4.10_ref,4,10,115,ref,9,A,A,ja dit is die met die halve cirkel aan de achterkant,00:46:25.698,2785698,00:46:28.941,2788941,ja dit is die met die halve cirkel aan de achterkant
+49050,4.10_ref,4,10,115,ref,9,A,A,en dat pluimpje,00:46:29.280,2789280,00:46:30.262,2790262,en dat pluimpje
+49050,4.10_ref,4,10,115,ref,9,A,A,en aan de onderkant dat ovale langgerekte,00:46:30.802,2790802,00:46:34.686,2794686,en aan de onderkant dat ovale langgerekte
+49050,4.10_ref,4,10,115,ref,9,A,B,oh ja en dat uh staafje links,00:46:33.258,2793258,00:46:35.808,2795808,oh ja en dat uh staafje links
+49050,4.10_ref,4,10,115,ref,9,A,B,dat is #C#,00:46:36.154,2796154,00:46:37.014,2797014,dat is
+49050,4.10_loc,4,10,116,loc,9,A,A,hij staat *breath* ja aan de rechterkant,00:46:40.296,2800296,00:46:44.335,2804335,hij staat ja aan de rechterkant
+49050,4.10_loc,4,10,116,loc,9,A,A,ongeveer op het midden van de rechterkant net iets links daarvan,00:46:45.235,2805235,00:46:48.210,2808210,ongeveer op het midden van de rechterkant net iets links daarvan
+49050,4.10_loc,4,10,116,loc,9,A,A,en *breath* qua boven en beneden zit die in het midden van de bovenste helft,00:46:51.653,2811653,00:46:56.415,2816415,en qua boven en beneden zit die in het midden van de bovenste helft
+49050,4.10_loc,4,10,116,loc,9,A,B,bij mij zit die *breath* meer richting uh dit midden,00:46:57.483,2817483,00:47:02.746,2822746,bij mij zit die meer richting uh dit midden
+49050,4.10_loc,4,10,116,loc,9,A,A,nee hij zit wel meer richting de de de helft van de rechterhelft,00:47:04.541,2824541,00:47:09.283,2829283,nee hij zit wel meer richting de de de helft van de rechterhelft
+49050,4.10_loc,4,10,116,loc,9,A,B,dan is het niet hetzelfde *click of the computer*,00:47:10.491,2830491,00:47:11.726,2831726,dan is het niet hetzelfde
+49050,4.11_ref,4,11,117,ref,14,B,B,dit is die met het bolletje bovenop,00:47:13.515,2833515,00:47:15.666,2835666,dit is die met het bolletje bovenop
+49050,4.11_ref,4,11,117,ref,14,B,B,en dan vierkante staaf ervoor en dan die uh *breath* staafjes links en rechts horizontaal,00:47:16.050,2836050,00:47:21.785,2841785,en dan vierkante staaf ervoor en dan die uh staafjes links en rechts horizontaal
+49050,4.11_ref,4,11,117,ref,14,B,A,ja die verticale balk,00:47:20.955,2840955,00:47:22.725,2842725,ja die verticale balk
+49050,4.11_ref,4,11,117,ref,14,B,A,dat is #zes#,00:47:23.553,2843553,00:47:24.611,2844611,dat is
+49050,4.11_loc,4,11,118,loc,14,B,B,hij staat *breath* op de rechterhelft en dan niet precies het midden daar weer van maar daar net rechts van,00:47:26.192,2846192,00:47:37.449,2857449,hij staat op de rechterhelft en dan niet precies het midden daar weer van maar daar net rechts van
+49050,4.11_loc,4,11,118,loc,14,B,B,en dan zo is het wel het midden denk ik,00:47:39.350,2859350,00:47:41.630,2861630,en dan zo is het wel het midden denk ik
+49050,4.11_loc,4,11,118,loc,14,B,A,nee bij mij zit die een stuk lager,00:47:43.722,2863722,00:47:45.510,2865510,nee bij mij zit die een stuk lager
+49050,4.11_loc,4,11,118,loc,14,B,A,meer in het midden van de onderkant,00:47:45.719,2865719,00:47:47.222,2867222,meer in het midden van de onderkant
+49050,4.11_loc,4,11,118,loc,14,B,B,oké dan is het niet hetzelfde,00:47:48.039,2868039,00:47:49.762,2869762,oké dan is het niet hetzelfde
+49050,4.12_ref,4,12,119,ref,5,A,A,ja dit is de tweede vogel met die *breath* balk bovenop,00:47:53.074,2873074,00:47:56.373,2876373,ja dit is de tweede vogel met die balk bovenop
+49050,4.12_ref,4,12,119,ref,5,A,B,oh ja even kijken waar die staat ja dat is #E#,00:47:57.149,2877149,00:47:59.170,2879170,oh ja even kijken waar die staat ja dat is
+49050,4.12_loc,4,12,120,loc,5,A,A,hij staat mmm *breath* links best wel bijna in het midden van de linkerhelft net iets daar rechts van,00:48:01.872,2881872,00:48:10.768,2890768,hij staat mmm links best wel bijna in het midden van de linkerhelft net iets daar rechts van
+49050,4.12_loc,4,12,120,loc,5,A,A,en qua boven en beneden net iets onder de middenhelft,00:48:11.951,2891951,00:48:16.252,2896252,en qua boven en beneden net iets onder de middenhelft
+49050,4.12_loc,4,12,120,loc,5,A,B,ja bij mij ook,00:48:16.149,2896149,00:48:17.115,2897115,ja bij mij ook
+49050,4.13_ref,4,13,121,ref,8,B,B,um dit is die met diamanten aan de bovenkant met uh *breath* die vierkante staaf die kleiner wordt erdoorheen en dan onder,00:48:19.684,2899684,00:48:28.688,2908688,um dit is die met diamanten aan de bovenkant met uh die vierkante staaf die kleiner wordt erdoorheen en dan onder
+49050,4.13_ref,4,13,121,ref,8,B,B,haakje rechts een haakje en een *breath* staaf als neus,00:48:28.688,2908688,00:48:32.024,2912024,haakje rechts een haakje en een staaf als neus
+49050,4.13_ref,4,13,121,ref,8,B,A,dat is #elf#,00:48:32.197,2912197,00:48:33.379,2913379,dat is
+49050,4.13_loc,4,13,122,loc,8,B,B,um *smack one's lips* *breath* hij staat in het midden van het linkerdeel,00:48:35.248,2915248,00:48:40.215,2920215,um hij staat in het midden van het linkerdeel
+49050,4.13_loc,4,13,122,loc,8,B,B,en dan weer het midden van bovenste deel f],00:48:41.252,2921252,00:48:46.506,2926506,en dan weer het midden van bovenste deel
+49050,4.13_loc,4,13,122,loc,8,B,A,boven is nog ongeveer zo'n stukje,00:48:47.126,2927126,00:48:48.658,2928658,boven is nog ongeveer zon stukje
+49050,4.13_loc,4,13,122,loc,8,B,B,ja en links heb ik nog best groot stuk,00:48:48.493,2928493,00:48:50.416,2930416,ja en links heb ik nog best groot stuk
+49050,4.14_ref,4,14,123,ref,11,A,A,dit is die uh *breath* met dat bolletje rechtsvoor en boven die twee staafjes die vierkanten en de kegel,00:48:53.435,2933435,00:48:59.900,2939900,dit is die uh met dat bolletje rechtsvoor en boven die twee staafjes die vierkanten en de kegel
+49050,4.14_ref,4,14,123,ref,11,A,A,en links dat driehoekige staafje,00:49:00.902,2940902,00:49:04.246,2944246,en links dat driehoekige staafje
+49050,4.14_ref,4,14,123,ref,11,A,B,dat is #G#,00:49:03.713,2943713,00:49:04.736,2944736,dat is
+49050,4.14_loc,4,14,124,loc,11,A,A,en hij staat uh net iets links van het midden,00:49:07.432,2947432,00:49:10.659,2950659,en hij staat uh net iets links van het midden
+49050,4.14_loc,4,14,124,loc,11,A,A,en net iets onder het midden,00:49:11.719,2951719,00:49:14.141,2954141,en net iets onder het midden
+49050,4.14_loc,4,14,124,loc,11,A,B,ja bij mij ook,00:49:15.955,2955955,00:49:17.046,2957046,ja bij mij ook
+49050,4.14_loc,4,14,124,loc,11,A,B,dat is hetzelfde denk ik,00:49:20.108,2960108,00:49:21.295,2961295,dat is hetzelfde denk ik
+49050,4.14_loc,4,14,124,loc,11,A,A,denk het ook,00:49:20.845,2960845,00:49:21.858,2961858,denk het ook
+49050,4.15_ref,4,15,125,ref,4,B,B,met de (afgu] f] vlakke) afgevlakte driehoek,00:49:25.108,2965108,00:49:30.032,2970032,met de afgevlakte driehoek
+49050,4.15_ref,4,15,125,ref,4,B,A,dat is #negen#,00:49:30.150,2970150,00:49:31.529,2971529,dat is
+49050,4.15_loc,4,15,126,loc,4,B,B,um *breath* hij staat aan de linkerkant en als je dat deel weer doormidden doet *breath* dan daar rechts van,00:49:33.337,2973337,00:49:43.581,2983581,um hij staat aan de linkerkant en als je dat deel weer doormidden doet dan daar rechts van
+49050,4.15_loc,4,15,126,loc,4,B,B,en dan als je hem zo doormidden deelt dan daar weer de helft van,00:49:45.645,2985645,00:49:51.479,2991479,en dan als je hem zo doormidden deelt dan daar weer de helft van
+49050,4.15_loc,4,15,126,loc,4,B,A,bij uh bij mij ook,00:49:54.357,2994357,00:49:55.559,2995559,bij uh bij mij ook
+49050,4.16_ref,4,16,127,ref,3,A,A,ja dit is dat uh mannetje met die die draai richting dat driehoekje aan de onderkant,00:49:58.672,2998672,00:50:04.458,3004458,ja dit is dat uh mannetje met die die draai richting dat driehoekje aan de onderkant
+49050,4.16_loc,4,16,128,loc,3,A,A,en hij staat *breath* ja helemaal rechts,00:50:07.941,3007941,00:50:11.247,3011247,en hij staat ja helemaal rechts
+49050,4.16_loc,4,16,128,loc,3,A,A,en ook helemaal boven helemaal rechtsboven,00:50:12.028,3012028,00:50:14.030,3014030,en ook helemaal boven helemaal rechtsboven
+49050,4.16_loc,4,16,128,loc,3,A,A,met daarbij ja nog zo'n stukje naar de rechterkant en *breath* nog zo'n stukje naar de bovenkant,00:50:14.686,3014686,00:50:20.405,3020405,met daarbij ja nog zon stukje naar de rechterkant en nog zon stukje naar de bovenkant
+49050,4.16_loc,4,16,128,loc,3,A,B,bij mij ook maar rechts zit er bij mij zo'n s],00:50:20.807,3020807,00:50:23.655,3023655,bij mij ook maar rechts zit er bij mij zon
+49050,4.16_loc,4,16,128,loc,3,A,B,oh dat is wel hetzelfde,00:50:25.629,3025629,00:50:26.658,3026658,oh dat is wel hetzelfde
+49050,4.16_loc,4,16,128,loc,3,A,B,en boven ongeveer evenveel,00:50:26.849,3026849,00:50:28.783,3028783,en boven ongeveer evenveel
+49050,4.16_loc,4,16,128,loc,3,A,A,ik denk wel dat het zelfde is,00:50:28.510,3028510,00:50:30.161,3030161,ik denk wel dat het zelfde is
+49050,4.16_loc,4,16,128,loc,3,A,B,ja ik ook,00:50:29.590,3029590,00:50:30.419,3030419,ja ik ook
+49050,5.1_ref,5,1,129,ref,7,B,B,dit is die met die uh soort tafel met twee pootjes erdoorheen,00:50:32.216,3032216,00:50:35.376,3035376,dit is die met die uh soort tafel met twee pootjes erdoorheen
+49050,5.1_ref,5,1,129,ref,7,B,B,en die piramide op zijn kop,00:50:35.506,3035506,00:50:37.032,3037032,en die piramide op zijn kop
+49050,5.1_ref,5,1,129,ref,7,B,A,dat is #tien#,00:50:37.349,3037349,00:50:38.301,3038301,dat is
+49050,5.1_loc,5,1,130,loc,7,B,B,hij staat bijna precies in het midden,00:50:41.733,3041733,00:50:43.593,3043593,hij staat bijna precies in het midden
+49050,5.1_loc,5,1,130,loc,7,B,B,daar net links van,00:50:43.918,3043918,00:50:44.894,3044894,daar net links van
+49050,5.1_loc,5,1,130,loc,7,B,B,en dan iets boven dit midden,00:50:45.747,3045747,00:50:49.491,3049491,en dan iets boven dit midden
+49050,5.1_loc,5,1,130,loc,7,B,A,links van het midden zei je?,00:50:54.873,3054873,00:50:56.394,3056394,links van het midden zei je
+49050,5.1_loc,5,1,130,loc,7,B,B,ietsjes echt uh één centimeter of zo,00:50:56.802,3056802,00:50:59.189,3059189,ietsjes echt uh één centimeter of zo
+49050,5.1_loc,5,1,130,loc,7,B,A,nou die van mij zit *thinking sound*,00:51:00.995,3060995,00:51:03.821,3063821,nou die van mij zit
+49050,5.1_loc,5,1,130,loc,7,B,B,zeg maar het rechterpootje die is wel in precies in het midden,00:51:04.071,3064071,00:51:07.595,3067595,zeg maar het rechterpootje die is wel in precies in het midden
+49050,5.1_loc,5,1,130,loc,7,B,A,oh nou bij mij zit die meer midden meer rechts,00:51:09.452,3069452,00:51:14.093,3074093,oh nou bij mij zit die meer midden meer rechts
+49050,5.1_loc,5,1,130,loc,7,B,A,ja echt *breath* echt precies het midden,00:51:14.203,3074203,00:51:15.927,3075927,ja echt echt precies het midden
+49050,5.1_loc,5,1,130,loc,7,B,A,het midden van het kopje zit ook in het midden,00:51:16.975,3076975,00:51:18.743,3078743,het midden van het kopje zit ook in het midden
+49050,5.1_loc,5,1,130,loc,7,B,B,nee dat is niet zo bij mij,00:51:19.520,3079520,00:51:20.829,3080829,nee dat is niet zo bij mij
+49050,5.1_loc,5,1,130,loc,7,B,A,en hij zit ook wel een stuk hoger denk ik,00:51:20.600,3080600,00:51:22.699,3082699,en hij zit ook wel een stuk hoger denk ik
+49050,5.1_loc,5,1,130,loc,7,B,A,bij mij zit die *breath* zo'n stukje boven,00:51:22.767,3082767,00:51:25.882,3085882,bij mij zit die zon stukje boven
+49050,5.1_loc,5,1,130,loc,7,B,B,nee dat is niet hetzelfde ,00:51:24.251,3084251,00:51:25.485,3085485,nee dat is niet hetzelfde
+49050,5.2_ref,5,2,131,ref,6,A,A,dit is die met dat bolletje en dan de staaf erdoorheen met dat uh *breath* platte kantje,00:51:29.926,3089926,00:51:34.744,3094744,dit is die met dat bolletje en dan de staaf erdoorheen met dat uh platte kantje
+49050,5.2_ref,5,2,131,ref,6,A,B,ja even kijken waar die is,00:51:33.320,3093320,00:51:34.766,3094766,ja even kijken waar die is
+49050,5.2_loc,5,2,132,loc,6,A,A,hij zit *breath* net iets rechts van het midden bijna op het midden,00:51:38.849,3098849,00:51:42.429,3102429,hij zit net iets rechts van het midden bijna op het midden
+49050,5.2_loc,5,2,132,loc,6,A,A,um best wel aan de onderkant ongeveer het midden van de onderhelft maar dan nog net iets lager,00:51:42.993,3102993,00:51:50.009,3110009,um best wel aan de onderkant ongeveer het midden van de onderhelft maar dan nog net iets lager
+49050,5.2_loc,5,2,132,loc,6,A,B,nee bij mij zit daar nog zo'n stuk onder,00:51:51.893,3111893,00:51:53.809,3113809,nee bij mij zit daar nog zon stuk onder
+49050,5.2_loc,5,2,132,loc,6,A,A,ja dat wel,00:51:54.060,3114060,00:51:55.169,3115169,ja dat wel
+49050,5.2_loc,5,2,132,loc,6,A,B,ja dat is ik denk hetzelf],00:51:55.141,3115141,00:51:56.739,3116739,ja dat is ik denk
+49050,5.3_ref,5,3,133,ref,11,B,B,dit is die met het bolletje aan de rechtervoorkant en dan twee dingetjes bovenop eentje is kegel en de andere is rechthoekig en dan links nog een vier] piram] nee *click of the tongue* driehoekig dingetje *laugh*,00:51:59.045,3119045,00:52:09.000,3129000,dit is die met het bolletje aan de rechtervoorkant en dan twee dingetjes bovenop eentje is kegel en de andere is rechthoekig en dan links nog een nee driehoekig dingetje
+49050,5.3_ref,5,3,133,ref,11,B,A,driehoek ja *laugh*,00:52:08.009,3128009,00:52:09.315,3129315,driehoek ja
+49050,5.3_ref,5,3,133,ref,11,B,A,dat is #vijf#,00:52:09.599,3129599,00:52:10.405,3130405,dat is
+49050,5.3_loc,5,3,134,loc,11,B,B,um *breath* het zit in het rechterdeel in ieder geval,00:52:11.615,3131615,00:52:15.306,3135306,um het zit in het rechterdeel in ieder geval
+49050,5.3_loc,5,3,134,loc,11,B,B,en dan *breath* als je die weer door de helft deelt dan daar weer d] het midden van,00:52:16.786,3136786,00:52:22.443,3142443,en dan als je die weer door de helft deelt dan daar weer het midden van
+49050,5.3_loc,5,3,134,loc,11,B,A,naar rechts of links?,00:52:24.509,3144509,00:52:25.584,3145584,naar rechts of links
+49050,5.3_loc,5,3,134,loc,11,B,B,links,00:52:25.756,3145756,00:52:26.193,3146193,links
+49050,5.3_loc,5,3,134,loc,11,B,B,en dan *breath* iets boven deze middellijn,00:52:28.480,3148480,00:52:32.820,3152820,en dan iets boven deze middellijn
+49050,5.3_loc,5,3,134,loc,11,B,A,maar niet zo'n stukje van de rechterkant,00:52:34.612,3154612,00:52:37.074,3157074,maar niet zon stukje van de rechterkant
+49050,5.3_loc,5,3,134,loc,11,B,B,hoe bedoel je?,00:52:38.423,3158423,00:52:39.243,3159243,hoe bedoel je
+49050,5.3_loc,5,3,134,loc,11,B,A,rechts zit daar zo'n stuk of meer?,00:52:39.564,3159564,00:52:41.664,3161664,rechts zit daar zon stuk of meer
+49050,5.3_loc,5,3,134,loc,11,B,B,tot de rand?,00:52:41.349,3161349,00:52:42.259,3162259,tot de rand
+49050,5.3_loc,5,3,134,loc,11,B,B,van de computer?,00:52:42.301,3162301,00:52:43.108,3163108,van de computer
+49050,5.3_loc,5,3,134,loc,11,B,A,oké nou dan is het nie] nie] niet hetzelfde *laugh*,00:52:44.530,3164530,00:52:47.005,3167005,oké nou dan is het niet hetzelfde
+49050,5.4_ref,5,4,135,ref,10,A,A,dit is ja nog steeds mijn gieter *laugh*,00:52:50.124,3170124,00:52:52.366,3172366,dit is ja nog steeds mijn gieter
+49050,5.4_ref,5,4,135,ref,10,A,A,met het uh staafje erdoorheen met die bolletjes aan de zijkant,00:52:52.604,3172604,00:52:55.433,3175433,met het uh staafje erdoorheen met die bolletjes aan de zijkant
+49050,5.4_loc,5,4,136,loc,10,A,A,hij staat uh rechts van het midden,00:52:57.784,3177784,00:53:00.220,3180220,hij staat uh rechts van het midden
+49050,5.4_loc,5,4,136,loc,10,A,A,en mmm best wel het midden van de boven onder,00:53:01.074,3181074,00:53:04.760,3184760,en mmm best wel het midden van de boven onder
+49050,5.4_loc,5,4,136,loc,10,A,A,net iets eronder,00:53:04.954,3184954,00:53:05.955,3185955,net iets eronder
+49050,5.4_loc,5,4,136,loc,10,A,A,maar niet heel veel,00:53:06.996,3186996,00:53:07.715,3187715,maar niet heel veel
+49050,5.4_loc,5,4,136,loc,10,A,B,zei je nou het midden van het rechterdeel?,00:53:10.550,3190550,00:53:12.439,3192439,zei je nou het midden van het rechterdeel
+49050,5.4_loc,5,4,136,loc,10,A,A,nee rechts van het midden,00:53:13.129,3193129,00:53:14.724,3194724,nee rechts van het midden
+49050,5.4_loc,5,4,136,loc,10,A,A,meer ja best wel als je de middellijn hebt ja net iets daarnaast,00:53:15.290,3195290,00:53:19.800,3199800,meer ja best wel als je de middellijn hebt ja net iets daarnaast
+49050,5.4_loc,5,4,136,loc,10,A,B,oh bij mij staat die *breath* echt meer uh *breath* in het midden van het rechterdeel,00:53:19.873,3199873,00:53:24.497,3204497,oh bij mij staat die echt meer uh in het midden van het rechterdeel
+49050,5.4_loc,5,4,136,loc,10,A,A,nee nee dat zo ver staat die niet *laugh*,00:53:24.834,3204834,00:53:27.102,3207102,nee nee dat zo ver staat die niet
+49050,5.4_loc,5,4,136,loc,10,A,B,nee *click of the computer* niet hetzelfde,00:53:26.777,3206777,00:53:28.085,3208085,nee niet hetzelfde
+49050,5.5_ref,5,5,137,ref,9,B,B,d] dit is die met uh soort van staafneusje aan de linkerkant en die half] halve cirkel daarachter,00:53:29.320,3209320,00:53:34.665,3214665,dit is die met uh soort van staafneusje aan de linkerkant en die halve cirkel daarachter
+49050,5.5_ref,5,5,137,ref,9,B,B,pluimpje aan de bovenkant en uh *breath* *smack one's lips* ovale ding aan de onderkant,00:53:34.851,3214851,00:53:40.576,3220576,pluimpje aan de bovenkant en uh ovale ding aan de onderkant
+49050,5.5_ref,5,5,137,ref,9,B,B,zeg maar standaard het standaardje eronder *breath/laugh*,00:53:42.281,3222281,00:53:45.830,3225830,zeg maar standaard het standaardje eronder
+49050,5.5_ref,5,5,137,ref,9,B,A,die met die halve cirkel daarachter,00:53:48.574,3228574,00:53:50.034,3230034,die met die halve cirkel daarachter
+49050,5.5_ref,5,5,137,ref,9,B,A,ik was even *laugh* ik kon hem niet vinden,00:53:50.301,3230301,00:53:52.454,3232454,ik was even ik kon hem niet vinden
+49050,5.5_ref,5,5,137,ref,9,B,A,dat is #zeven# *laugh*,00:53:52.522,3232522,00:53:53.362,3233362,dat is
+49050,5.5_loc,5,5,138,loc,9,B,B,hij staat *breath* bijna in het midden van het linkerdeel,00:53:54.930,3234930,00:54:01.001,3241001,hij staat bijna in het midden van het linkerdeel
+49050,5.5_loc,5,5,138,loc,9,B,B,en dan zo'n stuk van de onderkant af,00:54:02.147,3242147,00:54:05.879,3245879,en dan zon stuk van de onderkant af
+49050,5.5_loc,5,5,138,loc,9,B,A,bijna in het midden van het linkerdeel dus niet helemaal links,00:54:08.018,3248018,00:54:10.774,3250774,bijna in het midden van het linkerdeel dus niet helemaal links
+49050,5.5_loc,5,5,138,loc,9,B,B,er net iets rechts van,00:54:11.065,3251065,00:54:12.673,3252673,er net iets rechts van
+49050,5.5_loc,5,5,138,loc,9,B,A,bij mij zo'n stukje aan de buitenkant,00:54:12.866,3252866,00:54:14.878,3254878,bij mij zon stukje aan de buitenkant
+49050,5.5_loc,5,5,138,loc,9,B,B,aan de rech] linkerkant?,00:54:15.961,3255961,00:54:17.335,3257335,aan de linkerkant
+49050,5.5_loc,5,5,138,loc,9,B,A,ja links,00:54:16.999,3256999,00:54:17.876,3257876,ja links
+49050,5.5_loc,5,5,138,loc,9,B,B,tot de rand *sounds of the microphone*,00:54:18.536,3258536,00:54:19.445,3259445,tot de rand
+49050,5.5_loc,5,5,138,loc,9,B,B,oh bij mij zo'n stuk,00:54:19.662,3259662,00:54:21.570,3261570,oh bij mij zon stuk
+49050,5.5_loc,5,5,138,loc,9,B,A,dan uh *click of the computer* *breath* niet *laugh*,00:54:22.034,3262034,00:54:23.916,3263916,dan uh niet
+49050,5.6_ref,5,6,139,ref,4,A,A,dit is uh de vogel,00:54:24.257,3264257,00:54:25.372,3265372,dit is uh de vogel
+49050,5.6_ref,5,6,139,ref,4,A,A,het snuitje en de platte driehoek,00:54:26.674,3266674,00:54:29.599,3269599,het snuitje en de platte driehoek
+49050,5.6_loc,5,6,140,loc,4,A,A,hij staat rechts van het midden,00:54:32.231,3272231,00:54:34.522,3274522,hij staat rechts van het midden
+49050,5.6_loc,5,6,140,loc,4,A,A,en best wel aan de onderkant,00:54:35.452,3275452,00:54:37.558,3277558,en best wel aan de onderkant
+49050,5.6_loc,5,6,140,loc,4,A,A,ja aan de onderkant nog zo'n stukje,00:54:39.054,3279054,00:54:40.787,3280787,ja aan de onderkant nog zon stukje
+49050,5.6_loc,5,6,140,loc,4,A,B,bij mij ook,00:54:40.979,3280979,00:54:41.641,3281641,bij mij ook
+49050,5.7_ref,5,7,141,ref,13,B,B,dit is die uh op een vierkante ding staat *breath/laugh*,00:54:44.355,3284355,00:54:48.276,3288276,dit is die uh op een vierkante ding staat
+49050,5.7_ref,5,7,141,ref,13,B,B,als enige,00:54:48.344,3288344,00:54:49.038,3289038,als enige
+49050,5.7_ref,5,7,141,ref,13,B,B,met de diamantjes erachter,00:54:49.194,3289194,00:54:50.324,3290324,met de diamantjes erachter
+49050,5.7_ref,5,7,141,ref,13,B,A,dat is uh #negen# *click of the computer*,00:54:51.253,3291253,00:54:52.594,3292594,dat is uh
+49050,5.7_loc,5,7,142,loc,13,B,B,hij staat best wel in de middellijn maar dan misschien net iets richting rechts,00:54:53.783,3293783,00:54:59.277,3299277,hij staat best wel in de middellijn maar dan misschien net iets richting rechts
+49050,5.7_loc,5,7,142,loc,13,B,B,en dan bijna helemaal tegen de bovenkant aan,00:54:59.882,3299882,00:55:02.026,3302026,en dan bijna helemaal tegen de bovenkant aan
+49050,5.7_loc,5,7,142,loc,13,B,B,maar wel zo'n stuk daarboven,00:55:02.206,3302206,00:55:03.417,3303417,maar wel zon stuk daarboven
+49050,5.7_loc,5,7,142,loc,13,B,A,nee die van mij staat nja links,00:55:04.238,3304238,00:55:06.863,3306863,nee die van mij staat nja links
+49050,5.7_loc,5,7,142,loc,13,B,A,en in het midden *laugh*,00:55:07.241,3307241,00:55:08.613,3308613,en in het midden
+49050,5.8_ref,5,8,143,ref,12,A,A,ja dit is die met die die platte ronde schijf,00:55:11.903,3311903,00:55:15.689,3315689,ja dit is die met die die platte ronde schijf
+49050,5.8_ref,5,8,143,ref,12,A,A,met die staaf met de inkeping en dat *breath* gekke ding daaraan,00:55:16.237,3316237,00:55:20.068,3320068,met die staaf met de inkeping en dat gekke ding daaraan
+49050,5.8_ref,5,8,143,ref,12,A,B,dat is #A#,00:55:18.602,3318602,00:55:19.372,3319372,dat is
+49050,5.8_ref,5,8,143,ref,12,A,B,#A# *click of the computer*,00:55:20.500,3320500,00:55:20.950,3320950,
+49050,5.8_loc,5,8,144,loc,12,A,A,hij staat *breath* links het midden van links,00:55:22.457,3322457,00:55:25.318,3325318,hij staat links het midden van links
+49050,5.8_loc,5,8,144,loc,12,A,A,en best wel het midden van boven onder,00:55:26.456,3326456,00:55:29.282,3329282,en best wel het midden van boven onder
+49050,5.8_loc,5,8,144,loc,12,A,A,net iets naar onderen,00:55:29.426,3329426,00:55:30.546,3330546,net iets naar onderen
+49050,5.8_loc,5,8,144,loc,12,A,B,ja bij mij ook,00:55:31.485,3331485,00:55:33.146,3333146,ja bij mij ook
+49050,5.9_ref,5,9,145,ref,1,B,B,dit is die met die paddenstoel *laugh*,00:55:36.189,3336189,00:55:37.892,3337892,dit is die met die paddenstoel
+49050,5.9_ref,5,9,145,ref,1,B,A,paddenstoel,00:55:38.372,3338372,00:55:38.917,3338917,paddenstoel
+49050,5.9_loc,5,9,146,loc,1,B,B,hij staat net wat rechts van het midden,00:55:42.351,3342351,00:55:44.988,3344988,hij staat net wat rechts van het midden
+49050,5.9_loc,5,9,146,loc,1,B,B,en dan zo bijna precies het midden eigenlijk,00:55:45.189,3345189,00:55:48.266,3348266,en dan zo bijna precies het midden eigenlijk
+49050,5.9_loc,5,9,146,loc,1,B,A,maar dan ja meer boven het midden of niet?,00:55:55.085,3355085,00:55:58.273,3358273,maar dan ja meer boven het midden of niet
+49050,5.9_loc,5,9,146,loc,1,B,B,welk midden?,00:55:59.044,3359044,00:55:59.967,3359967,welk midden
+49050,5.9_loc,5,9,146,loc,1,B,B,eigenlijk precies het midden *laugh*,00:56:05.020,3365020,00:56:06.960,3366960,eigenlijk precies het midden
+49050,5.9_loc,5,9,146,loc,1,B,A,nee bij mij staat die er wel boven en ook meer naar rechts denk ik,00:56:06.553,3366553,00:56:11.219,3371219,nee bij mij staat die er wel boven en ook meer naar rechts denk ik
+49050,5.9_loc,5,9,146,loc,1,B,B,ja bij mij staat die (er/uh) net rechts van verticale midden,00:56:13.164,3373164,00:56:16.856,3376856,ja bij mij staat die net rechts van verticale midden
+49050,5.9_loc,5,9,146,loc,1,B,A,nee bij mij staat die wel ongeveer een kwart van rechts,00:56:17.519,3377519,00:56:21.646,3381646,nee bij mij staat die wel ongeveer een kwart van rechts
+49050,5.9_loc,5,9,146,loc,1,B,A,bijna,00:56:22.406,3382406,00:56:23.104,3383104,bijna
+49050,5.9_loc,5,9,146,loc,1,B,B,ik weet niet of die hetzelfde dan is,00:56:25.595,3385595,00:56:27.256,3387256,ik weet niet of die hetzelfde dan is
+49050,5.9_loc,5,9,146,loc,1,B,A,ik denk het niet,00:56:26.629,3386629,00:56:27.504,3387504,ik denk het niet
+49050,5.9_loc,5,9,146,loc,1,B,A,ja als je het als je de rechterhelft door de midden doet,00:56:27.595,3387595,00:56:30.837,3390837,ja als je het als je de rechterhelft door de midden doet
+49050,5.9_loc,5,9,146,loc,1,B,A,en dan de middellijn als je die ongeveer ja *breath* meer meer richting de helft van de rechterhelft dan midden,00:56:31.336,3391336,00:56:38.846,3398846,en dan de middellijn als je die ongeveer ja meer meer richting de helft van de rechterhelft dan midden
+49050,5.9_loc,5,9,146,loc,1,B,B,nee dan is het niet denk ik hetzelfde,00:56:38.454,3398454,00:56:40.535,3400535,nee dan is het niet denk ik hetzelfde
+49050,5.10_ref,5,10,147,ref,8,A,A,ja dit is die met die die die die ruit bovenop met die vierkant die groter en kleiner worden,00:56:42.190,3402190,00:56:49.407,3409407,ja dit is die met die die die die ruit bovenop met die vierkant die groter en kleiner worden
+49050,5.10_ref,5,10,147,ref,8,A,A,en die drie uh uitstulpings,00:56:49.930,3409930,00:56:51.977,3411977,en die drie uh uitstulpings
+49050,5.10_ref,5,10,147,ref,8,A,B,ja ik zie hem al,00:56:49.976,3409976,00:56:51.056,3411056,ja ik zie hem al
+49050,5.10_ref,5,10,147,ref,8,A,B,dat is #D#,00:56:51.987,3411987,00:56:52.832,3412832,dat is
+49050,5.10_loc,5,10,148,loc,8,A,A,hij staat *breath* uh links,00:56:54.845,3414845,00:56:58.343,3418343,hij staat uh links
+49050,5.10_loc,5,10,148,loc,8,A,A,bijna op het midden van de linkerhelft,00:56:58.847,3418847,00:57:00.844,3420844,bijna op het midden van de linkerhelft
+49050,5.10_loc,5,10,148,loc,8,A,A,net net *stutter* net niet helemaal iets meer naar rechts,00:57:01.211,3421211,00:57:03.896,3423896,net net net niet helemaal iets meer naar rechts
+49050,5.10_loc,5,10,148,loc,8,A,A,en uh ja best wel aan de onderkant het midden van de onderkant ongeveer,00:57:04.376,3424376,00:57:09.718,3429718,en uh ja best wel aan de onderkant het midden van de onderkant ongeveer
+49050,5.10_loc,5,10,148,loc,8,A,A,nog zo'n stukje aan de onderkant,00:57:10.472,3430472,00:57:12.186,3432186,nog zon stukje aan de onderkant
+49050,5.10_loc,5,10,148,loc,8,A,B,bij mij staat die denk ik meer naar links toe,00:57:13.039,3433039,00:57:14.579,3434579,bij mij staat die denk ik meer naar links toe
+49050,5.10_loc,5,10,148,loc,8,A,B,ik heb zo'n stuk tot de *breath* zijkant van het scherm,00:57:15.892,3435892,00:57:19.365,3439365,ik heb zon stuk tot de zijkant van het scherm
+49050,5.10_loc,5,10,148,loc,8,A,A,nee nee dan is het niet hetzelfde,00:57:19.418,3439418,00:57:21.255,3441255,nee nee dan is het niet hetzelfde
+49050,5.11_ref,5,11,149,ref,15,B,B,dit is die met het vierkante plateau er dwars doorheen,00:57:23.662,3443662,00:57:27.330,3447330,dit is die met het vierkante plateau er dwars doorheen
+49050,5.11_ref,5,11,149,ref,15,B,B,en die twee puntjes aan de bovenkant,00:57:27.840,3447840,00:57:29.548,3449548,en die twee puntjes aan de bovenkant
+49050,5.11_ref,5,11,149,ref,15,B,A,met die haak,00:57:30.632,3450632,00:57:31.845,3451845,met die haak
+49050,5.11_ref,5,11,149,ref,15,B,A,dat is #negen# *click of the computer*,00:57:32.470,3452470,00:57:33.803,3453803,dat is
+49050,5.11_loc,5,11,150,loc,15,B,B,um *breath* hij staat zo'n stukje van de rechter uh kant af,00:57:35.726,3455726,00:57:42.299,3462299,um hij staat zon stukje van de rechter uh kant af
+49050,5.11_loc,5,11,150,loc,15,B,B,en dan net wat boven dit midden,00:57:43.535,3463535,00:57:47.156,3467156,en dan net wat boven dit midden
+49050,5.11_loc,5,11,150,loc,15,B,A,erboven?,00:57:47.507,3467507,00:57:48.324,3468324,erboven
+49050,5.11_loc,5,11,150,loc,15,B,A,maar bij mij is wel eronder,00:57:50.144,3470144,00:57:51.599,3471599,maar bij mij is wel eronder
+49050,5.12_ref,5,12,151,ref,14,A,A,dit is die met uh de verticale staaf aan de voorkant en het bolletje,00:57:55.044,3475044,00:57:59.928,3479928,dit is die met uh de verticale staaf aan de voorkant en het bolletje
+49050,5.12_ref,5,12,151,ref,14,A,A,en die twee haakjes aan de zijkant,00:58:00.469,3480469,00:58:02.921,3482921,en die twee haakjes aan de zijkant
+49050,5.12_ref,5,12,151,ref,14,A,B,dat is #J# *click of the computer*,00:58:02.162,3482162,00:58:03.316,3483316,dat is
+49050,5.12_loc,5,12,152,loc,14,A,A,hij staat *breath* rechts,00:58:05.099,3485099,00:58:07.714,3487714,hij staat rechts
+49050,5.12_loc,5,12,152,loc,14,A,A,best wel het midden van de rechterhelft,00:58:07.973,3487973,00:58:09.770,3489770,best wel het midden van de rechterhelft
+49050,5.12_loc,5,12,152,loc,14,A,A,en ook best wel het midden van boven en onder,00:58:11.145,3491145,00:58:14.049,3494049,en ook best wel het midden van boven en onder
+49050,5.12_loc,5,12,152,loc,14,A,B,bij mij ook,00:58:15.273,3495273,00:58:16.091,3496091,bij mij ook
+49050,5.12_loc,5,12,152,loc,14,A,B,hij staat wel *breath* iets meer naar rechts,00:58:16.169,3496169,00:58:19.213,3499213,hij staat wel iets meer naar rechts
+49050,5.12_loc,5,12,152,loc,14,A,B,klein beetje iets meer naar rechts *laugh*,00:58:21.819,3501819,00:58:23.929,3503929,klein beetje iets meer naar rechts
+49050,5.12_loc,5,12,152,loc,14,A,B,um misschien net iets n] meer naar boven,00:58:26.062,3506062,00:58:28.425,3508425,um misschien net iets meer naar boven
+49050,5.12_loc,5,12,152,loc,14,A,B,klein beetje,00:58:29.759,3509759,00:58:30.581,3510581,klein beetje
+49050,5.12_loc,5,12,152,loc,14,A,A,nou *breath* best wel het midden,00:58:34.143,3514143,00:58:37.734,3517734,nou best wel het midden
+49050,5.12_loc,5,12,152,loc,14,A,B,zeg maar als ik precies het midden doe dan raakt die wel het onderstuk van het staafje,00:58:39.042,3519042,00:58:43.703,3523703,zeg maar als ik precies het midden doe dan raakt die wel het onderstuk van het staafje
+49050,5.12_loc,5,12,152,loc,14,A,B,maar de rest zit er wel boven,00:58:44.686,3524686,00:58:46.036,3526036,maar de rest zit er wel boven
+49050,5.12_loc,5,12,152,loc,14,A,A,mmm bij mij gaat de middellijn wel meer door echt het midden van het midden,00:58:47.057,3527057,00:58:50.914,3530914,mmm bij mij gaat de middellijn wel meer door echt het midden van het midden
+49050,5.12_loc,5,12,152,loc,14,A,B,dan s],00:58:51.631,3531631,00:58:52.961,3532961,dan
+49050,5.12_loc,5,12,152,loc,14,A,A,maar hoeveel heb hoeveel ruimte heb jij rechts ook?,00:58:52.055,3532055,00:58:54.181,3534181,maar hoeveel heb hoeveel ruimte heb jij rechts ook
+49050,5.12_loc,5,12,152,loc,14,A,A,hm dat klopt dan weer wel *laugh*,00:58:56.928,3536928,00:58:58.925,3538925,hm dat klopt dan weer wel
+49050,5.12_loc,5,12,152,loc,14,A,A,ja misschien iets meer naar boven,00:59:06.922,3546922,00:59:09.063,3549063,ja misschien iets meer naar boven
+49050,5.12_loc,5,12,152,loc,14,A,B,denk wel dat het zelfde is *laugh*,00:59:10.308,3550308,00:59:11.836,3551836,denk wel dat het zelfde is
+49050,5.13_ref,5,13,153,ref,5,B,B,dat is die andere vogel met die balk bovenop,00:59:14.148,3554148,00:59:16.261,3556261,dat is die andere vogel met die balk bovenop
+49050,5.13_ref,5,13,153,ref,5,B,A,zoeken zoeken,00:59:18.872,3558872,00:59:19.790,3559790,zoeken zoeken
+49050,5.13_ref,5,13,153,ref,5,B,A,dat is #zestien#,00:59:20.772,3560772,00:59:21.618,3561618,dat is
+49050,5.13_loc,5,13,154,loc,5,B,B,hij staat op de onderste rij,00:59:22.680,3562680,00:59:24.440,3564440,hij staat op de onderste rij
+49050,5.13_loc,5,13,154,loc,5,B,B,en dan rechterhelft,00:59:25.344,3565344,00:59:27.832,3567832,en dan rechterhelft
+49050,5.13_loc,5,13,154,loc,5,B,B,als je die weer door de helft deelt *breath* dan daar net links van,00:59:28.105,3568105,00:59:31.940,3571940,als je die weer door de helft deelt dan daar net links van
+49050,5.13_loc,5,13,154,loc,5,B,A,ja ja bij mij ook,00:59:32.122,3572122,00:59:33.710,3573710,ja ja bij mij ook
+49050,5.14_ref,5,14,155,ref,16,A,A,dit is die met dat aan de rechterkant dat groter kleiner wordende vierkant,00:59:37.318,3577318,00:59:42.362,3582362,dit is die met dat aan de rechterkant dat groter kleiner wordende vierkant
+49050,5.14_ref,5,14,155,ref,16,A,A,en die twee pluimen boven en links en dan dat andere flubbertje,00:59:42.732,3582732,00:59:47.716,3587716,en die twee pluimen boven en links en dan dat andere flubbertje
+49050,5.14_ref,5,14,155,ref,16,A,B,dat is #B#,00:59:46.811,3586811,00:59:47.598,3587598,dat is
+49050,5.14_loc,5,14,156,loc,16,A,A,hij staat *breath* rechterhelft best wel op het midden van de rechterhelft,00:59:51.230,3591230,00:59:56.388,3596388,hij staat rechterhelft best wel op het midden van de rechterhelft
+49050,5.14_loc,5,14,156,loc,16,A,B,bij mij niet *laugh*,00:59:56.852,3596852,00:59:57.761,3597761,bij mij niet
+49050,5.14_loc,5,14,156,loc,16,A,B,bij mij staat die bijna tegen de rechterrand aan,00:59:57.878,3597878,00:59:59.716,3599716,bij mij staat die bijna tegen de rechterrand aan
+49050,5.14_loc,5,14,156,loc,16,A,A,nee zo ver staat die niet,00:59:59.931,3599931,01:00:01.386,3601386,nee zo ver staat die niet
+49050,5.14_loc,5,14,156,loc,16,A,B,oké niet hetzelfde,01:00:01.073,3601073,01:00:02.314,3602314,oké niet hetzelfde
+49050,5.15_ref,5,15,157,ref,3,B,B,dit is dat mannetje met die spiraal aan de onderkant,01:00:03.142,3603142,01:00:05.863,3605863,dit is dat mannetje met die spiraal aan de onderkant
+49050,5.15_ref,5,15,157,ref,3,B,B,en driehoek,01:00:06.051,3606051,01:00:06.992,3606992,en driehoek
+49050,5.15_ref,5,15,157,ref,3,B,B,en kubussen,01:00:07.446,3607446,01:00:08.237,3608237,en kubussen
+49050,5.15_ref,5,15,157,ref,3,B,A,dat is #vier#,01:00:08.789,3608789,01:00:09.705,3609705,dat is
+49050,5.15_loc,5,15,158,loc,3,B,B,uh hij staat net iets links van het midden,01:00:11.075,3611075,01:00:13.562,3613562,uh hij staat net iets links van het midden
+49050,5.15_loc,5,15,158,loc,3,B,B,en dan *breath* ietsjes misschien onder uh dit midden,01:00:14.607,3614607,01:00:20.067,3620067,en dan ietsjes misschien onder uh dit midden
+49050,5.15_loc,5,15,158,loc,3,B,B,hij raakt hem wel dan maar de rest is er iets onder,01:00:22.364,3622364,01:00:25.218,3625218,hij raakt hem wel dan maar de rest is er iets onder
+49050,5.15_loc,5,15,158,loc,3,B,A,bij mij ook,01:00:25.137,3625137,01:00:26.005,3626005,bij mij ook
+49050,5.16_ref,5,16,159,ref,2,A,A,dit is uh met die superscherpe punt boven,01:00:29.158,3629158,01:00:31.585,3631585,dit is uh met die superscherpe punt boven
+49050,5.16_ref,5,16,159,ref,2,A,A,en die niet zo rechte kubus aan de rechterkant en,01:00:31.888,3631888,01:00:34.541,3634541,en die niet zo rechte kubus aan de rechterkant en
+49050,5.16_loc,5,16,160,loc,2,A,A,hij zit helemaal linksboven,01:00:36.740,3636740,01:00:38.124,3638124,hij zit helemaal linksboven
+49050,5.16_loc,5,16,160,loc,2,A,B,bij mij ook,01:00:38.567,3638567,01:00:39.087,3639087,bij mij ook
+49050,5.16_loc,5,16,160,loc,2,A,B,ik heb zo'n ruimte links en r] en boven ook,01:00:41.227,3641227,01:00:44.454,3644454,ik heb zon ruimte links en en boven ook
+49050,5.16_loc,5,16,160,loc,2,A,A,ja ik denk dat dat wel hetzelfde is,01:00:44.420,3644420,01:00:46.261,3646261,ja ik denk dat dat wel hetzelfde is
+49050,6.1_ref,6,1,161,ref,10,B,B,dit is die gieter *laugh*,01:00:47.398,3647398,01:00:48.850,3648850,dit is die gieter
+49050,6.1_loc,6,1,162,loc,10,B,B,uh hij staat bijna precies in de middellijn,01:00:54.332,3654332,01:00:57.027,3657027,uh hij staat bijna precies in de middellijn
+49050,6.1_loc,6,1,162,loc,10,B,B,en dan onderste helft daar weer het midden van,01:00:57.656,3657656,01:01:00.616,3660616,en dan onderste helft daar weer het midden van
+49050,6.1_loc,6,1,162,loc,10,B,A,bij mij ook,01:01:01.792,3661792,01:01:02.649,3662649,bij mij ook
+49050,6.2_ref,6,2,163,ref,11,A,A,dit is de met het bolletje,01:01:05.498,3665498,01:01:07.243,3667243,dit is de met het bolletje
+49050,6.2_ref,6,2,163,ref,11,A,A,aan de rechtervoorkant en die twee staafjes boven de één een kegel de ander recht,01:01:07.984,3667984,01:01:12.585,3672585,aan de rechtervoorkant en die twee staafjes boven de één een kegel de ander recht
+49050,6.2_ref,6,2,163,ref,11,A,B,dat is #J#,01:01:12.483,3672483,01:01:13.521,3673521,dat is
+49050,6.2_loc,6,2,164,loc,11,A,A,en uh *breath* ja midden van de rechterhelft,01:01:16.288,3676288,01:01:21.479,3681479,en uh ja midden van de rechterhelft
+49050,6.2_loc,6,2,164,loc,11,A,B,midden?,01:01:22.030,3682030,01:01:22.693,3682693,midden
+49050,6.2_loc,6,2,164,loc,11,A,B,bij mij staat die meer *breath* links van de recht] iets iets meer naar links van de rechterhelft,01:01:23.417,3683417,01:01:28.574,3688574,bij mij staat die meer links van de iets iets meer naar links van de rechterhelft
+49050,6.2_loc,6,2,164,loc,11,A,A,ja wel iets meer maar wel bijna op het midden,01:01:28.519,3688519,01:01:30.985,3690985,ja wel iets meer maar wel bijna op het midden
+49050,6.2_loc,6,2,164,loc,11,A,A,van de rechterhelft,01:01:31.513,3691513,01:01:32.517,3692517,van de rechterhelft
+49050,6.2_loc,6,2,164,loc,11,A,A,en als je kijkt van boven naar beneden,01:01:34.757,3694757,01:01:37.655,3697655,en als je kijkt van boven naar beneden
+49050,6.2_loc,6,2,164,loc,11,A,A,aan de bovenkant ongeveer op het midden van de bovenhelft,01:01:38.803,3698803,01:01:41.639,3701639,aan de bovenkant ongeveer op het midden van de bovenhelft
+49050,6.2_loc,6,2,164,loc,11,A,B,dat is niet hetzelfde *breath/laugh*,01:01:41.968,3701968,01:01:42.970,3702970,dat is niet hetzelfde
+49050,6.3_ref,6,3,165,ref,8,B,B,dit is die met die diamanten aan de bovenkant met die vierkante staaf doorheen,01:01:45.724,3705724,01:01:49.681,3709681,dit is die met die diamanten aan de bovenkant met die vierkante staaf doorheen
+49050,6.3_ref,6,3,165,ref,8,B,A,(nee),01:01:49.680,3709680,01:01:50.252,3710252,
+49050,6.3_ref,6,3,165,ref,8,B,B,die kleiner wordt,01:01:49.785,3709785,01:01:50.734,3710734,die kleiner wordt
+49050,6.3_ref,6,3,165,ref,8,B,A,en die andere drie uh,01:01:50.475,3710475,01:01:52.105,3712105,en die andere drie uh
+49050,6.3_ref,6,3,165,ref,8,B,A,dat is #veertien#,01:01:52.660,3712660,01:01:53.817,3713817,dat is
+49050,6.3_loc,6,3,166,loc,8,B,B,hij staat bijna helemaal tegen de linkerrand aan,01:01:54.996,3714996,01:01:58.419,3718419,hij staat bijna helemaal tegen de linkerrand aan
+49050,6.3_loc,6,3,166,loc,8,B,B,en dan eigenlijk precies deze helft,01:01:58.599,3718599,01:02:01.234,3721234,en dan eigenlijk precies deze helft
+49050,6.3_loc,6,3,166,loc,8,B,A,die staat best wel aan de onderkant *breath/laugh*,01:02:03.575,3723575,01:02:05.131,3725131,die staat best wel aan de onderkant
+49050,6.4_ref,6,4,167,ref,7,A,A,dit is die met dat tafeltje met de pootjes en de omgekeerde piramide,01:02:06.872,3726872,01:02:10.364,3730364,dit is die met dat tafeltje met de pootjes en de omgekeerde piramide
+49050,6.4_ref,6,4,167,ref,7,A,B,even kijken waar die is ja dat is #D#,01:02:10.131,3730131,01:02:12.904,3732904,even kijken waar die is ja dat is
+49050,6.4_loc,6,4,168,loc,7,A,A,hij staat *breath* best wel aan de rechterkant nog verder dan de helft van de rechterhelft,01:02:14.788,3734788,01:02:21.400,3741400,hij staat best wel aan de rechterkant nog verder dan de helft van de rechterhelft
+49050,6.4_loc,6,4,168,loc,7,A,A,en net iets boven de middellijn,01:02:22.266,3742266,01:02:24.818,3744818,en net iets boven de middellijn
+49050,6.4_loc,6,4,168,loc,7,A,B,oh bij mij staat die wel bijna tegen de bovenkant aan,01:02:24.755,3744755,01:02:27.197,3747197,oh bij mij staat die wel bijna tegen de bovenkant aan
+49050,6.4_loc,6,4,168,loc,7,A,B,zo'n stuk nog erboven,01:02:29.728,3749728,01:02:31.935,3751935,zon stuk nog erboven
+49050,6.5_ref,6,5,169,ref,4,B,B,dit is die vogel *laugh*,01:02:34.042,3754042,01:02:35.542,3755542,dit is die vogel
+49050,6.5_ref,6,5,169,ref,4,B,A,vogel vogel ja,01:02:36.528,3756528,01:02:37.826,3757826,vogel vogel ja
+49050,6.5_ref,6,5,169,ref,4,B,A,#zes#,01:02:38.099,3758099,01:02:38.756,3758756,
+49050,6.5_loc,6,5,170,loc,4,B,B,um *sounds of the microphone* staat iets links van het midden,01:02:40.689,3760689,01:02:44.260,3764260,um staat iets links van het midden
+49050,6.5_loc,6,5,170,loc,4,B,B,en dan bijna precies deze helft,01:02:44.969,3764969,01:02:47.569,3767569,en dan bijna precies deze helft
+49050,6.5_loc,6,5,170,loc,4,B,A,ja bij mij ook,01:02:48.196,3768196,01:02:49.296,3769296,ja bij mij ook
+49050,6.6_ref,6,6,171,ref,3,A,A,dit is ja het mannetje met de spiraal en de driehoek aan de onderkant,01:02:53.760,3773760,01:02:57.510,3777510,dit is ja het mannetje met de spiraal en de driehoek aan de onderkant
+49050,6.6_loc,6,6,172,loc,3,A,A,best wel in het midden net iets rechts van de middellijn,01:03:01.703,3781703,01:03:04.812,3784812,best wel in het midden net iets rechts van de middellijn
+49050,6.6_loc,6,6,172,loc,3,A,B,oh bij mij links,01:03:04.977,3784977,01:03:06.167,3786167,oh bij mij links
+49050,6.6_loc,6,6,172,loc,3,A,A,uh wel rechts *laugh*,01:03:07.177,3787177,01:03:08.921,3788921,uh wel rechts
+49050,6.6_loc,6,6,172,loc,3,A,B,oké nee dat is niet hetzelfde *click of the computer*,01:03:08.352,3788352,01:03:09.732,3789732,oké nee dat is niet hetzelfde
+49050,6.7_ref,6,7,173,ref,14,B,B,dit is die met bolletje aan de bovenkant en dan vierkante staaf aan de voorkant en die twee s]*breath* dunne dingetjes aan de zijkant,01:03:11.114,3791114,01:03:18.748,3798748,dit is die met bolletje aan de bovenkant en dan vierkante staaf aan de voorkant en die twee dunne dingetjes aan de zijkant
+49050,6.7_ref,6,7,173,ref,14,B,A,dat is #drie# *click of the computer*,01:03:20.628,3800628,01:03:21.547,3801547,dat is
+49050,6.7_loc,6,7,174,loc,14,B,B,uh hij staat bijna tegen de rechterrand aan,01:03:22.621,3802621,01:03:24.998,3804998,uh hij staat bijna tegen de rechterrand aan
+49050,6.7_loc,6,7,174,loc,14,B,B,en dan iets onder dit midden,01:03:25.643,3805643,01:03:27.648,3807648,en dan iets onder dit midden
+49050,6.7_loc,6,7,174,loc,14,B,A,ja maar best wel rechts,01:03:28.994,3808994,01:03:30.500,3810500,ja maar best wel rechts
+49050,6.7_loc,6,7,174,loc,14,B,B,nog zo'n stukje tot de rand,01:03:32.181,3812181,01:03:33.483,3813483,nog zon stukje tot de rand
+49050,6.8_ref,6,8,175,ref,13,A,A,dit is die op het uh op het plateau met die diamantjes aan de achterkant,01:03:36.172,3816172,01:03:40.712,3820712,dit is die op het uh op het plateau met die diamantjes aan de achterkant
+49050,6.8_ref,6,8,175,ref,13,A,B,dat is #L#,01:03:40.469,3820469,01:03:41.064,3821064,dat is
+49050,6.8_loc,6,8,176,loc,13,A,A,hij staat *breath* um *breath* links van het midden,01:03:42.746,3822746,01:03:47.846,3827846,hij staat um links van het midden
+49050,6.8_loc,6,8,176,loc,13,A,B,links?,01:03:48.080,3828080,01:03:48.851,3828851,links
+49050,6.8_loc,6,8,176,loc,13,A,B,bij mij staat die ietsjes rechts van het midden,01:03:49.834,3829834,01:03:51.855,3831855,bij mij staat die ietsjes rechts van het midden
+49050,6.9_ref,6,9,177,ref,2,B,B,dit is die uh met die puntige driehoek aan de bovenkant,01:03:55.319,3835319,01:03:59.343,3839343,dit is die uh met die puntige driehoek aan de bovenkant
+49050,6.9_ref,6,9,177,ref,2,B,B,en uh kubusachtige en cirkeltje en pluimpje,01:04:00.350,3840350,01:04:04.044,3844044,en uh kubusachtige en cirkeltje en pluimpje
+49050,6.9_ref,6,9,177,ref,2,B,B,staartje,01:04:04.179,3844179,01:04:04.791,3844791,staartje
+49050,6.9_loc,6,9,178,loc,2,B,B,hij staat bijna op het midden van het rechterdeel,01:04:07.257,3847257,01:04:12.619,3852619,hij staat bijna op het midden van het rechterdeel
+49050,6.9_loc,6,9,178,loc,2,B,B,en dan iets onder eronder midden,01:04:13.187,3853187,01:04:16.719,3856719,en dan iets onder eronder midden
+49050,6.9_loc,6,9,178,loc,2,B,A,ja ik denk dat het wel hetzelfde is,01:04:19.808,3859808,01:04:21.550,3861550,ja ik denk dat het wel hetzelfde is
+49050,6.10_ref,6,10,179,ref,9,A,A,dit is die ja die op die standaard die aan de onderkant dat ovale heeft met dat cirkeltje er half achter en de pluim,01:04:24.680,3864680,01:04:30.529,3870529,dit is die ja die op die standaard die aan de onderkant dat ovale heeft met dat cirkeltje er half achter en de pluim
+49050,6.10_ref,6,10,179,ref,9,A,B,dat is #C#,01:04:29.691,3869691,01:04:30.935,3870935,dat is
+49050,6.10_loc,6,10,180,loc,9,A,A,hij staat *breath* bovenste rij wel,01:04:32.748,3872748,01:04:35.465,3875465,hij staat bovenste rij wel
+49050,6.10_loc,6,10,180,loc,9,A,B,helemaal bovenste rij?,01:04:36.361,3876361,01:04:37.438,3877438,helemaal bovenste rij
+49050,6.10_loc,6,10,180,loc,9,A,B,dat is niet hetzelfde *laugh*,01:04:38.900,3878900,01:04:40.121,3880121,dat is niet hetzelfde
+49050,6.11_ref,6,11,181,ref,6,B,B,oh um *breath* dat is met die bolletjes aan voorkant en dan met die vierkante staaf erdoorheen,01:04:43.550,3883550,01:04:48.986,3888986,oh um dat is met die bolletjes aan voorkant en dan met die vierkante staaf erdoorheen
+49050,6.11_ref,6,11,181,ref,6,B,B,door het bolletje en het pluimpje,01:04:49.283,3889283,01:04:50.803,3890803,door het bolletje en het pluimpje
+49050,6.11_loc,6,11,182,loc,6,B,B,um rechterdeel staat die ongeveer daar weer het midden van,01:04:53.528,3893528,01:04:58.023,3898023,um rechterdeel staat die ongeveer daar weer het midden van
+49050,6.11_loc,6,11,182,loc,6,B,B,en dan um op de bovenste helft daar het midden van,01:04:58.511,3898511,01:05:03.160,3903160,en dan um op de bovenste helft daar het midden van
+49050,6.11_loc,6,11,182,loc,6,B,A,ja dat is niet hetzelfde hij staat bijna op het midden,01:05:05.750,3905750,01:05:09.069,3909069,ja dat is niet hetzelfde hij staat bijna op het midden
+49050,6.11_loc,6,11,182,loc,6,B,A,en ook niet het midden van de rechterhelft zo ver is die niet,01:05:10.586,3910586,01:05:14.200,3914200,en ook niet het midden van de rechterhelft zo ver is die niet
+49050,6.12_ref,6,12,183,ref,1,A,A,dit is die uh met de paddenstoel *laugh*,01:05:16.231,3916231,01:05:18.187,3918187,dit is die uh met de paddenstoel
+49050,6.12_loc,6,12,184,loc,1,A,A,uh net iets rechts van het midden,01:05:21.346,3921346,01:05:23.338,3923338,uh net iets rechts van het midden
+49050,6.12_loc,6,12,184,loc,1,A,A,best wel aan de onderkant,01:05:23.912,3923912,01:05:25.008,3925008,best wel aan de onderkant
+49050,6.12_loc,6,12,184,loc,1,A,B,bij mij ook s],01:05:25.120,3925120,01:05:26.386,3926386,bij mij ook
+49050,6.12_loc,6,12,184,loc,1,A,A,het midden van de onderkant nog misschien iets lager,01:05:25.692,3925692,01:05:27.597,3927597,het midden van de onderkant nog misschien iets lager
+49050,6.12_loc,6,12,184,loc,1,A,B,ja bij mij zit nog zo'n stuk eronder,01:05:28.816,3928816,01:05:30.505,3930505,ja bij mij zit nog zon stuk eronder
+49050,6.13_ref,6,13,185,ref,16,B,B,dat is die *breath* met die uh pluimpjes boven en links,01:05:34.217,3934217,01:05:39.636,3939636,dat is die met die uh pluimpjes boven en links
+49050,6.13_ref,6,13,185,ref,16,B,B,en dan kubus die kleiner wordt er rechts,01:05:40.286,3940286,01:05:43.227,3943227,en dan kubus die kleiner wordt er rechts
+49050,6.13_ref,6,13,185,ref,16,B,A,ja en het staartje,01:05:43.311,3943311,01:05:44.479,3944479,ja en het staartje
+49050,6.13_ref,6,13,185,ref,16,B,A,dat is #vier# *click of the computer*,01:05:44.938,3944938,01:05:45.888,3945888,dat is
+49050,6.13_loc,6,13,186,loc,16,B,B,staat links bovenin,01:05:46.715,3946715,01:05:48.924,3948924,staat links bovenin
+49050,6.13_loc,6,13,186,loc,16,B,B,maar wel met zo'n ruimte erboven en er links van,01:05:49.130,3949130,01:05:53.046,3953046,maar wel met zon ruimte erboven en er links van
+49050,6.13_loc,6,13,186,loc,16,B,A,maar wel de meest linksbovenste,01:05:53.083,3953083,01:05:55.111,3955111,maar wel de meest linksbovenste
+49050,6.13_loc,6,13,186,loc,16,B,A,ja bij mij is dat ook wel,01:05:56.588,3956588,01:05:58.028,3958028,ja bij mij is dat ook wel
+49050,6.14_ref,6,14,187,ref,5,A,A,dit is uh de tweede vogel met de balk boven,01:06:00.074,3960074,01:06:02.899,3962899,dit is uh de tweede vogel met de balk boven
+49050,6.14_loc,6,14,188,loc,5,A,A,en hij zit uh links onderin,01:06:07.812,3967812,01:06:09.722,3969722,en hij zit uh links onderin
+49050,6.14_loc,6,14,188,loc,5,A,B,bij mij heeft die nog zoveel ruimte links,01:06:11.351,3971351,01:06:13.106,3973106,bij mij heeft die nog zoveel ruimte links
+49050,6.14_loc,6,14,188,loc,5,A,A,ja en aan de onderkant minder,01:06:13.218,3973218,01:06:14.700,3974700,ja en aan de onderkant minder
+49050,6.14_loc,6,14,188,loc,5,A,B,zo onder,01:06:13.502,3973502,01:06:14.791,3974791,zo onder
+49050,6.14_loc,6,14,188,loc,5,A,B,zelfde,01:06:15.629,3975629,01:06:16.318,3976318,zelfde
+49050,6.15_ref,6,15,189,ref,12,B,B,is die met het horizontale n] ronde plateautje rechts,01:06:17.350,3977350,01:06:21.544,3981544,is die met het horizontale ronde plateautje rechts
+49050,6.15_ref,6,15,189,ref,12,B,B,en die staaf met inkeping en het puntige ding eraan,01:06:22.489,3982489,01:06:26.949,3986949,en die staaf met inkeping en het puntige ding eraan
+49050,6.15_ref,6,15,189,ref,12,B,A,dat is #dertien# *click of the computer*,01:06:26.900,3986900,01:06:27.874,3987874,dat is
+49050,6.15_loc,6,15,190,loc,12,B,B,hij zit linkerhelft ongeveer daar weer de helft van,01:06:28.612,3988612,01:06:32.037,3992037,hij zit linkerhelft ongeveer daar weer de helft van
+49050,6.15_loc,6,15,190,loc,12,B,B,en dan zo zit die ongeveer de helft van het onderste deel,01:06:32.838,3992838,01:06:35.820,3995820,en dan zo zit die ongeveer de helft van het onderste deel
+49050,6.15_loc,6,15,190,loc,12,B,A,nee bij mij staat die helemaal links in het midden,01:06:36.920,3996920,01:06:39.130,3999130,nee bij mij staat die helemaal links in het midden
+49050,6.16_ref,6,16,191,ref,15,A,A,dit is die met die *breath* plateau door het midden met die twee puntjes boven haakje,01:06:42.608,4002608,01:06:47.366,4007366,dit is die met die plateau door het midden met die twee puntjes boven haakje
+49050,6.16_loc,6,16,192,loc,15,A,A,hij zit uh net iets rechts van het midden,01:06:49.623,4009623,01:06:51.980,4011980,hij zit uh net iets rechts van het midden
+49050,6.16_loc,6,16,192,loc,15,A,A,maar wel de bovenste rij,01:06:52.200,4012200,01:06:53.671,4013671,maar wel de bovenste rij
+49050,6.16_loc,6,16,192,loc,15,A,B,bij mij staat zo'n stuk nog boven,01:06:56.478,4016478,01:06:58.166,4018166,bij mij staat zon stuk nog boven
+49050,6.16_loc,6,16,192,loc,15,A,B,dat is hetzelfde denk ik,01:06:59.173,4019173,01:07:00.275,4020275,dat is hetzelfde denk ik
